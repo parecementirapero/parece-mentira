@@ -2,7 +2,99 @@
 
 Generado por `python3 estadisticas/estudio todo`. Una por vídeo con lecturas de 24 h o más, la más reciente arriba. El índice «frente al canal» es el valor dividido por la mediana del canal (1,00 = lo normal).
 
-Vídeos con autopsia: 17 de 60. 
+Vídeos con autopsia: 22 de 63. 
+
+### DJWK7PCIAdY (`DJWK7PCIAdY`)
+
+| | Valor | Edad de la lectura | Frente al canal |
+|---|---|---|---|
+| se quedaron viendo (YouTube) | 52,8 % | 45 h (provisional) | 0,81 |
+| segundos por vista (YouTube) | 15,8 s | 45 h (provisional) | 0,67 |
+| vistas (YouTube) | 1.001  | 48 h | 0,67 |
+| vistas (TikTok) | 195  | 48 h | 0,80 |
+
+**Diagnóstico: Fallo de tema: el primer segundo está dentro de norma y aun así la gente desliza.**
+
+Curva de YouTube: se va el **-8 %** en los 3 primeros segundos; en el segundo 10 queda el 68 %.
+- Escalón en 5–6 s (93 → 84 %): «entre mil novecientos doce y mil novecientos cuarenta y ocho, los Juegos Olímpicos daban medallas de oro, plata y bronce al arte.»
+- Escalón en 7–7 s (80 → 75 %): «entre mil novecientos doce y mil novecientos cuarenta y ocho, los Juegos Olímpicos daban medallas de oro, plata y bronce al arte.»
+- Escalón en 6–7 s (84 → 80 %): «entre mil novecientos doce y mil novecientos cuarenta y ocho, los Juegos Olímpicos daban medallas de oro, plata y bronce al arte.»
+_Las frases se sitúan por estimación (±2 s)._
+
+**Acción:** No repetir este tipo de tema sin cambiar el ángulo; apuntarlo en `lotes/IDEAS.md`.
+
+### mDzJGj7ZF0k (`mDzJGj7ZF0k`)
+
+| | Valor | Edad de la lectura | Frente al canal |
+|---|---|---|---|
+| se quedaron viendo (YouTube) | 58,6 % | 47 h (provisional) | 0,90 |
+| segundos por vista (YouTube) | 19,3 s | 47 h (provisional) | 0,82 |
+| vistas (YouTube) | 1.103  | 48 h | 0,74 |
+| vistas (TikTok) | 239  | 48 h | 0,98 |
+
+**Diagnóstico: Fallo de ritmo: entran, pero se van a mitad.**
+
+Curva de YouTube: se va el **-5 %** en los 3 primeros segundos; en el segundo 10 queda el 78 %.
+- Escalón en 6–6 s (97 → 93 %): «Lo has notado en el bolsillo, lo sacas… y no hay nada.»
+- Escalón en 6–7 s (93 → 89 %): «no te pasa solo a ti.»
+- Escalón en 10–10 s (78 → 75 %): «Le pasa a casi todo el mundo.»
+_Las frases se sitúan por estimación (±2 s)._
+
+**Acción:** Revisar el tramo del segundo 6–6 («Lo has notado en el bolsillo, lo sacas… y no hay nada.»).
+
+### 8ISC2-AoXSM (`8ISC2-AoXSM`)
+
+| | Valor | Edad de la lectura | Frente al canal |
+|---|---|---|---|
+| se quedaron viendo (YouTube) | 67,3 % | 48 h (provisional) | 1,04 |
+| segundos por vista (YouTube) | 28,2 s | 48 h (provisional) | 1,19 |
+| vistas (YouTube) | 5.105  | 48 h | 3,42 |
+
+**Diagnóstico: Dentro de lo normal del canal.**
+
+Curva de YouTube: se va el **-28 %** en los 3 primeros segundos; en el segundo 10 queda el 98 %.
+- Escalón en 7–8 s (110 → 106 %): «Lo plantaron en el año trescientos catorce, cuando mandaba el emperador Constantino.»
+- Escalón en 6–7 s (116 → 113 %): «Es un olivo y está en Ulldecona, en España.»
+- Escalón en 54–54 s (63 → 60 %): «Aceite de un árbol que plantó un romano.»
+_Las frases se sitúan por estimación (±2 s)._
+
+**Acción:** Ninguna.
+
+### 0nGefmtqxcs (`0nGefmtqxcs`)
+
+| | Valor | Edad de la lectura | Frente al canal |
+|---|---|---|---|
+| se quedaron viendo (YouTube) | 64,9 % | 49 h | 1,00 |
+| segundos por vista (YouTube) | 21,3 s | 49 h | 0,90 |
+| vistas (YouTube) | 1.099  | 48 h | 0,74 |
+
+**Diagnóstico: Dentro de lo normal del canal.**
+
+Curva de YouTube: se va el **-7 %** en los 3 primeros segundos; en el segundo 10 queda el 83 %.
+- Escalón en 10–11 s (83 → 80 %): «En los años treinta, unos médicos vieron algo raro:»
+- Escalón en 10–10 s (88 → 83 %): «A propósito.»
+- Escalón en 56–56 s (24 → 21 %): «¿Cuánto tardan en arrugarse los tuyos?»
+_Las frases se sitúan por estimación (±2 s)._
+
+**Acción:** Ninguna.
+
+### E1QFyVyJ7kU (`E1QFyVyJ7kU`)
+
+| | Valor | Edad de la lectura | Frente al canal |
+|---|---|---|---|
+| se quedaron viendo (YouTube) | 72,3 % | 50 h | 1,11 |
+| segundos por vista (YouTube) | 38,6 s | 50 h | 1,64 |
+| vistas (YouTube) | 5.645  | 48 h | 3,79 |
+
+**Diagnóstico: Dentro de lo normal del canal.**
+
+Curva de YouTube: se va el **-16 %** en los 3 primeros segundos; en el segundo 10 queda el 93 %.
+- Escalón en 54–54 s (56 → 46 %): «Entonces ya tienes algo en común con él.»
+- Escalón en 54–55 s (46 → 38 %): «Entonces ya tienes algo en común con él.»
+- Escalón en 53–54 s (61 → 56 %): «¿Tú también llevas gafas?»
+_Las frases se sitúan por estimación (±2 s)._
+
+**Acción:** Ninguna.
 
 ### LvYkPN5jc6A (`LvYkPN5jc6A`)
 
@@ -63,7 +155,7 @@ _Las frases se sitúan por estimación (±2 s)._
 | | Valor | Edad de la lectura | Frente al canal |
 |---|---|---|---|
 | se quedaron viendo (YouTube) | 71,5 % | 46 h (provisional) | 1,10 |
-| segundos por vista (YouTube) | 26,2 s | 46 h (provisional) | 1,10 |
+| segundos por vista (YouTube) | 26,2 s | 46 h (provisional) | 1,11 |
 | vistas (YouTube) | 2.524  | 48 h | 1,69 |
 | vistas (TikTok) | 252  | 48 h | 1,03 |
 
@@ -81,8 +173,8 @@ _Las frases se sitúan por estimación (±2 s)._
 
 | | Valor | Edad de la lectura | Frente al canal |
 |---|---|---|---|
-| se quedaron viendo (YouTube) | 69,7 % | 61 h | 1,08 |
-| segundos por vista (YouTube) | 29,5 s | 61 h | 1,24 |
+| se quedaron viendo (YouTube) | 69,7 % | 61 h | 1,07 |
+| segundos por vista (YouTube) | 29,5 s | 61 h | 1,25 |
 | vistas (YouTube) | 3.672  | 48 h | 2,46 |
 
 **Diagnóstico: Dentro de lo normal del canal.**
@@ -94,7 +186,7 @@ _Las frases se sitúan por estimación (±2 s)._
 | | Valor | Edad de la lectura | Frente al canal |
 |---|---|---|---|
 | se quedaron viendo (YouTube) | 59,1 % | 62 h | 0,91 |
-| segundos por vista (YouTube) | 15,0 s | 62 h | 0,63 |
+| segundos por vista (YouTube) | 15,0 s | 62 h | 0,64 |
 | vistas (YouTube) | 24  | 48 h | 0,02 |
 | vistas (TikTok) | 251  | 48 h | 1,02 |
 
@@ -107,7 +199,7 @@ _Las frases se sitúan por estimación (±2 s)._
 | | Valor | Edad de la lectura | Frente al canal |
 |---|---|---|---|
 | se quedaron viendo (YouTube) | 65,9 % | 63 h | 1,02 |
-| segundos por vista (YouTube) | 24,2 s | 63 h | 1,02 |
+| segundos por vista (YouTube) | 24,2 s | 63 h | 1,03 |
 | vistas (YouTube) | 1.714  | 48 h | 1,15 |
 | vistas (TikTok) | 277  | 48 h | 1,13 |
 
@@ -120,7 +212,7 @@ _Las frases se sitúan por estimación (±2 s)._
 | | Valor | Edad de la lectura | Frente al canal |
 |---|---|---|---|
 | se quedaron viendo (YouTube) | 71,3 % | 36 h (provisional) | 1,10 |
-| segundos por vista (YouTube) | 24,9 s | 36 h (provisional) | 1,05 |
+| segundos por vista (YouTube) | 24,9 s | 36 h (provisional) | 1,06 |
 | tiempo medio (TikTok) | 6,4 s | 35 h (provisional) | 0,45 |
 | lo ven entero (TikTok) | 1,5 % | 35 h (provisional) | 0,12 |
 | vistas (YouTube) | 3.224  | 48 h | 2,16 |
@@ -141,7 +233,7 @@ _Las frases se sitúan por estimación (±2 s)._
 | | Valor | Edad de la lectura | Frente al canal |
 |---|---|---|---|
 | se quedaron viendo (YouTube) | 67,4 % | 36 h (provisional) | 1,04 |
-| segundos por vista (YouTube) | 26,7 s | 36 h (provisional) | 1,12 |
+| segundos por vista (YouTube) | 26,7 s | 36 h (provisional) | 1,13 |
 | tiempo medio (TikTok) | 14,4 s | 35 h (provisional) | 1,00 |
 | lo ven entero (TikTok) | 8,5 % | 35 h (provisional) | 0,65 |
 | vistas (YouTube) | 2.295  | 48 h | 1,54 |
@@ -183,7 +275,7 @@ _Las frases se sitúan por estimación (±2 s)._
 | | Valor | Edad de la lectura | Frente al canal |
 |---|---|---|---|
 | se quedaron viendo (YouTube) | 35,2 % | 46 h (provisional) | 0,54 |
-| segundos por vista (YouTube) | 11,5 s | 46 h (provisional) | 0,48 |
+| segundos por vista (YouTube) | 11,5 s | 46 h (provisional) | 0,49 |
 | vistas (YouTube) | 1.114  | 48 h | 0,75 |
 | vistas (TikTok) | 5  | 48 h | 0,02 |
 
@@ -203,7 +295,7 @@ _Las frases se sitúan por estimación (±2 s)._
 | | Valor | Edad de la lectura | Frente al canal |
 |---|---|---|---|
 | se quedaron viendo (YouTube) | 47,7 % | 47 h (provisional) | 0,74 |
-| segundos por vista (YouTube) | 19,8 s | 47 h (provisional) | 0,83 |
+| segundos por vista (YouTube) | 19,8 s | 47 h (provisional) | 0,84 |
 | vistas (YouTube) | 1.405  | 48 h | 0,94 |
 | vistas (TikTok) | 240  | 48 h | 0,98 |
 
@@ -223,7 +315,7 @@ _Las frases se sitúan por estimación (±2 s)._
 | | Valor | Edad de la lectura | Frente al canal |
 |---|---|---|---|
 | se quedaron viendo (YouTube) | 63,5 % | 48 h | 0,98 |
-| segundos por vista (YouTube) | 23,6 s | 48 h | 0,99 |
+| segundos por vista (YouTube) | 23,6 s | 48 h | 1,00 |
 | vistas (YouTube) | 2.194  | 48 h | 1,47 |
 | vistas (TikTok) | 275  | 48 h | 1,12 |
 
@@ -242,7 +334,7 @@ _Las frases se sitúan por estimación (±2 s)._
 | | Valor | Edad de la lectura | Frente al canal |
 |---|---|---|---|
 | se quedaron viendo (YouTube) | 80,3 % | 50 h | 1,24 |
-| segundos por vista (YouTube) | 29,4 s | 50 h | 1,24 |
+| segundos por vista (YouTube) | 29,4 s | 50 h | 1,25 |
 | tiempo medio (TikTok) | 22,4 s | 50 h | 1,56 |
 | lo ven entero (TikTok) | 21,6 % | 50 h | 1,66 |
 | vistas (YouTube) | 6.462  | 48 h | 4,33 |
@@ -320,7 +412,7 @@ _Las frases se sitúan por estimación (±2 s)._
 
 | | Valor | Edad de la lectura | Frente al canal |
 |---|---|---|---|
-| se quedaron viendo (YouTube) | 79,4 % | 31 h (provisional) | 1,23 |
+| se quedaron viendo (YouTube) | 79,4 % | 31 h (provisional) | 1,22 |
 | siguen en el segundo 3 (TikTok) | 63,0 % | 33 h (provisional) | 1,21 |
 | segundos por vista (YouTube) | 26,5 s | 31 h (provisional) | 1,12 |
 | tiempo medio (TikTok) | 19,8 s | 33 h (provisional) | 1,37 |
@@ -346,4 +438,4 @@ _Las frases se sitúan por estimación (±2 s)._
 
 ## Aún sin lecturas de 24 h
 
-olrobKKTa44, HWHIzTy66Jc, DJWK7PCIAdY, mDzJGj7ZF0k, 8ISC2-AoXSM, 0nGefmtqxcs, E1QFyVyJ7kU, WpmGRnjy2CE, _DU6gOVopOM, pzAwPba_UOc, CcqDZeF_IjA, cA3b0FdYA8A, VIZRXKQ8eHQ, NcDWZOO-cEw, _8lkYb4lUG0, 3NbMXD2ksMI, MfV8ypLlIU0, 60lZvOqwFtw, F4_DBK1lB50, awYmnuBzhrQ, kHT4ncQZNQ4, _9znalXgInI, G_xEqU97krk, dMcGHyKbeaA, tp7XFLAIkS0, rEiiPtGXz84, 5pSKNws_e-s, cjSc0D_gOaI, dOdQj9QyoBI, 7709510485921582358, 7709974444936006934, 7710939317861944598, 7710939621420535062, 7711528083202886934, 7711684201434582294, 7711684498743708931, 7711684803371765014, 7711685171556273430, 7711685505779338519, 7711881249794706710, 7711881802566208790, 7711882275591294230, 7712633311755128086.
+Tk51LhcT_UE, aSdDivCV7aE, Twgi7PB591o, olrobKKTa44, HWHIzTy66Jc, WpmGRnjy2CE, _DU6gOVopOM, pzAwPba_UOc, CcqDZeF_IjA, cA3b0FdYA8A, VIZRXKQ8eHQ, NcDWZOO-cEw, _8lkYb4lUG0, 3NbMXD2ksMI, MfV8ypLlIU0, 60lZvOqwFtw, F4_DBK1lB50, awYmnuBzhrQ, kHT4ncQZNQ4, _9znalXgInI, G_xEqU97krk, dMcGHyKbeaA, tp7XFLAIkS0, rEiiPtGXz84, 5pSKNws_e-s, cjSc0D_gOaI, dOdQj9QyoBI, 7709510485921582358, 7709974444936006934, 7710939317861944598, 7710939621420535062, 7711528083202886934, 7711684201434582294, 7711684498743708931, 7711684803371765014, 7711685171556273430, 7711685505779338519, 7711881249794706710, 7711881802566208790, 7711882275591294230, 7712633311755128086.

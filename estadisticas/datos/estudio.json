@@ -1,43 +1,43 @@
 {
- "generado": "2026-11-28T09:54+01:00",
+ "generado": "2026-11-29T09:16+01:00",
  "muestra": {
-  "videos": 60,
+  "videos": 63,
   "con_ficha": 39,
   "fichas_previas": 29,
-  "con_gancho_yt": 17,
-  "definitivas_yt": 7,
+  "con_gancho_yt": 22,
+  "definitivas_yt": 9,
   "con_retencion_tt": 7
  },
  "potencia": {
   "metrica": "yt_se_quedan",
-  "n": 17,
-  "desviacion": 12.603474660958055,
+  "n": 22,
+  "desviacion": 11.492158064075563,
   "tabla": [
    {
     "diferencia": 20,
-    "por_grupo": 7
+    "por_grupo": 6
    },
    {
     "diferencia": 15,
-    "por_grupo": 12
+    "por_grupo": 10
    },
    {
     "diferencia": 10,
-    "por_grupo": 25
+    "por_grupo": 21
    },
    {
     "diferencia": 5,
-    "por_grupo": 100
+    "por_grupo": 83
    }
   ]
  },
  "referencias": {
-  "yt_se_quedan": 64.8,
+  "yt_se_quedan": 64.85,
   "tt_sigue_3s": 52.0,
-  "yt_seg_por_vista": 23.75,
+  "yt_seg_por_vista": 23.6,
   "tt_medio_s": 14.37,
   "tt_completo": 13.0,
-  "yt_pct_visto": 55.8,
+  "yt_pct_visto": 54.95,
   "yt_vistas": 1491.0,
   "tt_vistas": 245.0
  },
@@ -125,21 +125,21 @@
      "edad_h": 63.7,
      "provisional": false,
      "ultima": 92.6,
-     "ultima_edad_h": 303.6
+     "ultima_edad_h": 327.6
     },
     "yt_vistas": {
      "valor": 11122,
      "edad_h": 48,
      "provisional": false,
      "ultima": 13684,
-     "ultima_edad_h": 303.6
+     "ultima_edad_h": 327.6
     },
     "tt_vistas": {
      "valor": 618,
      "edad_h": 48,
      "provisional": false,
      "ultima": 625,
-     "ultima_edad_h": 303.5
+     "ultima_edad_h": 327.5
     }
    },
    "publicado": "2026-11-15T17:38+01:00"
@@ -228,21 +228,21 @@
      "edad_h": 57.6,
      "provisional": false,
      "ultima": 54.2,
-     "ultima_edad_h": 297.5
+     "ultima_edad_h": 321.5
     },
     "yt_vistas": {
      "valor": 1428,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1434,
-     "ultima_edad_h": 297.5
+     "ultima_edad_h": 321.5
     },
     "tt_vistas": {
      "valor": 426,
      "edad_h": 48,
      "provisional": false,
      "ultima": 444,
-     "ultima_edad_h": 297.2
+     "ultima_edad_h": 321.3
     }
    },
    "publicado": "2026-11-15T23:46+01:00"
@@ -330,21 +330,21 @@
      "edad_h": 57.5,
      "provisional": false,
      "ultima": 61.1,
-     "ultima_edad_h": 297.4
+     "ultima_edad_h": 321.5
     },
     "yt_vistas": {
      "valor": 1220,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1292,
-     "ultima_edad_h": 297.4
+     "ultima_edad_h": 321.5
     },
     "tt_vistas": {
      "valor": 409,
      "edad_h": 48,
      "provisional": false,
      "ultima": 423,
-     "ultima_edad_h": 297.2
+     "ultima_edad_h": 321.2
     }
    },
    "publicado": "2026-11-15T23:49+01:00"
@@ -432,21 +432,21 @@
      "edad_h": 60.6,
      "provisional": false,
      "ultima": 76.7,
-     "ultima_edad_h": 276.4
+     "ultima_edad_h": 300.4
     },
     "yt_vistas": {
      "valor": 6462,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 7070,
-     "ultima_edad_h": 276.4
+     "ultima": 7072,
+     "ultima_edad_h": 300.4
     },
     "tt_vistas": {
      "valor": 285,
      "edad_h": 48,
      "provisional": false,
      "ultima": 293,
-     "ultima_edad_h": 276.3
+     "ultima_edad_h": 300.3
     }
    },
    "publicado": "2026-11-16T20:51+01:00"
@@ -534,21 +534,21 @@
      "edad_h": 59.2,
      "provisional": false,
      "ultima": 65.5,
-     "ultima_edad_h": 275.1
+     "ultima_edad_h": 299.1
     },
     "yt_vistas": {
      "valor": 2194,
      "edad_h": 48,
      "provisional": false,
      "ultima": 2291,
-     "ultima_edad_h": 275.1
+     "ultima_edad_h": 299.1
     },
     "tt_vistas": {
      "valor": 275,
      "edad_h": 48,
      "provisional": false,
      "ultima": 284,
-     "ultima_edad_h": 274.9
+     "ultima_edad_h": 299.0
     }
    },
    "publicado": "2026-11-16T22:11+01:00"
@@ -636,21 +636,21 @@
      "edad_h": 58.2,
      "provisional": false,
      "ultima": 59.4,
-     "ultima_edad_h": 274.0
+     "ultima_edad_h": 298.0
     },
     "yt_vistas": {
      "valor": 1405,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1496,
-     "ultima_edad_h": 274.0
+     "ultima_edad_h": 298.0
     },
     "tt_vistas": {
      "valor": 240,
      "edad_h": 48,
      "provisional": false,
      "ultima": 242,
-     "ultima_edad_h": 274.9
+     "ultima_edad_h": 299.0
     }
    },
    "publicado": "2026-11-16T23:15+01:00"
@@ -738,21 +738,21 @@
      "edad_h": 57.2,
      "provisional": false,
      "ultima": 44.0,
-     "ultima_edad_h": 273.0
+     "ultima_edad_h": 297.0
     },
     "yt_vistas": {
      "valor": 1114,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1203,
-     "ultima_edad_h": 273.0
+     "ultima_edad_h": 297.0
     },
     "tt_vistas": {
      "valor": 5,
      "edad_h": 48,
      "provisional": false,
      "ultima": 5,
-     "ultima_edad_h": 274.9
+     "ultima_edad_h": 298.9
     }
    },
    "publicado": "2026-11-17T00:15+01:00"
@@ -844,21 +844,21 @@
      "edad_h": null,
      "provisional": false,
      "ultima": 65.2,
-     "ultima_edad_h": 264.2
+     "ultima_edad_h": 288.2
     },
     "yt_vistas": {
      "valor": 1491,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1588,
-     "ultima_edad_h": 264.2
+     "ultima_edad_h": 288.2
     },
     "tt_vistas": {
      "valor": 242,
      "edad_h": 48,
      "provisional": false,
      "ultima": 245,
-     "ultima_edad_h": 261.9
+     "ultima_edad_h": 285.9
     }
    },
    "publicado": "2026-11-17T09:04+01:00"
@@ -949,22 +949,22 @@
      "valor": 70.8,
      "edad_h": 71.3,
      "provisional": false,
-     "ultima": 70.7,
-     "ultima_edad_h": 263.2
+     "ultima": 70.6,
+     "ultima_edad_h": 287.2
     },
     "yt_vistas": {
      "valor": 2295,
      "edad_h": 48,
      "provisional": false,
      "ultima": 2306,
-     "ultima_edad_h": 263.2
+     "ultima_edad_h": 287.2
     },
     "tt_vistas": {
      "valor": 232,
      "edad_h": 48,
      "provisional": false,
      "ultima": 233,
-     "ultima_edad_h": 261.8
+     "ultima_edad_h": 285.9
     }
    },
    "publicado": "2026-11-17T10:05+01:00"
@@ -1056,21 +1056,21 @@
      "edad_h": 70.3,
      "provisional": false,
      "ultima": 62.6,
-     "ultima_edad_h": 262.2
+     "ultima_edad_h": 286.2
     },
     "yt_vistas": {
      "valor": 3224,
      "edad_h": 48,
      "provisional": false,
      "ultima": 3362,
-     "ultima_edad_h": 262.2
+     "ultima_edad_h": 286.2
     },
     "tt_vistas": {
      "valor": 58,
      "edad_h": 48,
      "provisional": false,
      "ultima": 59,
-     "ultima_edad_h": 261.8
+     "ultima_edad_h": 285.9
     }
    },
    "publicado": "2026-11-17T11:05+01:00"
@@ -1260,21 +1260,21 @@
      "edad_h": 58.3,
      "provisional": false,
      "ultima": 50.4,
-     "ultima_edad_h": 250.2
+     "ultima_edad_h": 274.3
     },
     "yt_vistas": {
      "valor": 1813,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1906,
-     "ultima_edad_h": 250.2
+     "ultima_edad_h": 274.3
     },
     "tt_vistas": {
      "valor": 455,
      "edad_h": 48,
      "provisional": false,
      "ultima": 458,
-     "ultima_edad_h": 234.3
+     "ultima_edad_h": 258.3
     }
    },
    "publicado": "2026-11-17T23:00+01:00"
@@ -1363,21 +1363,21 @@
      "edad_h": 48.6,
      "provisional": false,
      "ultima": 61.5,
-     "ultima_edad_h": 240.5
+     "ultima_edad_h": 264.6
     },
     "yt_vistas": {
      "valor": 906,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 995,
-     "ultima_edad_h": 240.5
+     "ultima": 996,
+     "ultima_edad_h": 264.6
     },
     "tt_vistas": {
      "valor": 247,
      "edad_h": 48,
      "provisional": false,
      "ultima": 248,
-     "ultima_edad_h": 232.0
+     "ultima_edad_h": 256.0
     }
    },
    "publicado": "2026-11-18T08:43+01:00"
@@ -1466,21 +1466,21 @@
      "edad_h": 71.3,
      "provisional": false,
      "ultima": 34.3,
-     "ultima_edad_h": 239.4
+     "ultima_edad_h": 263.4
     },
     "yt_vistas": {
      "valor": 10,
      "edad_h": 48,
      "provisional": false,
      "ultima": 11,
-     "ultima_edad_h": 239.4
+     "ultima_edad_h": 263.4
     },
     "tt_vistas": {
      "valor": 244,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 246,
-     "ultima_edad_h": 231.9
+     "ultima": 247,
+     "ultima_edad_h": 256.0
     }
    },
    "publicado": "2026-11-18T09:50+01:00"
@@ -1568,22 +1568,22 @@
      "valor": 44.8,
      "edad_h": 70.3,
      "provisional": false,
-     "ultima": 59.5,
-     "ultima_edad_h": 238.4
+     "ultima": 62.4,
+     "ultima_edad_h": 262.4
     },
     "yt_vistas": {
      "valor": 15,
      "edad_h": 48,
      "provisional": false,
      "ultima": 21,
-     "ultima_edad_h": 238.4
+     "ultima_edad_h": 262.4
     },
     "tt_vistas": {
      "valor": 218,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 226,
-     "ultima_edad_h": 231.9
+     "ultima": 229,
+     "ultima_edad_h": 255.9
     }
    },
    "publicado": "2026-11-18T10:50+01:00"
@@ -1638,21 +1638,21 @@
      "edad_h": 66.4,
      "provisional": false,
      "ultima": 48.5,
-     "ultima_edad_h": 234.5
+     "ultima_edad_h": 258.5
     },
     "yt_vistas": {
      "valor": 1319,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1321,
-     "ultima_edad_h": 234.5
+     "ultima_edad_h": 258.5
     },
     "tt_vistas": {
      "valor": 524,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 534,
-     "ultima_edad_h": 234.3
+     "ultima": 535,
+     "ultima_edad_h": 258.3
     }
    },
    "publicado": "2026-11-18T14:47+01:00"
@@ -1707,14 +1707,14 @@
      "edad_h": 65.4,
      "provisional": false,
      "ultima": 75.6,
-     "ultima_edad_h": 233.4
+     "ultima_edad_h": 257.5
     },
     "yt_vistas": {
      "valor": 732,
      "edad_h": 48,
      "provisional": false,
      "ultima": 795,
-     "ultima_edad_h": 233.4
+     "ultima_edad_h": 257.5
     },
     "tt_vistas": {
      "valor": null,
@@ -1809,22 +1809,22 @@
      "valor": 49.6,
      "edad_h": 56.7,
      "provisional": false,
-     "ultima": 50.5,
-     "ultima_edad_h": 224.8
+     "ultima": 50.4,
+     "ultima_edad_h": 248.8
     },
     "yt_vistas": {
      "valor": 1146,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1286,
-     "ultima_edad_h": 224.8
+     "ultima_edad_h": 248.8
     },
     "tt_vistas": {
      "valor": 5,
      "edad_h": 48,
      "provisional": false,
      "ultima": 6,
-     "ultima_edad_h": 224.6
+     "ultima_edad_h": 248.6
     }
    },
    "publicado": "2026-11-19T00:26+01:00"
@@ -1879,21 +1879,21 @@
      "edad_h": 60.8,
      "provisional": false,
      "ultima": 64.5,
-     "ultima_edad_h": 204.9
+     "ultima_edad_h": 228.9
     },
     "yt_vistas": {
      "valor": 1714,
      "edad_h": 48,
      "provisional": false,
      "ultima": 2022,
-     "ultima_edad_h": 204.9
+     "ultima_edad_h": 228.9
     },
     "tt_vistas": {
      "valor": 277,
      "edad_h": 48,
      "provisional": false,
      "ultima": 277,
-     "ultima_edad_h": 204.3
+     "ultima_edad_h": 228.4
     }
    },
    "publicado": "2026-11-19T20:22+01:00"
@@ -1948,21 +1948,21 @@
      "edad_h": 59.8,
      "provisional": false,
      "ultima": 26.5,
-     "ultima_edad_h": 203.8
+     "ultima_edad_h": 227.9
     },
     "yt_vistas": {
      "valor": 24,
      "edad_h": 48,
      "provisional": false,
      "ultima": 26,
-     "ultima_edad_h": 203.8
+     "ultima_edad_h": 227.9
     },
     "tt_vistas": {
      "valor": 251,
      "edad_h": 48,
      "provisional": false,
      "ultima": 254,
-     "ultima_edad_h": 204.3
+     "ultima_edad_h": 228.3
     }
    },
    "publicado": "2026-11-19T21:25+01:00"
@@ -2017,14 +2017,14 @@
      "edad_h": 58.8,
      "provisional": false,
      "ultima": 82.1,
-     "ultima_edad_h": 202.8
+     "ultima_edad_h": 226.9
     },
     "yt_vistas": {
      "valor": 3672,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 4124,
-     "ultima_edad_h": 202.8
+     "ultima": 4125,
+     "ultima_edad_h": 226.9
     },
     "tt_vistas": {
      "valor": null,
@@ -2119,22 +2119,22 @@
      "valor": 67.0,
      "edad_h": 68.8,
      "provisional": false,
-     "ultima": 71.0,
-     "ultima_edad_h": 188.5
+     "ultima": 70.9,
+     "ultima_edad_h": 212.5
     },
     "yt_vistas": {
      "valor": 2524,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 2943,
-     "ultima_edad_h": 188.5
+     "ultima": 2945,
+     "ultima_edad_h": 212.5
     },
     "tt_vistas": {
      "valor": 252,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 261,
-     "ultima_edad_h": 188.4
+     "ultima": 264,
+     "ultima_edad_h": 212.4
     }
    },
    "publicado": "2026-11-20T12:44+01:00"
@@ -2223,21 +2223,21 @@
      "edad_h": 67.7,
      "provisional": false,
      "ultima": 70.3,
-     "ultima_edad_h": 187.4
+     "ultima_edad_h": 211.4
     },
     "yt_vistas": {
      "valor": 10119,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 10320,
-     "ultima_edad_h": 187.4
+     "ultima": 10321,
+     "ultima_edad_h": 211.4
     },
     "tt_vistas": {
      "valor": 256,
      "edad_h": 48,
      "provisional": false,
      "ultima": 264,
-     "ultima_edad_h": 188.4
+     "ultima_edad_h": 212.4
     }
    },
    "publicado": "2026-11-20T13:50+01:00"
@@ -2289,8 +2289,8 @@
      "valor": 45.5,
      "edad_h": 33.5,
      "provisional": true,
-     "ultima": 45.5,
-     "ultima_edad_h": 33.5
+     "ultima": 47.0,
+     "ultima_edad_h": 179.2
     },
     "tt_sigue_3s": {
      "valor": null,
@@ -2303,8 +2303,8 @@
      "valor": 14.5,
      "edad_h": 33.5,
      "provisional": true,
-     "ultima": 14.5,
-     "ultima_edad_h": 33.5
+     "ultima": 19.8,
+     "ultima_edad_h": 179.2
     },
     "tt_medio_s": {
      "valor": null,
@@ -2325,14 +2325,14 @@
      "edad_h": 56.0,
      "provisional": false,
      "ultima": 71.1,
-     "ultima_edad_h": 175.6
+     "ultima_edad_h": 199.7
     },
     "yt_vistas": {
      "valor": 822,
      "edad_h": 48,
      "provisional": false,
      "ultima": 907,
-     "ultima_edad_h": 175.6
+     "ultima_edad_h": 199.7
     },
     "tt_vistas": {
      "valor": null,
@@ -2391,8 +2391,8 @@
      "valor": 58.6,
      "edad_h": 25.1,
      "provisional": true,
-     "ultima": 58.6,
-     "ultima_edad_h": 25.1
+     "ultima": 63.0,
+     "ultima_edad_h": 170.8
     },
     "tt_sigue_3s": {
      "valor": null,
@@ -2405,8 +2405,8 @@
      "valor": 22.5,
      "edad_h": 25.1,
      "provisional": true,
-     "ultima": 22.5,
-     "ultima_edad_h": 25.1
+     "ultima": 20.9,
+     "ultima_edad_h": 170.8
     },
     "tt_medio_s": {
      "valor": null,
@@ -2427,14 +2427,14 @@
      "edad_h": 71.5,
      "provisional": false,
      "ultima": 52.5,
-     "ultima_edad_h": 167.2
+     "ultima_edad_h": 191.3
     },
     "yt_vistas": {
      "valor": 448,
      "edad_h": 48,
      "provisional": false,
      "ultima": 467,
-     "ultima_edad_h": 167.2
+     "ultima_edad_h": 191.3
     },
     "tt_vistas": {
      "valor": null,
@@ -2493,8 +2493,8 @@
      "valor": null,
      "edad_h": null,
      "provisional": false,
-     "ultima": null,
-     "ultima_edad_h": null
+     "ultima": 78.5,
+     "ultima_edad_h": 168.8
     },
     "tt_sigue_3s": {
      "valor": null,
@@ -2507,8 +2507,8 @@
      "valor": null,
      "edad_h": null,
      "provisional": false,
-     "ultima": null,
-     "ultima_edad_h": null
+     "ultima": 28.1,
+     "ultima_edad_h": 168.8
     },
     "tt_medio_s": {
      "valor": null,
@@ -2529,14 +2529,14 @@
      "edad_h": 69.5,
      "provisional": false,
      "ultima": 73.1,
-     "ultima_edad_h": 165.2
+     "ultima_edad_h": 189.3
     },
     "yt_vistas": {
      "valor": 5245,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 6144,
-     "ultima_edad_h": 165.2
+     "ultima": 6146,
+     "ultima_edad_h": 189.3
     },
     "tt_vistas": {
      "valor": null,
@@ -2595,8 +2595,8 @@
      "valor": null,
      "edad_h": null,
      "provisional": false,
-     "ultima": null,
-     "ultima_edad_h": null
+     "ultima": 64.9,
+     "ultima_edad_h": 143.8
     },
     "tt_sigue_3s": {
      "valor": null,
@@ -2609,8 +2609,8 @@
      "valor": null,
      "edad_h": null,
      "provisional": false,
-     "ultima": null,
-     "ultima_edad_h": null
+     "ultima": 19.5,
+     "ultima_edad_h": 143.8
     },
     "tt_medio_s": {
      "valor": null,
@@ -2630,22 +2630,22 @@
      "valor": 53.8,
      "edad_h": 68.6,
      "provisional": false,
-     "ultima": 57.8,
-     "ultima_edad_h": 140.2
+     "ultima": 57.7,
+     "ultima_edad_h": 164.3
     },
     "yt_vistas": {
      "valor": 2217,
      "edad_h": 48,
      "provisional": false,
      "ultima": 2300,
-     "ultima_edad_h": 140.2
+     "ultima_edad_h": 164.3
     },
     "tt_vistas": {
      "valor": 1066,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 1099,
-     "ultima_edad_h": 140.2
+     "ultima": 1103,
+     "ultima_edad_h": 164.3
     }
    },
    "publicado": "2026-11-22T13:00+01:00"
@@ -2697,8 +2697,8 @@
      "valor": null,
      "edad_h": null,
      "provisional": false,
-     "ultima": null,
-     "ultima_edad_h": null
+     "ultima": 65.2,
+     "ultima_edad_h": 142.8
     },
     "tt_sigue_3s": {
      "valor": null,
@@ -2711,8 +2711,8 @@
      "valor": null,
      "edad_h": null,
      "provisional": false,
-     "ultima": null,
-     "ultima_edad_h": null
+     "ultima": 26.2,
+     "ultima_edad_h": 142.8
     },
     "tt_medio_s": {
      "valor": null,
@@ -2732,15 +2732,15 @@
      "valor": 72.8,
      "edad_h": 67.6,
      "provisional": false,
-     "ultima": 73.3,
-     "ultima_edad_h": 139.2
+     "ultima": 73.4,
+     "ultima_edad_h": 163.3
     },
     "yt_vistas": {
      "valor": 4024,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 4202,
-     "ultima_edad_h": 139.2
+     "ultima": 4205,
+     "ultima_edad_h": 163.3
     },
     "tt_vistas": {
      "valor": null,
@@ -2799,8 +2799,8 @@
      "valor": null,
      "edad_h": null,
      "provisional": false,
-     "ultima": null,
-     "ultima_edad_h": null
+     "ultima": 72.6,
+     "ultima_edad_h": 141.8
     },
     "tt_sigue_3s": {
      "valor": null,
@@ -2813,8 +2813,8 @@
      "valor": null,
      "edad_h": null,
      "provisional": false,
-     "ultima": null,
-     "ultima_edad_h": null
+     "ultima": 20.4,
+     "ultima_edad_h": 141.8
     },
     "tt_medio_s": {
      "valor": null,
@@ -2834,15 +2834,15 @@
      "valor": 56.0,
      "edad_h": 66.6,
      "provisional": false,
-     "ultima": 65.6,
-     "ultima_edad_h": 138.2
+     "ultima": 65.5,
+     "ultima_edad_h": 162.3
     },
     "yt_vistas": {
      "valor": 4667,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 4992,
-     "ultima_edad_h": 138.2
+     "ultima": 5000,
+     "ultima_edad_h": 162.3
     },
     "tt_vistas": {
      "valor": null,
@@ -2902,8 +2902,8 @@
      "valor": null,
      "edad_h": null,
      "provisional": false,
-     "ultima": null,
-     "ultima_edad_h": null
+     "ultima": 75.8,
+     "ultima_edad_h": 117.8
     },
     "tt_sigue_3s": {
      "valor": null,
@@ -2916,8 +2916,8 @@
      "valor": null,
      "edad_h": null,
      "provisional": false,
-     "ultima": null,
-     "ultima_edad_h": null
+     "ultima": 26.3,
+     "ultima_edad_h": 117.8
     },
     "tt_medio_s": {
      "valor": null,
@@ -2938,21 +2938,21 @@
      "edad_h": 66.6,
      "provisional": false,
      "ultima": 63.1,
-     "ultima_edad_h": 114.3
+     "ultima_edad_h": 138.4
     },
     "yt_vistas": {
      "valor": 5407,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 5495,
-     "ultima_edad_h": 114.3
+     "ultima": 5496,
+     "ultima_edad_h": 138.4
     },
     "tt_vistas": {
      "valor": 972,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 993,
-     "ultima_edad_h": 113.8
+     "ultima": 998,
+     "ultima_edad_h": 137.9
     }
    },
    "publicado": "2026-11-23T14:55+01:00"
@@ -3005,8 +3005,8 @@
      "valor": null,
      "edad_h": null,
      "provisional": false,
-     "ultima": null,
-     "ultima_edad_h": null
+     "ultima": 60.0,
+     "ultima_edad_h": 116.8
     },
     "tt_sigue_3s": {
      "valor": null,
@@ -3019,8 +3019,8 @@
      "valor": null,
      "edad_h": null,
      "provisional": false,
-     "ultima": null,
-     "ultima_edad_h": null
+     "ultima": 23.1,
+     "ultima_edad_h": 116.8
     },
     "tt_medio_s": {
      "valor": null,
@@ -3040,22 +3040,22 @@
      "valor": 66.5,
      "edad_h": 65.6,
      "provisional": false,
-     "ultima": 67.8,
-     "ultima_edad_h": 113.3
+     "ultima": 67.5,
+     "ultima_edad_h": 137.4
     },
     "yt_vistas": {
      "valor": 2657,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 2822,
-     "ultima_edad_h": 113.3
+     "ultima": 2823,
+     "ultima_edad_h": 137.4
     },
     "tt_vistas": {
      "valor": 862,
      "edad_h": 48,
      "provisional": false,
      "ultima": 865,
-     "ultima_edad_h": 113.3
+     "ultima_edad_h": 137.4
     }
    },
    "publicado": "2026-11-23T15:55+01:00"
@@ -3144,21 +3144,21 @@
      "edad_h": 64.6,
      "provisional": false,
      "ultima": 47.7,
-     "ultima_edad_h": 112.3
+     "ultima_edad_h": 136.4
     },
     "yt_vistas": {
      "valor": 1712,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1746,
-     "ultima_edad_h": 112.3
+     "ultima_edad_h": 136.4
     },
     "tt_vistas": {
      "valor": 968,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 1089,
-     "ultima_edad_h": 112.3
+     "ultima": 1187,
+     "ultima_edad_h": 136.4
     }
    },
    "publicado": "2026-11-23T16:55+01:00"
@@ -3211,8 +3211,8 @@
      "valor": null,
      "edad_h": null,
      "provisional": false,
-     "ultima": null,
-     "ultima_edad_h": null
+     "ultima": 53.5,
+     "ultima_edad_h": 107.4
     },
     "tt_sigue_3s": {
      "valor": null,
@@ -3225,8 +3225,8 @@
      "valor": null,
      "edad_h": null,
      "provisional": false,
-     "ultima": null,
-     "ultima_edad_h": null
+     "ultima": 19.7,
+     "ultima_edad_h": 107.4
     },
     "tt_medio_s": {
      "valor": null,
@@ -3246,22 +3246,22 @@
      "valor": 60.1,
      "edad_h": 56.2,
      "provisional": false,
-     "ultima": 60.0,
-     "ultima_edad_h": 103.9
+     "ultima": 60.5,
+     "ultima_edad_h": 127.9
     },
     "yt_vistas": {
      "valor": 1300,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 1533,
-     "ultima_edad_h": 103.9
+     "ultima": 1537,
+     "ultima_edad_h": 127.9
     },
     "tt_vistas": {
      "valor": 235,
      "edad_h": 48,
      "provisional": false,
      "ultima": 235,
-     "ultima_edad_h": 103.8
+     "ultima_edad_h": 127.8
     }
    },
    "publicado": "2026-11-24T01:20+01:00"
@@ -3314,8 +3314,8 @@
      "valor": null,
      "edad_h": null,
      "provisional": false,
-     "ultima": null,
-     "ultima_edad_h": null
+     "ultima": 65.5,
+     "ultima_edad_h": 98.8
     },
     "tt_sigue_3s": {
      "valor": null,
@@ -3328,8 +3328,8 @@
      "valor": null,
      "edad_h": null,
      "provisional": false,
-     "ultima": null,
-     "ultima_edad_h": null
+     "ultima": 19.3,
+     "ultima_edad_h": 98.8
     },
     "tt_medio_s": {
      "valor": null,
@@ -3349,15 +3349,15 @@
      "valor": 53.8,
      "edad_h": 71.5,
      "provisional": false,
-     "ultima": 53.8,
-     "ultima_edad_h": 95.2
+     "ultima": 54.2,
+     "ultima_edad_h": 119.3
     },
     "yt_vistas": {
      "valor": 1071,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 1156,
-     "ultima_edad_h": 95.2
+     "ultima": 1154,
+     "ultima_edad_h": 119.3
     },
     "tt_vistas": {
      "valor": null,
@@ -3418,15 +3418,15 @@
      "valor": 23.4,
      "edad_h": 70.1,
      "provisional": false,
-     "ultima": 28.1,
-     "ultima_edad_h": 93.8
+     "ultima": 26.8,
+     "ultima_edad_h": 117.8
     },
     "yt_vistas": {
      "valor": 109,
      "edad_h": 48,
      "provisional": false,
      "ultima": 125,
-     "ultima_edad_h": 93.8
+     "ultima_edad_h": 117.8
     },
     "tt_vistas": {
      "valor": null,
@@ -3486,8 +3486,8 @@
      "valor": null,
      "edad_h": null,
      "provisional": false,
-     "ultima": null,
-     "ultima_edad_h": null
+     "ultima": 71.7,
+     "ultima_edad_h": 96.8
     },
     "tt_sigue_3s": {
      "valor": null,
@@ -3500,8 +3500,8 @@
      "valor": null,
      "edad_h": null,
      "provisional": false,
-     "ultima": null,
-     "ultima_edad_h": null
+     "ultima": 21.3,
+     "ultima_edad_h": 96.8
     },
     "tt_medio_s": {
      "valor": null,
@@ -3521,22 +3521,22 @@
      "valor": 46.0,
      "edad_h": 69.5,
      "provisional": false,
-     "ultima": 46.1,
-     "ultima_edad_h": 93.2
+     "ultima": 46.6,
+     "ultima_edad_h": 117.3
     },
     "yt_vistas": {
      "valor": 1915,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 2145,
-     "ultima_edad_h": 93.2
+     "ultima": 2146,
+     "ultima_edad_h": 117.3
     },
     "tt_vistas": {
      "valor": 11,
      "edad_h": 48,
      "provisional": false,
      "ultima": 12,
-     "ultima_edad_h": 93.2
+     "ultima_edad_h": 117.3
     }
    },
    "publicado": "2026-11-24T12:00+01:00"
@@ -3589,8 +3589,8 @@
      "valor": null,
      "edad_h": null,
      "provisional": false,
-     "ultima": null,
-     "ultima_edad_h": null
+     "ultima": 66.8,
+     "ultima_edad_h": 84.5
     },
     "tt_sigue_3s": {
      "valor": null,
@@ -3603,8 +3603,8 @@
      "valor": null,
      "edad_h": null,
      "provisional": false,
-     "ultima": null,
-     "ultima_edad_h": null
+     "ultima": 20.2,
+     "ultima_edad_h": 84.5
     },
     "tt_medio_s": {
      "valor": null,
@@ -3624,15 +3624,15 @@
      "valor": 48.5,
      "edad_h": 57.3,
      "provisional": false,
-     "ultima": 52.1,
-     "ultima_edad_h": 81.0
+     "ultima": 52.0,
+     "ultima_edad_h": 105.0
     },
     "yt_vistas": {
      "valor": 1538,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 1545,
-     "ultima_edad_h": 81.0
+     "ultima": 1546,
+     "ultima_edad_h": 105.0
     },
     "tt_vistas": {
      "valor": null,
@@ -3727,15 +3727,15 @@
      "valor": 70.2,
      "edad_h": 71.2,
      "provisional": false,
-     "ultima": 70.2,
-     "ultima_edad_h": 71.2
+     "ultima": 69.2,
+     "ultima_edad_h": 95.3
     },
     "yt_vistas": {
      "valor": 1414,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 1521,
-     "ultima_edad_h": 71.2
+     "ultima": 1549,
+     "ultima_edad_h": 95.3
     },
     "tt_vistas": {
      "valor": null,
@@ -3795,8 +3795,8 @@
      "valor": null,
      "edad_h": null,
      "provisional": false,
-     "ultima": null,
-     "ultima_edad_h": null
+     "ultima": 67.5,
+     "ultima_edad_h": 72.8
     },
     "tt_sigue_3s": {
      "valor": null,
@@ -3809,8 +3809,8 @@
      "valor": null,
      "edad_h": null,
      "provisional": false,
-     "ultima": null,
-     "ultima_edad_h": null
+     "ultima": 21.0,
+     "ultima_edad_h": 72.8
     },
     "tt_medio_s": {
      "valor": null,
@@ -3830,15 +3830,15 @@
      "valor": 52.8,
      "edad_h": 69.2,
      "provisional": false,
-     "ultima": 52.8,
-     "ultima_edad_h": 69.2
+     "ultima": 54.6,
+     "ultima_edad_h": 93.3
     },
     "yt_vistas": {
      "valor": 1618,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 1739,
-     "ultima_edad_h": 69.2
+     "ultima": 1764,
+     "ultima_edad_h": 93.3
     },
     "tt_vistas": {
      "valor": null,
@@ -3894,11 +3894,11 @@
    },
    "metricas": {
     "yt_se_quedan": {
-     "valor": null,
-     "edad_h": null,
+     "valor": 72.3,
+     "edad_h": 49.8,
      "provisional": false,
-     "ultima": null,
-     "ultima_edad_h": null
+     "ultima": 72.3,
+     "ultima_edad_h": 49.8
     },
     "tt_sigue_3s": {
      "valor": null,
@@ -3908,11 +3908,11 @@
      "ultima_edad_h": null
     },
     "yt_seg_por_vista": {
-     "valor": null,
-     "edad_h": null,
+     "valor": 38.6,
+     "edad_h": 49.8,
      "provisional": false,
-     "ultima": null,
-     "ultima_edad_h": null
+     "ultima": 38.6,
+     "ultima_edad_h": 49.8
     },
     "tt_medio_s": {
      "valor": null,
@@ -3929,18 +3929,18 @@
      "ultima_edad_h": null
     },
     "yt_pct_visto": {
-     "valor": null,
-     "edad_h": null,
+     "valor": 79.5,
+     "edad_h": 70.3,
      "provisional": false,
-     "ultima": null,
-     "ultima_edad_h": null
+     "ultima": 79.5,
+     "ultima_edad_h": 70.3
     },
     "yt_vistas": {
-     "valor": 2107,
-     "edad_h": 24,
-     "provisional": true,
-     "ultima": 5502,
-     "ultima_edad_h": 46.2
+     "valor": 5645,
+     "edad_h": 48,
+     "provisional": false,
+     "ultima": 7062,
+     "ultima_edad_h": 70.3
     },
     "tt_vistas": {
      "valor": null,
@@ -3996,11 +3996,11 @@
    },
    "metricas": {
     "yt_se_quedan": {
-     "valor": null,
-     "edad_h": null,
+     "valor": 64.9,
+     "edad_h": 48.8,
      "provisional": false,
-     "ultima": null,
-     "ultima_edad_h": null
+     "ultima": 64.9,
+     "ultima_edad_h": 48.8
     },
     "tt_sigue_3s": {
      "valor": null,
@@ -4010,11 +4010,11 @@
      "ultima_edad_h": null
     },
     "yt_seg_por_vista": {
-     "valor": null,
-     "edad_h": null,
+     "valor": 21.3,
+     "edad_h": 48.8,
      "provisional": false,
-     "ultima": null,
-     "ultima_edad_h": null
+     "ultima": 21.3,
+     "ultima_edad_h": 48.8
     },
     "tt_medio_s": {
      "valor": null,
@@ -4031,18 +4031,18 @@
      "ultima_edad_h": null
     },
     "yt_pct_visto": {
-     "valor": null,
-     "edad_h": null,
+     "valor": 55.1,
+     "edad_h": 69.3,
      "provisional": false,
-     "ultima": null,
-     "ultima_edad_h": null
+     "ultima": 55.1,
+     "ultima_edad_h": 69.3
     },
     "yt_vistas": {
      "valor": 1099,
-     "edad_h": 24,
-     "provisional": true,
+     "edad_h": 48,
+     "provisional": false,
      "ultima": 1097,
-     "ultima_edad_h": 45.2
+     "ultima_edad_h": 69.3
     },
     "tt_vistas": {
      "valor": null,
@@ -4098,11 +4098,11 @@
    },
    "metricas": {
     "yt_se_quedan": {
-     "valor": null,
-     "edad_h": null,
-     "provisional": false,
-     "ultima": null,
-     "ultima_edad_h": null
+     "valor": 67.3,
+     "edad_h": 47.8,
+     "provisional": true,
+     "ultima": 67.3,
+     "ultima_edad_h": 47.8
     },
     "tt_sigue_3s": {
      "valor": null,
@@ -4112,11 +4112,11 @@
      "ultima_edad_h": null
     },
     "yt_seg_por_vista": {
-     "valor": null,
-     "edad_h": null,
-     "provisional": false,
-     "ultima": null,
-     "ultima_edad_h": null
+     "valor": 28.2,
+     "edad_h": 47.8,
+     "provisional": true,
+     "ultima": 28.2,
+     "ultima_edad_h": 47.8
     },
     "tt_medio_s": {
      "valor": null,
@@ -4133,18 +4133,18 @@
      "ultima_edad_h": null
     },
     "yt_pct_visto": {
-     "valor": null,
-     "edad_h": null,
+     "valor": 78.0,
+     "edad_h": 68.3,
      "provisional": false,
-     "ultima": null,
-     "ultima_edad_h": null
+     "ultima": 78.0,
+     "ultima_edad_h": 68.3
     },
     "yt_vistas": {
-     "valor": 2670,
-     "edad_h": 24,
-     "provisional": true,
-     "ultima": 4884,
-     "ultima_edad_h": 44.2
+     "valor": 5105,
+     "edad_h": 48,
+     "provisional": false,
+     "ultima": 5565,
+     "ultima_edad_h": 68.3
     },
     "tt_vistas": {
      "valor": null,
@@ -4201,11 +4201,11 @@
    },
    "metricas": {
     "yt_se_quedan": {
-     "valor": null,
-     "edad_h": null,
-     "provisional": false,
-     "ultima": null,
-     "ultima_edad_h": null
+     "valor": 58.6,
+     "edad_h": 46.9,
+     "provisional": true,
+     "ultima": 58.6,
+     "ultima_edad_h": 46.9
     },
     "tt_sigue_3s": {
      "valor": null,
@@ -4215,11 +4215,11 @@
      "ultima_edad_h": null
     },
     "yt_seg_por_vista": {
-     "valor": null,
-     "edad_h": null,
-     "provisional": false,
-     "ultima": null,
-     "ultima_edad_h": null
+     "valor": 19.3,
+     "edad_h": 46.9,
+     "provisional": true,
+     "ultima": 19.3,
+     "ultima_edad_h": 46.9
     },
     "tt_medio_s": {
      "valor": null,
@@ -4236,25 +4236,25 @@
      "ultima_edad_h": null
     },
     "yt_pct_visto": {
-     "valor": null,
-     "edad_h": null,
+     "valor": 49.3,
+     "edad_h": 67.4,
      "provisional": false,
-     "ultima": null,
-     "ultima_edad_h": null
+     "ultima": 49.3,
+     "ultima_edad_h": 67.4
     },
     "yt_vistas": {
-     "valor": 1000,
-     "edad_h": 24,
-     "provisional": true,
-     "ultima": 1135,
-     "ultima_edad_h": 43.4
+     "valor": 1103,
+     "edad_h": 48,
+     "provisional": false,
+     "ultima": 1148,
+     "ultima_edad_h": 67.4
     },
     "tt_vistas": {
-     "valor": 237,
-     "edad_h": 24,
-     "provisional": true,
+     "valor": 239,
+     "edad_h": 48,
+     "provisional": false,
      "ultima": 239,
-     "ultima_edad_h": 43.3
+     "ultima_edad_h": 67.4
     }
    },
    "publicado": "2026-11-26T13:52+01:00"
@@ -4304,11 +4304,11 @@
    },
    "metricas": {
     "yt_se_quedan": {
-     "valor": null,
-     "edad_h": null,
-     "provisional": false,
-     "ultima": null,
-     "ultima_edad_h": null
+     "valor": 52.8,
+     "edad_h": 44.8,
+     "provisional": true,
+     "ultima": 52.8,
+     "ultima_edad_h": 44.8
     },
     "tt_sigue_3s": {
      "valor": null,
@@ -4318,11 +4318,11 @@
      "ultima_edad_h": null
     },
     "yt_seg_por_vista": {
-     "valor": null,
-     "edad_h": null,
-     "provisional": false,
-     "ultima": null,
-     "ultima_edad_h": null
+     "valor": 15.8,
+     "edad_h": 44.8,
+     "provisional": true,
+     "ultima": 15.8,
+     "ultima_edad_h": 44.8
     },
     "tt_medio_s": {
      "valor": null,
@@ -4339,25 +4339,25 @@
      "ultima_edad_h": null
     },
     "yt_pct_visto": {
-     "valor": null,
-     "edad_h": null,
+     "valor": 44.4,
+     "edad_h": 65.3,
      "provisional": false,
-     "ultima": null,
-     "ultima_edad_h": null
+     "ultima": 44.4,
+     "ultima_edad_h": 65.3
     },
     "yt_vistas": {
-     "valor": 974,
-     "edad_h": 24,
-     "provisional": true,
-     "ultima": 994,
-     "ultima_edad_h": 41.2
+     "valor": 1001,
+     "edad_h": 48,
+     "provisional": false,
+     "ultima": 1006,
+     "ultima_edad_h": 65.3
     },
     "tt_vistas": {
-     "valor": 194,
-     "edad_h": 24,
-     "provisional": true,
+     "valor": 195,
+     "edad_h": 48,
+     "provisional": false,
      "ultima": 195,
-     "ultima_edad_h": 41.2
+     "ultima_edad_h": 65.3
     }
    },
    "publicado": "2026-11-26T16:00+01:00"
@@ -4442,25 +4442,25 @@
      "ultima_edad_h": null
     },
     "yt_pct_visto": {
-     "valor": null,
-     "edad_h": null,
+     "valor": 44.8,
+     "edad_h": 63.3,
      "provisional": false,
-     "ultima": null,
-     "ultima_edad_h": null
+     "ultima": 44.8,
+     "ultima_edad_h": 63.3
     },
     "yt_vistas": {
-     "valor": 248,
-     "edad_h": 24,
-     "provisional": true,
-     "ultima": 1159,
-     "ultima_edad_h": 39.2
+     "valor": 1251,
+     "edad_h": 48,
+     "provisional": false,
+     "ultima": 1430,
+     "ultima_edad_h": 63.3
     },
     "tt_vistas": {
-     "valor": 176,
-     "edad_h": 24,
-     "provisional": true,
+     "valor": 180,
+     "edad_h": 48,
+     "provisional": false,
      "ultima": 180,
-     "ultima_edad_h": 39.2
+     "ultima_edad_h": 63.3
     }
    },
    "publicado": "2026-11-26T18:00+01:00"
@@ -4511,18 +4511,18 @@
      "ultima_edad_h": null
     },
     "yt_pct_visto": {
-     "valor": null,
-     "edad_h": null,
+     "valor": 26.1,
+     "edad_h": 56.4,
      "provisional": false,
-     "ultima": null,
-     "ultima_edad_h": null
+     "ultima": 26.1,
+     "ultima_edad_h": 56.4
     },
     "yt_vistas": {
      "valor": 4,
-     "edad_h": 24,
-     "provisional": true,
+     "edad_h": 48,
+     "provisional": false,
      "ultima": 4,
-     "ultima_edad_h": 32.4
+     "ultima_edad_h": 56.4
     },
     "tt_vistas": {
      "valor": null,
@@ -4533,6 +4533,213 @@
     }
    },
    "publicado": "2026-11-27T00:52+01:00"
+  },
+  {
+   "id": "Twgi7PB591o",
+   "ficha": null,
+   "titulo": "Twgi7PB591o",
+   "variables": {
+    "hora": 12,
+    "dia_semana": "sábado",
+    "turno": "mañana"
+   },
+   "metricas": {
+    "yt_se_quedan": {
+     "valor": null,
+     "edad_h": null,
+     "provisional": false,
+     "ultima": null,
+     "ultima_edad_h": null
+    },
+    "tt_sigue_3s": {
+     "valor": null,
+     "edad_h": null,
+     "provisional": false,
+     "ultima": null,
+     "ultima_edad_h": null
+    },
+    "yt_seg_por_vista": {
+     "valor": null,
+     "edad_h": null,
+     "provisional": false,
+     "ultima": null,
+     "ultima_edad_h": null
+    },
+    "tt_medio_s": {
+     "valor": null,
+     "edad_h": null,
+     "provisional": false,
+     "ultima": null,
+     "ultima_edad_h": null
+    },
+    "tt_completo": {
+     "valor": null,
+     "edad_h": null,
+     "provisional": false,
+     "ultima": null,
+     "ultima_edad_h": null
+    },
+    "yt_pct_visto": {
+     "valor": null,
+     "edad_h": null,
+     "provisional": false,
+     "ultima": null,
+     "ultima_edad_h": null
+    },
+    "yt_vistas": {
+     "valor": null,
+     "edad_h": null,
+     "provisional": false,
+     "ultima": 1104,
+     "ultima_edad_h": 20.4
+    },
+    "tt_vistas": {
+     "valor": null,
+     "edad_h": null,
+     "provisional": false,
+     "ultima": null,
+     "ultima_edad_h": null
+    }
+   },
+   "publicado": "2026-11-28T12:54+01:00"
+  },
+  {
+   "id": "aSdDivCV7aE",
+   "ficha": null,
+   "titulo": "aSdDivCV7aE",
+   "variables": {
+    "hora": 13,
+    "dia_semana": "sábado",
+    "turno": "mañana"
+   },
+   "metricas": {
+    "yt_se_quedan": {
+     "valor": null,
+     "edad_h": null,
+     "provisional": false,
+     "ultima": null,
+     "ultima_edad_h": null
+    },
+    "tt_sigue_3s": {
+     "valor": null,
+     "edad_h": null,
+     "provisional": false,
+     "ultima": null,
+     "ultima_edad_h": null
+    },
+    "yt_seg_por_vista": {
+     "valor": null,
+     "edad_h": null,
+     "provisional": false,
+     "ultima": null,
+     "ultima_edad_h": null
+    },
+    "tt_medio_s": {
+     "valor": null,
+     "edad_h": null,
+     "provisional": false,
+     "ultima": null,
+     "ultima_edad_h": null
+    },
+    "tt_completo": {
+     "valor": null,
+     "edad_h": null,
+     "provisional": false,
+     "ultima": null,
+     "ultima_edad_h": null
+    },
+    "yt_pct_visto": {
+     "valor": null,
+     "edad_h": null,
+     "provisional": false,
+     "ultima": null,
+     "ultima_edad_h": null
+    },
+    "yt_vistas": {
+     "valor": null,
+     "edad_h": null,
+     "provisional": false,
+     "ultima": 1538,
+     "ultima_edad_h": 19.4
+    },
+    "tt_vistas": {
+     "valor": null,
+     "edad_h": null,
+     "provisional": false,
+     "ultima": null,
+     "ultima_edad_h": null
+    }
+   },
+   "publicado": "2026-11-28T13:55+01:00"
+  },
+  {
+   "id": "Tk51LhcT_UE",
+   "ficha": null,
+   "titulo": "Tk51LhcT_UE",
+   "variables": {
+    "hora": 14,
+    "dia_semana": "sábado",
+    "turno": "tarde"
+   },
+   "metricas": {
+    "yt_se_quedan": {
+     "valor": null,
+     "edad_h": null,
+     "provisional": false,
+     "ultima": null,
+     "ultima_edad_h": null
+    },
+    "tt_sigue_3s": {
+     "valor": null,
+     "edad_h": null,
+     "provisional": false,
+     "ultima": null,
+     "ultima_edad_h": null
+    },
+    "yt_seg_por_vista": {
+     "valor": null,
+     "edad_h": null,
+     "provisional": false,
+     "ultima": null,
+     "ultima_edad_h": null
+    },
+    "tt_medio_s": {
+     "valor": null,
+     "edad_h": null,
+     "provisional": false,
+     "ultima": null,
+     "ultima_edad_h": null
+    },
+    "tt_completo": {
+     "valor": null,
+     "edad_h": null,
+     "provisional": false,
+     "ultima": null,
+     "ultima_edad_h": null
+    },
+    "yt_pct_visto": {
+     "valor": null,
+     "edad_h": null,
+     "provisional": false,
+     "ultima": null,
+     "ultima_edad_h": null
+    },
+    "yt_vistas": {
+     "valor": null,
+     "edad_h": null,
+     "provisional": false,
+     "ultima": 2924,
+     "ultima_edad_h": 18.4
+    },
+    "tt_vistas": {
+     "valor": null,
+     "edad_h": null,
+     "provisional": false,
+     "ultima": null,
+     "ultima_edad_h": null
+    }
+   },
+   "publicado": "2026-11-28T14:55+01:00"
   },
   {
    "id": "7709510485921582358",
@@ -4594,7 +4801,7 @@
      "edad_h": 48,
      "provisional": false,
      "ultima": 276,
-     "ultima_edad_h": 234.3
+     "ultima_edad_h": 258.3
     }
    }
   },
@@ -4657,8 +4864,8 @@
      "valor": 280,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 281,
-     "ultima_edad_h": 204.3
+     "ultima": 282,
+     "ultima_edad_h": 228.3
     }
    }
   },
@@ -4722,7 +4929,7 @@
      "edad_h": 48,
      "provisional": false,
      "ultima": 245,
-     "ultima_edad_h": 139.2
+     "ultima_edad_h": 163.3
     }
    }
   },
@@ -4785,8 +4992,8 @@
      "valor": 3922,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 4005,
-     "ultima_edad_h": 138.2
+     "ultima": 4018,
+     "ultima_edad_h": 162.3
     }
    }
   },
@@ -4850,7 +5057,7 @@
      "edad_h": 48,
      "provisional": false,
      "ultima": 257,
-     "ultima_edad_h": 95.2
+     "ultima_edad_h": 119.3
     }
    }
   },
@@ -4914,7 +5121,7 @@
      "edad_h": 48,
      "provisional": false,
      "ultima": 289,
-     "ultima_edad_h": 93.7
+     "ultima_edad_h": 117.7
     }
    }
   },
@@ -4978,7 +5185,7 @@
      "edad_h": 48,
      "provisional": false,
      "ultima": 11,
-     "ultima_edad_h": 91.7
+     "ultima_edad_h": 115.8
     }
    }
   },
@@ -5042,7 +5249,7 @@
      "edad_h": 48,
      "provisional": false,
      "ultima": 12,
-     "ultima_edad_h": 89.7
+     "ultima_edad_h": 113.8
     }
    }
   },
@@ -5106,7 +5313,7 @@
      "edad_h": 48,
      "provisional": false,
      "ultima": 10,
-     "ultima_edad_h": 87.7
+     "ultima_edad_h": 111.8
     }
    }
   },
@@ -5170,7 +5377,7 @@
      "edad_h": 48,
      "provisional": false,
      "ultima": 5,
-     "ultima_edad_h": 85.7
+     "ultima_edad_h": 109.8
     }
    }
   },
@@ -5234,7 +5441,7 @@
      "edad_h": 48,
      "provisional": false,
      "ultima": 9,
-     "ultima_edad_h": 80.9
+     "ultima_edad_h": 105.0
     }
    }
   },
@@ -5298,7 +5505,7 @@
      "edad_h": 48,
      "provisional": false,
      "ultima": 10,
-     "ultima_edad_h": 71.2
+     "ultima_edad_h": 95.3
     }
    }
   },
@@ -5362,7 +5569,7 @@
      "edad_h": 48,
      "provisional": false,
      "ultima": 10,
-     "ultima_edad_h": 69.2
+     "ultima_edad_h": 93.3
     }
    }
   },
@@ -5422,11 +5629,11 @@
      "ultima_edad_h": null
     },
     "tt_vistas": {
-     "valor": 219,
-     "edad_h": 24,
-     "provisional": true,
+     "valor": 220,
+     "edad_h": 48,
+     "provisional": false,
      "ultima": 220,
-     "ultima_edad_h": 32.3
+     "ultima_edad_h": 56.3
     }
    }
   }
@@ -5437,77 +5644,80 @@
    "valor": "Ciencia",
    "metrica": "yt_se_quedan",
    "n": 3,
-   "n_resto": 11,
+   "n_resto": 16,
    "mediana": 64.8,
-   "mediana_resto": 63.5,
-   "diferencia": 1.2999999999999972,
+   "mediana_resto": 64.2,
+   "diferencia": 0.5999999999999943,
    "intervalo": [
-    -8.800000000000004,
-    28.299999999999997
+    -8.699999999999996,
+    20.199999999999996
    ],
-   "p": 0.554945054945055,
-   "p_minimo": 0.0027472527472527475,
+   "p": 0.5706914344685242,
+   "p_minimo": 0.0010319917440660474,
    "redes_coinciden": null,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
    "variable": "tema",
    "valor": "Cotidiano",
    "metrica": "yt_se_quedan",
-   "n": 3,
-   "n_resto": 11,
+   "n": 5,
+   "n_resto": 14,
    "mediana": 63.5,
-   "mediana_resto": 64.8,
-   "diferencia": -1.2999999999999972,
+   "mediana_resto": 66.05,
+   "diferencia": -2.549999999999997,
    "intervalo": [
-    -19.700000000000003,
-    21.1
+    -13.199999999999996,
+    12.350000000000009
    ],
-   "p": 1.0,
-   "p_minimo": 0.0027472527472527475,
+   "p": 0.8379772961816305,
+   "p_minimo": 8.599931200550395e-05,
    "redes_coinciden": null,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
    "variable": "tema",
    "valor": "Espacio",
    "metrica": "yt_se_quedan",
-   "n": 4,
-   "n_resto": 10,
-   "mediana": 69.45,
+   "n": 5,
+   "n_resto": 14,
+   "mediana": 71.5,
    "mediana_resto": 61.8,
-   "diferencia": 7.650000000000006,
+   "diferencia": 9.700000000000003,
    "intervalo": [
-    -14.600000000000001,
-    18.35000000000001
+    -10.200000000000003,
+    16.902500000000003
    ],
-   "p": 0.6353646353646354,
-   "p_minimo": 0.000999000999000999,
+   "p": 0.24871001031991744,
+   "p_minimo": 8.599931200550395e-05,
    "diferencia_otra_red": 22.0,
    "redes_coinciden": true,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
    "variable": "tema",
    "valor": "Histórico",
    "metrica": "yt_se_quedan",
-   "n": 2,
-   "n_resto": 12,
-   "mediana": 47.650000000000006,
-   "mediana_resto": 66.1,
-   "diferencia": -18.44999999999999,
-   "intervalo": null,
-   "p": 0.1978021978021978,
-   "p_minimo": 0.01098901098901099,
+   "n": 4,
+   "n_resto": 15,
+   "mediana": 56.45,
+   "mediana_resto": 64.9,
+   "diferencia": -8.450000000000003,
+   "intervalo": [
+    -28.15750000000001,
+    1.5
+   ],
+   "p": 0.17905056759545923,
+   "p_minimo": 0.00025799793601651185,
    "redes_coinciden": null,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
@@ -5515,17 +5725,17 @@
    "valor": "Misterio",
    "metrica": "yt_se_quedan",
    "n": 2,
-   "n_resto": 12,
+   "n_resto": 17,
    "mediana": 61.65,
-   "mediana_resto": 64.15,
-   "diferencia": -2.500000000000007,
+   "mediana_resto": 64.8,
+   "diferencia": -3.1499999999999986,
    "intervalo": null,
-   "p": 0.9230769230769231,
-   "p_minimo": 0.01098901098901099,
+   "p": 0.8304093567251462,
+   "p_minimo": 0.005847953216374269,
    "diferencia_otra_red": -22.0,
    "redes_coinciden": true,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
@@ -5533,76 +5743,82 @@
    "valor": "Ciencia",
    "metrica": "yt_seg_por_vista",
    "n": 3,
-   "n_resto": 10,
+   "n_resto": 15,
    "mediana": 23.9,
-   "mediana_resto": 21.700000000000003,
-   "diferencia": 2.1999999999999957,
+   "mediana_resto": 21.3,
+   "diferencia": 2.599999999999998,
    "intervalo": [
     -2.3999999999999986,
-    11.099999999999998
+    10.099999999999998
    ],
-   "p": 0.3706293706293706,
-   "p_minimo": 0.0034965034965034965,
+   "p": 0.3602941176470588,
+   "p_minimo": 0.0012254901960784314,
    "diferencia_otra_red": 2.940000000000003,
    "redes_coinciden": true,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
    "variable": "tema",
    "valor": "Cotidiano",
    "metrica": "yt_seg_por_vista",
-   "n": 2,
-   "n_resto": 11,
-   "mediana": 21.700000000000003,
-   "mediana_resto": 23.9,
-   "diferencia": -2.1999999999999957,
-   "intervalo": null,
-   "p": 0.7692307692307693,
-   "p_minimo": 0.01282051282051282,
+   "n": 4,
+   "n_resto": 14,
+   "mediana": 20.55,
+   "mediana_resto": 24.4,
+   "diferencia": -3.849999999999998,
+   "intervalo": [
+    -6.649999999999999,
+    3.3000000000000007
+   ],
+   "p": 0.5052287581699346,
+   "p_minimo": 0.000326797385620915,
    "redes_coinciden": null,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
    "variable": "tema",
    "valor": "Espacio",
    "metrica": "yt_seg_por_vista",
-   "n": 4,
-   "n_resto": 9,
-   "mediana": 26.35,
-   "mediana_resto": 22.5,
-   "diferencia": 3.8500000000000014,
+   "n": 5,
+   "n_resto": 13,
+   "mediana": 26.5,
+   "mediana_resto": 21.3,
+   "diferencia": 5.199999999999999,
    "intervalo": [
-    -3.549999999999997,
-    8.8
+    -4.800000000000001,
+    15.05499999999995
    ],
-   "p": 0.3300699300699301,
-   "p_minimo": 0.0013986013986013986,
+   "p": 0.1734360410830999,
+   "p_minimo": 0.00011671335200746966,
    "diferencia_otra_red": 3.3999999999999986,
    "redes_coinciden": true,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
    "variable": "tema",
    "valor": "Histórico",
    "metrica": "yt_seg_por_vista",
-   "n": 2,
-   "n_resto": 11,
-   "mediana": 14.6,
-   "mediana_resto": 23.9,
-   "diferencia": -9.299999999999999,
-   "intervalo": null,
-   "p": 0.10256410256410256,
-   "p_minimo": 0.01282051282051282,
+   "n": 4,
+   "n_resto": 14,
+   "mediana": 16.75,
+   "mediana_resto": 23.75,
+   "diferencia": -7.0,
+   "intervalo": [
+    -11.899999999999997,
+    2.057499999999994
+   ],
+   "p": 0.19215686274509805,
+   "p_minimo": 0.000326797385620915,
    "diferencia_otra_red": 2.504999999999999,
    "redes_coinciden": false,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
@@ -5610,17 +5826,17 @@
    "valor": "Misterio",
    "metrica": "yt_seg_por_vista",
    "n": 2,
-   "n_resto": 11,
+   "n_resto": 16,
    "mediana": 20.85,
-   "mediana_resto": 23.6,
-   "diferencia": -2.75,
+   "mediana_resto": 23.05,
+   "diferencia": -2.1999999999999993,
    "intervalo": null,
-   "p": 0.7692307692307693,
-   "p_minimo": 0.01282051282051282,
+   "p": 0.7320261437908496,
+   "p_minimo": 0.006535947712418301,
    "diferencia_otra_red": -6.484999999999999,
    "redes_coinciden": true,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
@@ -5628,33 +5844,33 @@
    "valor": "nicho",
    "metrica": "yt_se_quedan",
    "n": 2,
-   "n_resto": 12,
+   "n_resto": 17,
    "mediana": 59.35,
-   "mediana_resto": 66.1,
-   "diferencia": -6.749999999999993,
+   "mediana_resto": 64.9,
+   "diferencia": -5.550000000000004,
    "intervalo": null,
-   "p": 0.5494505494505495,
-   "p_minimo": 0.01098901098901099,
+   "p": 0.5029239766081871,
+   "p_minimo": 0.005847953216374269,
    "redes_coinciden": null,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
    "variable": "alcance",
    "valor": "universal",
    "metrica": "yt_se_quedan",
-   "n": 12,
+   "n": 17,
    "n_resto": 2,
-   "mediana": 66.1,
+   "mediana": 64.9,
    "mediana_resto": 59.35,
-   "diferencia": 6.749999999999993,
+   "diferencia": 5.550000000000004,
    "intervalo": null,
-   "p": 0.5494505494505495,
-   "p_minimo": 0.01098901098901099,
+   "p": 0.5029239766081871,
+   "p_minimo": 0.005847953216374269,
    "redes_coinciden": null,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
@@ -5662,35 +5878,35 @@
    "valor": "nicho",
    "metrica": "yt_seg_por_vista",
    "n": 2,
-   "n_resto": 11,
+   "n_resto": 16,
    "mediana": 20.1,
-   "mediana_resto": 23.9,
-   "diferencia": -3.799999999999997,
+   "mediana_resto": 23.75,
+   "diferencia": -3.6499999999999986,
    "intervalo": null,
-   "p": 0.5128205128205128,
-   "p_minimo": 0.01282051282051282,
+   "p": 0.5490196078431373,
+   "p_minimo": 0.006535947712418301,
    "diferencia_otra_red": 2.504999999999999,
    "redes_coinciden": false,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
    "variable": "alcance",
    "valor": "universal",
    "metrica": "yt_seg_por_vista",
-   "n": 11,
+   "n": 16,
    "n_resto": 2,
-   "mediana": 23.9,
+   "mediana": 23.75,
    "mediana_resto": 20.1,
-   "diferencia": 3.799999999999997,
+   "diferencia": 3.6499999999999986,
    "intervalo": null,
-   "p": 0.5128205128205128,
-   "p_minimo": 0.01282051282051282,
+   "p": 0.5490196078431373,
+   "p_minimo": 0.006535947712418301,
    "diferencia_otra_red": -2.504999999999999,
    "redes_coinciden": false,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
@@ -5698,72 +5914,75 @@
    "valor": "1500–1900",
    "metrica": "yt_se_quedan",
    "n": 1,
-   "n_resto": 13,
+   "n_resto": 18,
    "mediana": 60.1,
-   "mediana_resto": 64.8,
-   "diferencia": -4.699999999999996,
+   "mediana_resto": 64.85,
+   "diferencia": -4.749999999999993,
    "intervalo": null,
    "p": null,
-   "p_minimo": 0.07142857142857142,
+   "p_minimo": 0.05263157894736842,
    "redes_coinciden": null,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
    "variable": "epoca",
    "valor": "actual",
    "metrica": "yt_se_quedan",
-   "n": 6,
-   "n_resto": 8,
+   "n": 8,
+   "n_resto": 11,
    "mediana": 61.05,
-   "mediana_resto": 66.1,
-   "diferencia": -5.049999999999997,
+   "mediana_resto": 67.3,
+   "diferencia": -6.25,
    "intervalo": [
-    -20.060000000000002,
-    10.759999999999984
+    -14.25,
+    7.999999999999993
    ],
-   "p": 0.5727605727605728,
-   "p_minimo": 0.000333000333000333,
+   "p": 0.43258200513177014,
+   "p_minimo": 1.3230663385462147e-05,
    "redes_coinciden": null,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
    "variable": "epoca",
    "valor": "antigua",
    "metrica": "yt_se_quedan",
-   "n": 1,
-   "n_resto": 13,
-   "mediana": 52.0,
+   "n": 2,
+   "n_resto": 17,
+   "mediana": 59.65,
    "mediana_resto": 64.8,
-   "diferencia": -12.799999999999997,
+   "diferencia": -5.149999999999999,
    "intervalo": null,
-   "p": null,
-   "p_minimo": 0.07142857142857142,
+   "p": 0.6432748538011696,
+   "p_minimo": 0.005847953216374269,
    "diferencia_otra_red": -22.0,
    "redes_coinciden": true,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
    "variable": "epoca",
    "valor": "siglo XX",
    "metrica": "yt_se_quedan",
-   "n": 2,
-   "n_resto": 12,
-   "mediana": 57.300000000000004,
-   "mediana_resto": 64.15,
-   "diferencia": -6.850000000000001,
-   "intervalo": null,
-   "p": 0.7912087912087912,
-   "p_minimo": 0.01098901098901099,
+   "n": 4,
+   "n_resto": 15,
+   "mediana": 62.55,
+   "mediana_resto": 64.8,
+   "diferencia": -2.25,
+   "intervalo": [
+    -24.9,
+    14.600000000000009
+   ],
+   "p": 0.9471104231166151,
+   "p_minimo": 0.00025799793601651185,
    "diferencia_otra_red": 22.0,
    "redes_coinciden": false,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
@@ -5771,19 +5990,19 @@
    "valor": "sin época",
    "metrica": "yt_se_quedan",
    "n": 4,
-   "n_resto": 10,
+   "n_resto": 15,
    "mediana": 69.45,
-   "mediana_resto": 59.35,
-   "diferencia": 10.100000000000001,
+   "mediana_resto": 60.1,
+   "diferencia": 9.350000000000001,
    "intervalo": [
-    0.0,
-    23.950000000000003
+    0.8500000000000085,
+    18.739999999999966
    ],
-   "p": 0.10589410589410589,
-   "p_minimo": 0.000999000999000999,
+   "p": 0.09649122807017543,
+   "p_minimo": 0.00025799793601651185,
    "redes_coinciden": null,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
@@ -5791,74 +6010,77 @@
    "valor": "1500–1900",
    "metrica": "yt_seg_por_vista",
    "n": 1,
-   "n_resto": 12,
+   "n_resto": 17,
    "mediana": 17.7,
-   "mediana_resto": 23.75,
-   "diferencia": -6.050000000000001,
+   "mediana_resto": 23.6,
+   "diferencia": -5.900000000000002,
    "intervalo": null,
    "p": null,
-   "p_minimo": 0.07692307692307693,
+   "p_minimo": 0.05555555555555555,
    "diferencia_otra_red": 2.504999999999999,
    "redes_coinciden": false,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
    "variable": "epoca",
    "valor": "actual",
    "metrica": "yt_seg_por_vista",
-   "n": 5,
-   "n_resto": 8,
-   "mediana": 22.5,
-   "mediana_resto": 25.049999999999997,
-   "diferencia": -2.549999999999997,
+   "n": 7,
+   "n_resto": 11,
+   "mediana": 21.3,
+   "mediana_resto": 26.2,
+   "diferencia": -4.899999999999999,
    "intervalo": [
-    -6.899999999999999,
-    5.699999999999999
+    -7.199999999999999,
+    4.800000000000001
    ],
-   "p": 0.43512043512043513,
-   "p_minimo": 0.000777000777000777,
+   "p": 0.2854449472096531,
+   "p_minimo": 3.1422825540472596e-05,
    "diferencia_otra_red": -9.035,
    "redes_coinciden": true,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
    "variable": "epoca",
    "valor": "antigua",
    "metrica": "yt_seg_por_vista",
-   "n": 1,
-   "n_resto": 12,
-   "mediana": 16.8,
-   "mediana_resto": 23.75,
-   "diferencia": -6.949999999999999,
+   "n": 2,
+   "n_resto": 16,
+   "mediana": 22.5,
+   "mediana_resto": 23.05,
+   "diferencia": -0.5500000000000007,
    "intervalo": null,
-   "p": null,
-   "p_minimo": 0.07692307692307693,
+   "p": 0.9411764705882353,
+   "p_minimo": 0.006535947712418301,
    "diferencia_otra_red": -1.7850000000000001,
    "redes_coinciden": true,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
    "variable": "epoca",
    "valor": "siglo XX",
    "metrica": "yt_seg_por_vista",
-   "n": 2,
-   "n_resto": 11,
-   "mediana": 19.0,
-   "mediana_resto": 23.6,
-   "diferencia": -4.600000000000001,
-   "intervalo": null,
-   "p": 0.7692307692307693,
-   "p_minimo": 0.01282051282051282,
+   "n": 4,
+   "n_resto": 14,
+   "mediana": 21.15,
+   "mediana_resto": 23.05,
+   "diferencia": -1.9000000000000021,
+   "intervalo": [
+    -10.749999999999998,
+    12.809999999999995
+   ],
+   "p": 0.8784313725490196,
+   "p_minimo": 0.000326797385620915,
    "diferencia_otra_red": 5.734999999999999,
    "redes_coinciden": false,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
@@ -5866,95 +6088,95 @@
    "valor": "sin época",
    "metrica": "yt_seg_por_vista",
    "n": 4,
-   "n_resto": 9,
+   "n_resto": 14,
    "mediana": 26.45,
-   "mediana_resto": 19.8,
-   "diferencia": 6.649999999999999,
+   "mediana_resto": 20.55,
+   "diferencia": 5.899999999999999,
    "intervalo": [
-    1.5500000000000007,
-    11.249999999999996
+    1.9424999999999921,
+    9.849999999999998
    ],
-   "p": 0.019580419580419582,
-   "p_minimo": 0.0013986013986013986,
+   "p": 0.06143790849673202,
+   "p_minimo": 0.000326797385620915,
    "diferencia_otra_red": -0.7200000000000006,
    "redes_coinciden": false,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
    "variable": "gancho",
    "valor": "contraste",
    "metrica": "yt_se_quedan",
-   "n": 4,
-   "n_resto": 10,
-   "mediana": 65.8,
-   "mediana_resto": 64.15,
-   "diferencia": 1.6499999999999915,
+   "n": 5,
+   "n_resto": 14,
+   "mediana": 60.1,
+   "mediana_resto": 64.85,
+   "diferencia": -4.749999999999993,
    "intervalo": [
-    -20.099999999999994,
-    16.85
+    -28.299999999999997,
+    12.899999999999999
    ],
-   "p": 1.0,
-   "p_minimo": 0.000999000999000999,
+   "p": 0.739250085999312,
+   "p_minimo": 8.599931200550395e-05,
    "diferencia_otra_red": 22.0,
-   "redes_coinciden": true,
+   "redes_coinciden": false,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
    "variable": "gancho",
    "valor": "dato",
    "metrica": "yt_se_quedan",
-   "n": 6,
-   "n_resto": 8,
-   "mediana": 64.15,
-   "mediana_resto": 65.7,
-   "diferencia": -1.5499999999999972,
+   "n": 8,
+   "n_resto": 11,
+   "mediana": 66.05,
+   "mediana_resto": 60.1,
+   "diferencia": 5.949999999999996,
    "intervalo": [
-    -14.299999999999997,
-    14.949999999999996
+    -7.1499999999999915,
+    14.600000000000009
    ],
-   "p": 0.9497169497169498,
-   "p_minimo": 0.000333000333000333,
+   "p": 0.6201405701108726,
+   "p_minimo": 1.3230663385462147e-05,
    "redes_coinciden": null,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
    "variable": "gancho",
    "valor": "negación",
    "metrica": "yt_se_quedan",
-   "n": 1,
-   "n_resto": 13,
-   "mediana": 71.3,
-   "mediana_resto": 63.5,
-   "diferencia": 7.799999999999997,
+   "n": 2,
+   "n_resto": 17,
+   "mediana": 64.95,
+   "mediana_resto": 64.8,
+   "diferencia": 0.15000000000000568,
    "intervalo": null,
-   "p": null,
-   "p_minimo": 0.07142857142857142,
+   "p": 0.9590643274853801,
+   "p_minimo": 0.005847953216374269,
    "redes_coinciden": null,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
    "variable": "gancho",
    "valor": "orden",
    "metrica": "yt_se_quedan",
-   "n": 1,
-   "n_resto": 13,
-   "mediana": 80.3,
+   "n": 2,
+   "n_resto": 17,
+   "mediana": 72.6,
    "mediana_resto": 63.5,
-   "diferencia": 16.799999999999997,
+   "diferencia": 9.099999999999994,
    "intervalo": null,
-   "p": null,
-   "p_minimo": 0.07142857142857142,
+   "p": 0.22807017543859648,
+   "p_minimo": 0.005847953216374269,
    "redes_coinciden": null,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
@@ -5962,16 +6184,16 @@
    "valor": "pregunta",
    "metrica": "yt_se_quedan",
    "n": 1,
-   "n_resto": 13,
+   "n_resto": 18,
    "mediana": 47.7,
-   "mediana_resto": 64.8,
-   "diferencia": -17.099999999999994,
+   "mediana_resto": 64.85,
+   "diferencia": -17.14999999999999,
    "intervalo": null,
    "p": null,
-   "p_minimo": 0.07142857142857142,
+   "p_minimo": 0.05263157894736842,
    "redes_coinciden": null,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
@@ -5979,95 +6201,95 @@
    "valor": "reto",
    "metrica": "yt_se_quedan",
    "n": 1,
-   "n_resto": 13,
+   "n_resto": 18,
    "mediana": 52.0,
-   "mediana_resto": 64.8,
-   "diferencia": -12.799999999999997,
+   "mediana_resto": 64.85,
+   "diferencia": -12.849999999999994,
    "intervalo": null,
    "p": null,
-   "p_minimo": 0.07142857142857142,
+   "p_minimo": 0.05263157894736842,
    "diferencia_otra_red": -22.0,
    "redes_coinciden": true,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
    "variable": "gancho",
    "valor": "contraste",
    "metrica": "yt_seg_por_vista",
-   "n": 4,
-   "n_resto": 9,
-   "mediana": 21.95,
+   "n": 5,
+   "n_resto": 13,
+   "mediana": 17.7,
    "mediana_resto": 23.6,
-   "diferencia": -1.6500000000000021,
+   "diferencia": -5.900000000000002,
    "intervalo": [
-    -10.299999999999999,
-    6.399999999999999
+    -11.0,
+    4.899999999999999
    ],
-   "p": 0.8251748251748252,
-   "p_minimo": 0.0013986013986013986,
+   "p": 0.2887488328664799,
+   "p_minimo": 0.00011671335200746966,
    "diferencia_otra_red": 4.474999999999998,
    "redes_coinciden": false,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
    "variable": "gancho",
    "valor": "dato",
    "metrica": "yt_seg_por_vista",
-   "n": 5,
-   "n_resto": 8,
-   "mediana": 23.6,
-   "mediana_resto": 22.35,
-   "diferencia": 1.25,
+   "n": 7,
+   "n_resto": 11,
+   "mediana": 23.9,
+   "mediana_resto": 19.8,
+   "diferencia": 4.099999999999998,
    "intervalo": [
-    -4.397500000000022,
-    6.649999999999999
+    -2.3000000000000007,
+    9.0
    ],
-   "p": 1.0,
-   "p_minimo": 0.000777000777000777,
+   "p": 0.2109100050276521,
+   "p_minimo": 3.1422825540472596e-05,
    "diferencia_otra_red": -3.210000000000001,
    "redes_coinciden": false,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
    "variable": "gancho",
    "valor": "negación",
    "metrica": "yt_seg_por_vista",
-   "n": 1,
-   "n_resto": 12,
-   "mediana": 24.9,
+   "n": 2,
+   "n_resto": 16,
+   "mediana": 22.1,
    "mediana_resto": 23.05,
-   "diferencia": 1.8499999999999979,
+   "diferencia": -0.9499999999999993,
    "intervalo": null,
-   "p": null,
-   "p_minimo": 0.07692307692307693,
+   "p": 0.9411764705882353,
+   "p_minimo": 0.006535947712418301,
    "diferencia_otra_red": -9.035,
-   "redes_coinciden": false,
+   "redes_coinciden": true,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
    "variable": "gancho",
    "valor": "orden",
    "metrica": "yt_seg_por_vista",
-   "n": 1,
-   "n_resto": 12,
-   "mediana": 29.4,
+   "n": 2,
+   "n_resto": 16,
+   "mediana": 25.35,
    "mediana_resto": 23.05,
-   "diferencia": 6.349999999999998,
+   "diferencia": 2.3000000000000007,
    "intervalo": null,
-   "p": null,
-   "p_minimo": 0.07692307692307693,
+   "p": 0.47058823529411764,
+   "p_minimo": 0.006535947712418301,
    "diferencia_otra_red": 8.355,
    "redes_coinciden": true,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
@@ -6075,16 +6297,16 @@
    "valor": "pregunta",
    "metrica": "yt_seg_por_vista",
    "n": 1,
-   "n_resto": 12,
+   "n_resto": 17,
    "mediana": 19.8,
-   "mediana_resto": 23.75,
-   "diferencia": -3.9499999999999993,
+   "mediana_resto": 23.6,
+   "diferencia": -3.8000000000000007,
    "intervalo": null,
    "p": null,
-   "p_minimo": 0.07692307692307693,
+   "p_minimo": 0.05555555555555555,
    "redes_coinciden": null,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
@@ -6092,101 +6314,101 @@
    "valor": "reto",
    "metrica": "yt_seg_por_vista",
    "n": 1,
-   "n_resto": 12,
+   "n_resto": 17,
    "mediana": 16.8,
-   "mediana_resto": 23.75,
-   "diferencia": -6.949999999999999,
+   "mediana_resto": 23.6,
+   "diferencia": -6.800000000000001,
    "intervalo": null,
    "p": null,
-   "p_minimo": 0.07692307692307693,
+   "p_minimo": 0.05555555555555555,
    "diferencia_otra_red": -1.7850000000000001,
    "redes_coinciden": true,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
    "variable": "gancho_persona",
    "valor": "impersonal",
    "metrica": "yt_se_quedan",
-   "n": 10,
-   "n_resto": 4,
-   "mediana": 66.1,
-   "mediana_resto": 49.85,
-   "diferencia": 16.249999999999993,
+   "n": 13,
+   "n_resto": 6,
+   "mediana": 67.3,
+   "mediana_resto": 55.3,
+   "diferencia": 12.0,
    "intervalo": [
-    -6.800000000000004,
-    29.950000000000003
+    -2.1500000000000057,
+    22.494999999999955
    ],
-   "p": 0.3036963036963037,
-   "p_minimo": 0.000999000999000999,
+   "p": 0.1855373728438744,
+   "p_minimo": 3.685684800235884e-05,
    "diferencia_otra_red": 22.0,
    "redes_coinciden": true,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
    "variable": "gancho_persona",
    "valor": "tú",
    "metrica": "yt_se_quedan",
-   "n": 4,
-   "n_resto": 10,
-   "mediana": 49.85,
-   "mediana_resto": 66.1,
-   "diferencia": -16.249999999999993,
+   "n": 6,
+   "n_resto": 13,
+   "mediana": 55.3,
+   "mediana_resto": 67.3,
+   "diferencia": -12.0,
    "intervalo": [
-    -29.950000000000003,
-    6.800000000000004
+    -23.599999999999994,
+    2.6500000000000057
    ],
-   "p": 0.3036963036963037,
-   "p_minimo": 0.000999000999000999,
+   "p": 0.1855373728438744,
+   "p_minimo": 3.685684800235884e-05,
    "diferencia_otra_red": -22.0,
    "redes_coinciden": true,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
    "variable": "gancho_persona",
    "valor": "impersonal",
    "metrica": "yt_seg_por_vista",
-   "n": 9,
-   "n_resto": 4,
-   "mediana": 23.9,
-   "mediana_resto": 18.3,
-   "diferencia": 5.599999999999998,
+   "n": 12,
+   "n_resto": 6,
+   "mediana": 24.4,
+   "mediana_resto": 19.55,
+   "diferencia": 4.849999999999998,
    "intervalo": [
-    -4.5,
-    12.049999999999999
+    -0.6000000000000014,
+    9.399999999999999
    ],
-   "p": 0.413986013986014,
-   "p_minimo": 0.0013986013986013986,
+   "p": 0.21288515406162464,
+   "p_minimo": 5.3867700926524454e-05,
    "diferencia_otra_red": -3.6450000000000014,
    "redes_coinciden": false,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
    "variable": "gancho_persona",
    "valor": "tú",
    "metrica": "yt_seg_por_vista",
-   "n": 4,
-   "n_resto": 9,
-   "mediana": 18.3,
-   "mediana_resto": 23.9,
-   "diferencia": -5.599999999999998,
+   "n": 6,
+   "n_resto": 12,
+   "mediana": 19.55,
+   "mediana_resto": 24.4,
+   "diferencia": -4.849999999999998,
    "intervalo": [
-    -12.049999999999999,
-    4.5
+    -9.5025,
+    0.4499999999999993
    ],
-   "p": 0.413986013986014,
-   "p_minimo": 0.0013986013986013986,
+   "p": 0.21288515406162464,
+   "p_minimo": 5.3867700926524454e-05,
    "diferencia_otra_red": 3.6450000000000014,
    "redes_coinciden": false,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
@@ -6194,20 +6416,20 @@
    "valor": true,
    "metrica": "yt_se_quedan",
    "n": 4,
-   "n_resto": 10,
+   "n_resto": 15,
    "mediana": 54.5,
-   "mediana_resto": 66.1,
-   "diferencia": -11.599999999999994,
+   "mediana_resto": 64.9,
+   "diferencia": -10.400000000000006,
    "intervalo": [
-    -30.099999999999994,
-    11.350000000000001
+    -27.050000000000004,
+    12.0
    ],
-   "p": 0.3036963036963037,
-   "p_minimo": 0.000999000999000999,
+   "p": 0.29850361197110425,
+   "p_minimo": 0.00025799793601651185,
    "diferencia_otra_red": 22.0,
    "redes_coinciden": false,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
@@ -6215,72 +6437,72 @@
    "valor": true,
    "metrica": "yt_seg_por_vista",
    "n": 4,
-   "n_resto": 9,
+   "n_resto": 14,
    "mediana": 19.05,
-   "mediana_resto": 23.9,
-   "diferencia": -4.849999999999998,
+   "mediana_resto": 23.2,
+   "diferencia": -4.149999999999999,
    "intervalo": [
-    -12.210000000000004,
-    3.8000000000000007
+    -12.049999999999997,
+    3.7524999999999977
    ],
-   "p": 0.3300699300699301,
-   "p_minimo": 0.0013986013986013986,
+   "p": 0.27712418300653596,
+   "p_minimo": 0.000326797385620915,
    "diferencia_otra_red": 5.734999999999999,
    "redes_coinciden": false,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
    "variable": "gancho_negacion",
    "valor": true,
    "metrica": "yt_se_quedan",
-   "n": 1,
-   "n_resto": 13,
-   "mediana": 71.3,
-   "mediana_resto": 63.5,
-   "diferencia": 7.799999999999997,
-   "intervalo": null,
-   "p": null,
-   "p_minimo": 0.07142857142857142,
-   "redes_coinciden": null,
-   "replicado": false,
-   "comparaciones": 75,
-   "nivel": "pista"
-  },
-  {
-   "variable": "gancho_negacion",
-   "valor": true,
-   "metrica": "yt_seg_por_vista",
-   "n": 1,
-   "n_resto": 12,
-   "mediana": 24.9,
-   "mediana_resto": 23.05,
-   "diferencia": 1.8499999999999979,
-   "intervalo": null,
-   "p": null,
-   "p_minimo": 0.07692307692307693,
-   "diferencia_otra_red": -9.035,
-   "redes_coinciden": false,
-   "replicado": false,
-   "comparaciones": 75,
-   "nivel": "pista"
-  },
-  {
-   "variable": "gancho_pregunta",
-   "valor": true,
-   "metrica": "yt_se_quedan",
-   "n": 1,
-   "n_resto": 13,
-   "mediana": 47.7,
+   "n": 2,
+   "n_resto": 17,
+   "mediana": 64.95,
    "mediana_resto": 64.8,
-   "diferencia": -17.099999999999994,
+   "diferencia": 0.15000000000000568,
    "intervalo": null,
-   "p": null,
-   "p_minimo": 0.07142857142857142,
+   "p": 0.9590643274853801,
+   "p_minimo": 0.005847953216374269,
    "redes_coinciden": null,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
+   "nivel": "pista"
+  },
+  {
+   "variable": "gancho_negacion",
+   "valor": true,
+   "metrica": "yt_seg_por_vista",
+   "n": 2,
+   "n_resto": 16,
+   "mediana": 22.1,
+   "mediana_resto": 23.05,
+   "diferencia": -0.9499999999999993,
+   "intervalo": null,
+   "p": 0.9411764705882353,
+   "p_minimo": 0.006535947712418301,
+   "diferencia_otra_red": -9.035,
+   "redes_coinciden": true,
+   "replicado": false,
+   "comparaciones": 85,
+   "nivel": "pista"
+  },
+  {
+   "variable": "gancho_pregunta",
+   "valor": true,
+   "metrica": "yt_se_quedan",
+   "n": 1,
+   "n_resto": 18,
+   "mediana": 47.7,
+   "mediana_resto": 64.85,
+   "diferencia": -17.14999999999999,
+   "intervalo": null,
+   "p": null,
+   "p_minimo": 0.05263157894736842,
+   "redes_coinciden": null,
+   "replicado": false,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
@@ -6288,16 +6510,16 @@
    "valor": true,
    "metrica": "yt_seg_por_vista",
    "n": 1,
-   "n_resto": 12,
+   "n_resto": 17,
    "mediana": 19.8,
-   "mediana_resto": 23.75,
-   "diferencia": -3.9499999999999993,
+   "mediana_resto": 23.6,
+   "diferencia": -3.8000000000000007,
    "intervalo": null,
    "p": null,
-   "p_minimo": 0.07692307692307693,
+   "p_minimo": 0.05555555555555555,
    "redes_coinciden": null,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
@@ -6305,36 +6527,36 @@
    "valor": "lugar",
    "metrica": "yt_se_quedan",
    "n": 1,
-   "n_resto": 13,
+   "n_resto": 18,
    "mediana": 58.6,
-   "mediana_resto": 64.8,
-   "diferencia": -6.199999999999996,
+   "mediana_resto": 64.85,
+   "diferencia": -6.249999999999993,
    "intervalo": null,
    "p": null,
-   "p_minimo": 0.07142857142857142,
+   "p_minimo": 0.05263157894736842,
    "redes_coinciden": null,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
    "variable": "f0_sujeto",
    "valor": "objeto",
    "metrica": "yt_se_quedan",
-   "n": 10,
+   "n": 15,
    "n_resto": 4,
-   "mediana": 66.1,
+   "mediana": 64.9,
    "mediana_resto": 61.05,
-   "diferencia": 5.049999999999997,
+   "diferencia": 3.8500000000000085,
    "intervalo": [
-    -12.299999999999997,
-    18.14999999999999
+    -12.305,
+    17.099999999999994
    ],
-   "p": 0.8391608391608392,
-   "p_minimo": 0.000999000999000999,
+   "p": 0.75,
+   "p_minimo": 0.00025799793601651185,
    "redes_coinciden": null,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
@@ -6342,19 +6564,19 @@
    "valor": "persona",
    "metrica": "yt_se_quedan",
    "n": 3,
-   "n_resto": 11,
+   "n_resto": 16,
    "mediana": 63.5,
-   "mediana_resto": 64.8,
-   "diferencia": -1.2999999999999972,
+   "mediana_resto": 64.85,
+   "diferencia": -1.3499999999999943,
    "intervalo": [
-    -19.700000000000003,
-    21.1
+    -19.599999999999994,
+    19.6
    ],
    "p": 1.0,
-   "p_minimo": 0.0027472527472527475,
+   "p_minimo": 0.0010319917440660474,
    "redes_coinciden": null,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
@@ -6362,36 +6584,36 @@
    "valor": "lugar",
    "metrica": "yt_seg_por_vista",
    "n": 1,
-   "n_resto": 12,
+   "n_resto": 17,
    "mediana": 22.5,
-   "mediana_resto": 23.75,
-   "diferencia": -1.25,
+   "mediana_resto": 23.6,
+   "diferencia": -1.1000000000000014,
    "intervalo": null,
    "p": null,
-   "p_minimo": 0.07692307692307693,
+   "p_minimo": 0.05555555555555555,
    "redes_coinciden": null,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
    "variable": "f0_sujeto",
    "valor": "objeto",
    "metrica": "yt_seg_por_vista",
-   "n": 10,
+   "n": 15,
    "n_resto": 3,
-   "mediana": 24.4,
+   "mediana": 23.9,
    "mediana_resto": 22.5,
-   "diferencia": 1.8999999999999986,
+   "diferencia": 1.3999999999999986,
    "intervalo": [
-    -5.699999999999999,
-    5.7499999999999964
+    -4.800000000000001,
+    6.399999999999999
    ],
-   "p": 0.6923076923076923,
-   "p_minimo": 0.0034965034965034965,
+   "p": 0.8235294117647058,
+   "p_minimo": 0.0012254901960784314,
    "redes_coinciden": null,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
@@ -6399,745 +6621,760 @@
    "valor": "persona",
    "metrica": "yt_seg_por_vista",
    "n": 2,
+   "n_resto": 16,
+   "mediana": 21.700000000000003,
+   "mediana_resto": 23.2,
+   "diferencia": -1.4999999999999964,
+   "intervalo": null,
+   "p": 0.8366013071895425,
+   "p_minimo": 0.006535947712418301,
+   "redes_coinciden": null,
+   "replicado": false,
+   "comparaciones": 85,
+   "nivel": "pista"
+  },
+  {
+   "variable": "f0_literal",
+   "valor": true,
+   "metrica": "yt_se_quedan",
+   "n": 17,
+   "n_resto": 2,
+   "mediana": 64.8,
+   "mediana_resto": 65.8,
+   "diferencia": -1.0,
+   "intervalo": null,
+   "p": 0.7368421052631579,
+   "p_minimo": 0.005847953216374269,
+   "redes_coinciden": null,
+   "replicado": false,
+   "comparaciones": 85,
+   "nivel": "pista"
+  },
+  {
+   "variable": "f0_literal",
+   "valor": true,
+   "metrica": "yt_seg_por_vista",
+   "n": 16,
+   "n_resto": 2,
+   "mediana": 23.05,
+   "mediana_resto": 21.95,
+   "diferencia": 1.1000000000000014,
+   "intervalo": null,
+   "p": 0.9411764705882353,
+   "p_minimo": 0.006535947712418301,
+   "diferencia_otra_red": -2.504999999999999,
+   "redes_coinciden": false,
+   "replicado": false,
+   "comparaciones": 85,
+   "nivel": "pista"
+  },
+  {
+   "variable": "estructura",
+   "valor": "cadena de datos",
+   "metrica": "yt_se_quedan",
+   "n": 3,
+   "n_resto": 16,
+   "mediana": 52.8,
+   "mediana_resto": 64.85,
+   "diferencia": -12.049999999999997,
+   "intervalo": [
+    -21.849999999999994,
+    17.849999999999994
+   ],
+   "p": 0.6986584107327142,
+   "p_minimo": 0.0010319917440660474,
+   "redes_coinciden": null,
+   "replicado": false,
+   "comparaciones": 85,
+   "nivel": "pista"
+  },
+  {
+   "variable": "estructura",
+   "valor": "comparación",
+   "metrica": "yt_se_quedan",
+   "n": 5,
+   "n_resto": 14,
+   "mediana": 67.4,
+   "mediana_resto": 61.8,
+   "diferencia": 5.6000000000000085,
+   "intervalo": [
+    -24.15,
+    15.799999999999997
+   ],
+   "p": 0.48787409700722395,
+   "p_minimo": 8.599931200550395e-05,
+   "diferencia_otra_red": 22.0,
+   "redes_coinciden": true,
+   "replicado": false,
+   "comparaciones": 85,
+   "nivel": "pista"
+  },
+  {
+   "variable": "estructura",
+   "valor": "experimento",
+   "metrica": "yt_se_quedan",
+   "n": 5,
+   "n_resto": 14,
+   "mediana": 64.8,
+   "mediana_resto": 63.7,
+   "diferencia": 1.0999999999999943,
+   "intervalo": [
+    -7.0,
+    12.804999999999993
+   ],
+   "p": 0.7008083935328517,
+   "p_minimo": 8.599931200550395e-05,
+   "redes_coinciden": null,
+   "replicado": false,
+   "comparaciones": 85,
+   "nivel": "pista"
+  },
+  {
+   "variable": "estructura",
+   "valor": "metáfora visual",
+   "metrica": "yt_se_quedan",
+   "n": 1,
+   "n_resto": 18,
+   "mediana": 47.7,
+   "mediana_resto": 64.85,
+   "diferencia": -17.14999999999999,
+   "intervalo": null,
+   "p": null,
+   "p_minimo": 0.05263157894736842,
+   "redes_coinciden": null,
+   "replicado": false,
+   "comparaciones": 85,
+   "nivel": "pista"
+  },
+  {
+   "variable": "estructura",
+   "valor": "misterio por pistas",
+   "metrica": "yt_se_quedan",
+   "n": 3,
+   "n_resto": 16,
+   "mediana": 58.6,
+   "mediana_resto": 64.85,
+   "diferencia": -6.249999999999993,
+   "intervalo": [
+    -15.299999999999997,
+    8.849999999999994
+   ],
+   "p": 0.5706914344685242,
+   "p_minimo": 0.0010319917440660474,
+   "diferencia_otra_red": -22.0,
+   "redes_coinciden": true,
+   "replicado": false,
+   "comparaciones": 85,
+   "nivel": "pista"
+  },
+  {
+   "variable": "estructura",
+   "valor": "reconstrucción",
+   "metrica": "yt_se_quedan",
+   "n": 2,
+   "n_resto": 17,
+   "mediana": 66.2,
+   "mediana_resto": 64.8,
+   "diferencia": 1.4000000000000057,
+   "intervalo": null,
+   "p": 0.6432748538011696,
+   "p_minimo": 0.005847953216374269,
+   "redes_coinciden": null,
+   "replicado": false,
+   "comparaciones": 85,
+   "nivel": "pista"
+  },
+  {
+   "variable": "estructura",
+   "valor": "cadena de datos",
+   "metrica": "yt_seg_por_vista",
+   "n": 3,
+   "n_resto": 15,
+   "mediana": 15.8,
+   "mediana_resto": 23.6,
+   "diferencia": -7.800000000000001,
+   "intervalo": [
+    -10.399999999999999,
+    8.099999999999998
+   ],
+   "p": 0.49754901960784315,
+   "p_minimo": 0.0012254901960784314,
+   "diferencia_otra_red": 8.355,
+   "redes_coinciden": false,
+   "replicado": false,
+   "comparaciones": 85,
+   "nivel": "pista"
+  },
+  {
+   "variable": "estructura",
+   "valor": "comparación",
+   "metrica": "yt_seg_por_vista",
+   "n": 5,
+   "n_resto": 13,
+   "mediana": 26.5,
+   "mediana_resto": 21.3,
+   "diferencia": 5.199999999999999,
+   "intervalo": [
+    -7.800000000000001,
+    8.8
+   ],
+   "p": 0.2887488328664799,
+   "p_minimo": 0.00011671335200746966,
+   "diferencia_otra_red": 3.3999999999999986,
+   "redes_coinciden": true,
+   "replicado": false,
+   "comparaciones": 85,
+   "nivel": "pista"
+  },
+  {
+   "variable": "estructura",
+   "valor": "experimento",
+   "metrica": "yt_seg_por_vista",
+   "n": 4,
+   "n_resto": 14,
+   "mediana": 23.05,
+   "mediana_resto": 22.35,
+   "diferencia": 0.6999999999999993,
+   "intervalo": [
+    -4.199999999999999,
+    5.599999999999998
+   ],
+   "p": 1.0,
+   "p_minimo": 0.000326797385620915,
+   "diferencia_otra_red": -3.1950000000000003,
+   "redes_coinciden": false,
+   "replicado": false,
+   "comparaciones": 85,
+   "nivel": "pista"
+  },
+  {
+   "variable": "estructura",
+   "valor": "metáfora visual",
+   "metrica": "yt_seg_por_vista",
+   "n": 1,
+   "n_resto": 17,
+   "mediana": 19.8,
+   "mediana_resto": 23.6,
+   "diferencia": -3.8000000000000007,
+   "intervalo": null,
+   "p": null,
+   "p_minimo": 0.05555555555555555,
+   "redes_coinciden": null,
+   "replicado": false,
+   "comparaciones": 85,
+   "nivel": "pista"
+  },
+  {
+   "variable": "estructura",
+   "valor": "misterio por pistas",
+   "metrica": "yt_seg_por_vista",
+   "n": 3,
+   "n_resto": 15,
+   "mediana": 19.3,
+   "mediana_resto": 23.6,
+   "diferencia": -4.300000000000001,
+   "intervalo": [
+    -9.399999999999999,
+    3.599999999999998
+   ],
+   "p": 0.49754901960784315,
+   "p_minimo": 0.0012254901960784314,
+   "diferencia_otra_red": -6.484999999999999,
+   "redes_coinciden": true,
+   "replicado": false,
+   "comparaciones": 85,
+   "nivel": "pista"
+  },
+  {
+   "variable": "estructura",
+   "valor": "reconstrucción",
+   "metrica": "yt_seg_por_vista",
+   "n": 2,
+   "n_resto": 16,
+   "mediana": 28.15,
+   "mediana_resto": 23.05,
+   "diferencia": 5.099999999999998,
+   "intervalo": null,
+   "p": 0.6405228758169934,
+   "p_minimo": 0.006535947712418301,
+   "diferencia_otra_red": 2.504999999999999,
+   "redes_coinciden": true,
+   "replicado": false,
+   "comparaciones": 85,
+   "nivel": "pista"
+  },
+  {
+   "variable": "remate",
+   "valor": "bucle",
+   "metrica": "yt_se_quedan",
+   "n": 3,
+   "n_resto": 16,
+   "mediana": 58.6,
+   "mediana_resto": 64.85,
+   "diferencia": -6.249999999999993,
+   "intervalo": [
+    -21.799999999999997,
+    9.049999999999997
+   ],
+   "p": 0.49742002063983487,
+   "p_minimo": 0.0010319917440660474,
+   "redes_coinciden": null,
+   "replicado": false,
+   "comparaciones": 85,
+   "nivel": "pista"
+  },
+  {
+   "variable": "remate",
+   "valor": "consejo",
+   "metrica": "yt_se_quedan",
+   "n": 4,
+   "n_resto": 15,
+   "mediana": 72.30000000000001,
+   "mediana_resto": 63.5,
+   "diferencia": 8.800000000000011,
+   "intervalo": [
+    -10.999999999999993,
+    21.1
+   ],
+   "p": 0.29850361197110425,
+   "p_minimo": 0.00025799793601651185,
+   "redes_coinciden": null,
+   "replicado": false,
+   "comparaciones": 85,
+   "nivel": "pista"
+  },
+  {
+   "variable": "remate",
+   "valor": "dato",
+   "metrica": "yt_se_quedan",
+   "n": 3,
+   "n_resto": 16,
+   "mediana": 60.1,
+   "mediana_resto": 64.85,
+   "diferencia": -4.749999999999993,
+   "intervalo": [
+    -15.299999999999997,
+    17.700000000000003
+   ],
+   "p": 0.9463364293085655,
+   "p_minimo": 0.0010319917440660474,
+   "redes_coinciden": null,
+   "replicado": false,
+   "comparaciones": 85,
+   "nivel": "pista"
+  },
+  {
+   "variable": "remate",
+   "valor": "giro",
+   "metrica": "yt_se_quedan",
+   "n": 1,
+   "n_resto": 18,
+   "mediana": 35.2,
+   "mediana_resto": 64.85,
+   "diferencia": -29.64999999999999,
+   "intervalo": null,
+   "p": null,
+   "p_minimo": 0.05263157894736842,
+   "redes_coinciden": null,
+   "replicado": false,
+   "comparaciones": 85,
+   "nivel": "pista"
+  },
+  {
+   "variable": "remate",
+   "valor": "pregunta",
+   "metrica": "yt_se_quedan",
+   "n": 8,
+   "n_resto": 11,
+   "mediana": 66.05,
+   "mediana_resto": 60.1,
+   "diferencia": 5.949999999999996,
+   "intervalo": [
+    -12.0,
+    17.099999999999994
+   ],
+   "p": 0.6795753949238388,
+   "p_minimo": 1.3230663385462147e-05,
+   "redes_coinciden": null,
+   "replicado": false,
+   "comparaciones": 85,
+   "nivel": "pista"
+  },
+  {
+   "variable": "remate",
+   "valor": "bucle",
+   "metrica": "yt_seg_por_vista",
+   "n": 3,
+   "n_resto": 15,
+   "mediana": 22.5,
+   "mediana_resto": 23.6,
+   "diferencia": -1.1000000000000014,
+   "intervalo": [
+    -10.399999999999999,
+    4.899999999999999
+   ],
+   "p": 0.6544117647058824,
+   "p_minimo": 0.0012254901960784314,
+   "redes_coinciden": null,
+   "replicado": false,
+   "comparaciones": 85,
+   "nivel": "pista"
+  },
+  {
+   "variable": "remate",
+   "valor": "consejo",
+   "metrica": "yt_seg_por_vista",
+   "n": 3,
+   "n_resto": 15,
+   "mediana": 21.3,
+   "mediana_resto": 23.6,
+   "diferencia": -2.3000000000000007,
+   "intervalo": [
+    -5.099999999999998,
+    7.059999999999853
+   ],
+   "p": 0.7377450980392157,
+   "p_minimo": 0.0012254901960784314,
+   "diferencia_otra_red": 8.355,
+   "redes_coinciden": false,
+   "replicado": false,
+   "comparaciones": 85,
+   "nivel": "pista"
+  },
+  {
+   "variable": "remate",
+   "valor": "dato",
+   "metrica": "yt_seg_por_vista",
+   "n": 3,
+   "n_resto": 15,
+   "mediana": 17.7,
+   "mediana_resto": 23.6,
+   "diferencia": -5.900000000000002,
+   "intervalo": [
+    -8.5,
+    5.199999999999999
+   ],
+   "p": 0.5735294117647058,
+   "p_minimo": 0.0012254901960784314,
+   "diferencia_otra_red": 3.210000000000001,
+   "redes_coinciden": false,
+   "replicado": false,
+   "comparaciones": 85,
+   "nivel": "pista"
+  },
+  {
+   "variable": "remate",
+   "valor": "giro",
+   "metrica": "yt_seg_por_vista",
+   "n": 1,
+   "n_resto": 17,
+   "mediana": 11.5,
+   "mediana_resto": 23.6,
+   "diferencia": -12.100000000000001,
+   "intervalo": null,
+   "p": null,
+   "p_minimo": 0.05555555555555555,
+   "redes_coinciden": null,
+   "replicado": false,
+   "comparaciones": 85,
+   "nivel": "pista"
+  },
+  {
+   "variable": "remate",
+   "valor": "pregunta",
+   "metrica": "yt_seg_por_vista",
+   "n": 8,
+   "n_resto": 10,
+   "mediana": 24.4,
+   "mediana_resto": 20.55,
+   "diferencia": 3.849999999999998,
+   "intervalo": [
+    -1.2525000000000013,
+    8.999999999999996
+   ],
+   "p": 0.20307143836555602,
+   "p_minimo": 2.2852964029434616e-05,
+   "diferencia_otra_red": -5.884999999999998,
+   "redes_coinciden": false,
+   "replicado": false,
+   "comparaciones": 85,
+   "nivel": "pista"
+  },
+  {
+   "variable": "montaje",
+   "valor": "denso",
+   "metrica": "yt_se_quedan",
+   "n": 16,
+   "n_resto": 3,
+   "mediana": 64.85,
+   "mediana_resto": 60.1,
+   "diferencia": 4.749999999999993,
+   "intervalo": [
+    -16.450000000000003,
+    15.299999999999997
+   ],
+   "p": 0.9463364293085655,
+   "p_minimo": 0.0010319917440660474,
+   "redes_coinciden": null,
+   "replicado": false,
+   "comparaciones": 85,
+   "nivel": "pista"
+  },
+  {
+   "variable": "montaje",
+   "valor": "v2",
+   "metrica": "yt_se_quedan",
+   "n": 1,
+   "n_resto": 18,
+   "mediana": 79.4,
+   "mediana_resto": 64.15,
+   "diferencia": 15.25,
+   "intervalo": null,
+   "p": null,
+   "p_minimo": 0.05263157894736842,
+   "diferencia_otra_red": 22.0,
+   "redes_coinciden": true,
+   "replicado": false,
+   "comparaciones": 85,
+   "nivel": "pista"
+  },
+  {
+   "variable": "montaje",
+   "valor": "v4",
+   "metrica": "yt_se_quedan",
+   "n": 2,
+   "n_resto": 17,
+   "mediana": 56.05,
+   "mediana_resto": 64.9,
+   "diferencia": -8.850000000000009,
+   "intervalo": null,
+   "p": 0.3508771929824561,
+   "p_minimo": 0.005847953216374269,
+   "diferencia_otra_red": -22.0,
+   "redes_coinciden": true,
+   "replicado": false,
+   "comparaciones": 85,
+   "nivel": "pista"
+  },
+  {
+   "variable": "montaje",
+   "valor": "denso",
+   "metrica": "yt_seg_por_vista",
+   "n": 15,
+   "n_resto": 3,
+   "mediana": 23.6,
+   "mediana_resto": 17.7,
+   "diferencia": 5.900000000000002,
+   "intervalo": [
+    -5.199999999999999,
+    8.5
+   ],
+   "p": 0.5735294117647058,
+   "p_minimo": 0.0012254901960784314,
+   "diferencia_otra_red": -3.210000000000001,
+   "redes_coinciden": false,
+   "replicado": false,
+   "comparaciones": 85,
+   "nivel": "pista"
+  },
+  {
+   "variable": "montaje",
+   "valor": "v2",
+   "metrica": "yt_seg_por_vista",
+   "n": 1,
+   "n_resto": 17,
+   "mediana": 26.5,
+   "mediana_resto": 22.5,
+   "diferencia": 4.0,
+   "intervalo": null,
+   "p": null,
+   "p_minimo": 0.05555555555555555,
+   "diferencia_otra_red": 5.734999999999999,
+   "redes_coinciden": true,
+   "replicado": false,
+   "comparaciones": 85,
+   "nivel": "pista"
+  },
+  {
+   "variable": "montaje",
+   "valor": "v4",
+   "metrica": "yt_seg_por_vista",
+   "n": 2,
+   "n_resto": 16,
+   "mediana": 17.25,
+   "mediana_resto": 23.75,
+   "diferencia": -6.5,
+   "intervalo": null,
+   "p": 0.20915032679738563,
+   "p_minimo": 0.006535947712418301,
+   "diferencia_otra_red": 0.7200000000000006,
+   "redes_coinciden": false,
+   "replicado": false,
+   "comparaciones": 85,
+   "nivel": "pista"
+  },
+  {
+   "variable": "voz",
+   "valor": "clon",
+   "metrica": "yt_se_quedan",
+   "n": 16,
+   "n_resto": 3,
+   "mediana": 64.85,
+   "mediana_resto": 60.1,
+   "diferencia": 4.749999999999993,
+   "intervalo": [
+    -16.450000000000003,
+    15.299999999999997
+   ],
+   "p": 0.9463364293085655,
+   "p_minimo": 0.0010319917440660474,
+   "redes_coinciden": null,
+   "replicado": false,
+   "comparaciones": 85,
+   "nivel": "pista"
+  },
+  {
+   "variable": "voz",
+   "valor": "v1",
+   "metrica": "yt_se_quedan",
+   "n": 3,
+   "n_resto": 16,
+   "mediana": 60.1,
+   "mediana_resto": 64.85,
+   "diferencia": -4.749999999999993,
+   "intervalo": [
+    -15.299999999999997,
+    17.700000000000003
+   ],
+   "p": 0.9463364293085655,
+   "p_minimo": 0.0010319917440660474,
+   "redes_coinciden": null,
+   "replicado": false,
+   "comparaciones": 85,
+   "nivel": "pista"
+  },
+  {
+   "variable": "voz",
+   "valor": "clon",
+   "metrica": "yt_seg_por_vista",
+   "n": 15,
+   "n_resto": 3,
+   "mediana": 23.6,
+   "mediana_resto": 17.7,
+   "diferencia": 5.900000000000002,
+   "intervalo": [
+    -5.199999999999999,
+    8.5
+   ],
+   "p": 0.5735294117647058,
+   "p_minimo": 0.0012254901960784314,
+   "diferencia_otra_red": -3.210000000000001,
+   "redes_coinciden": false,
+   "replicado": false,
+   "comparaciones": 85,
+   "nivel": "pista"
+  },
+  {
+   "variable": "voz",
+   "valor": "v1",
+   "metrica": "yt_seg_por_vista",
+   "n": 3,
+   "n_resto": 15,
+   "mediana": 17.7,
+   "mediana_resto": 23.6,
+   "diferencia": -5.900000000000002,
+   "intervalo": [
+    -8.5,
+    5.199999999999999
+   ],
+   "p": 0.5735294117647058,
+   "p_minimo": 0.0012254901960784314,
+   "diferencia_otra_red": 3.210000000000001,
+   "redes_coinciden": false,
+   "replicado": false,
+   "comparaciones": 85,
+   "nivel": "pista"
+  },
+  {
+   "variable": "turno",
+   "valor": "mañana",
+   "metrica": "yt_se_quedan",
+   "n": 12,
+   "n_resto": 10,
+   "mediana": 66.1,
+   "mediana_resto": 61.8,
+   "diferencia": 4.299999999999997,
+   "intervalo": [
+    -6.100000000000001,
+    12.149999999999991
+   ],
+   "p": 0.7666153721135109,
+   "p_minimo": 1.546441174924147e-06,
+   "redes_coinciden": null,
+   "replicado": false,
+   "comparaciones": 85,
+   "nivel": "pista"
+  },
+  {
+   "variable": "turno",
+   "valor": "tarde",
+   "metrica": "yt_se_quedan",
+   "n": 10,
+   "n_resto": 12,
+   "mediana": 61.8,
+   "mediana_resto": 66.1,
+   "diferencia": -4.299999999999997,
+   "intervalo": [
+    -12.449999999999996,
+    6.502499999999999
+   ],
+   "p": 0.7666153721135109,
+   "p_minimo": 1.546441174924147e-06,
+   "redes_coinciden": null,
+   "replicado": false,
+   "comparaciones": 85,
+   "nivel": "pista"
+  },
+  {
+   "variable": "turno",
+   "valor": "mañana",
+   "metrica": "yt_seg_por_vista",
+   "n": 11,
+   "n_resto": 10,
+   "mediana": 23.9,
+   "mediana_resto": 21.700000000000003,
+   "diferencia": 2.1999999999999957,
+   "intervalo": [
+    -4.0,
+    7.9574999999999925
+   ],
+   "p": 0.7513343125576337,
+   "p_minimo": 2.835142154027603e-06,
+   "diferencia_otra_red": -5.884999999999998,
+   "redes_coinciden": false,
+   "replicado": false,
+   "comparaciones": 85,
+   "nivel": "pista"
+  },
+  {
+   "variable": "turno",
+   "valor": "tarde",
+   "metrica": "yt_seg_por_vista",
+   "n": 10,
    "n_resto": 11,
    "mediana": 21.700000000000003,
    "mediana_resto": 23.9,
    "diferencia": -2.1999999999999957,
-   "intervalo": null,
-   "p": 0.7692307692307693,
-   "p_minimo": 0.01282051282051282,
-   "redes_coinciden": null,
-   "replicado": false,
-   "comparaciones": 75,
-   "nivel": "pista"
-  },
-  {
-   "variable": "f0_literal",
-   "valor": true,
-   "metrica": "yt_se_quedan",
-   "n": 12,
-   "n_resto": 2,
-   "mediana": 64.15,
-   "mediana_resto": 65.8,
-   "diferencia": -1.6499999999999915,
-   "intervalo": null,
-   "p": 0.7912087912087912,
-   "p_minimo": 0.01098901098901099,
-   "redes_coinciden": null,
-   "replicado": false,
-   "comparaciones": 75,
-   "nivel": "pista"
-  },
-  {
-   "variable": "f0_literal",
-   "valor": true,
-   "metrica": "yt_seg_por_vista",
-   "n": 11,
-   "n_resto": 2,
-   "mediana": 23.6,
-   "mediana_resto": 21.95,
-   "diferencia": 1.6500000000000021,
-   "intervalo": null,
-   "p": 1.0,
-   "p_minimo": 0.01282051282051282,
-   "diferencia_otra_red": -2.504999999999999,
-   "redes_coinciden": false,
-   "replicado": false,
-   "comparaciones": 75,
-   "nivel": "pista"
-  },
-  {
-   "variable": "estructura",
-   "valor": "cadena de datos",
-   "metrica": "yt_se_quedan",
-   "n": 2,
-   "n_resto": 12,
-   "mediana": 62.9,
-   "mediana_resto": 64.15,
-   "diferencia": -1.250000000000007,
-   "intervalo": null,
-   "p": 0.9230769230769231,
-   "p_minimo": 0.01098901098901099,
-   "redes_coinciden": null,
-   "replicado": false,
-   "comparaciones": 75,
-   "nivel": "pista"
-  },
-  {
-   "variable": "estructura",
-   "valor": "comparación",
-   "metrica": "yt_se_quedan",
-   "n": 4,
-   "n_resto": 10,
-   "mediana": 69.45,
-   "mediana_resto": 61.8,
-   "diferencia": 7.650000000000006,
    "intervalo": [
-    -20.099999999999994,
-    19.300000000000004
-   ],
-   "p": 0.7332667332667333,
-   "p_minimo": 0.000999000999000999,
-   "diferencia_otra_red": 22.0,
-   "redes_coinciden": true,
-   "replicado": false,
-   "comparaciones": 75,
-   "nivel": "pista"
-  },
-  {
-   "variable": "estructura",
-   "valor": "experimento",
-   "metrica": "yt_se_quedan",
-   "n": 4,
-   "n_resto": 10,
-   "mediana": 64.15,
-   "mediana_resto": 63.75,
-   "diferencia": 0.4000000000000057,
-   "intervalo": [
-    -10.25,
-    19.300000000000004
-   ],
-   "p": 0.7332667332667333,
-   "p_minimo": 0.000999000999000999,
-   "redes_coinciden": null,
-   "replicado": false,
-   "comparaciones": 75,
-   "nivel": "pista"
-  },
-  {
-   "variable": "estructura",
-   "valor": "metáfora visual",
-   "metrica": "yt_se_quedan",
-   "n": 1,
-   "n_resto": 13,
-   "mediana": 47.7,
-   "mediana_resto": 64.8,
-   "diferencia": -17.099999999999994,
-   "intervalo": null,
-   "p": null,
-   "p_minimo": 0.07142857142857142,
-   "redes_coinciden": null,
-   "replicado": false,
-   "comparaciones": 75,
-   "nivel": "pista"
-  },
-  {
-   "variable": "estructura",
-   "valor": "misterio por pistas",
-   "metrica": "yt_se_quedan",
-   "n": 2,
-   "n_resto": 12,
-   "mediana": 61.65,
-   "mediana_resto": 64.15,
-   "diferencia": -2.500000000000007,
-   "intervalo": null,
-   "p": 0.9230769230769231,
-   "p_minimo": 0.01098901098901099,
-   "diferencia_otra_red": -22.0,
-   "redes_coinciden": true,
-   "replicado": false,
-   "comparaciones": 75,
-   "nivel": "pista"
-  },
-  {
-   "variable": "estructura",
-   "valor": "reconstrucción",
-   "metrica": "yt_se_quedan",
-   "n": 1,
-   "n_resto": 13,
-   "mediana": 60.1,
-   "mediana_resto": 64.8,
-   "diferencia": -4.699999999999996,
-   "intervalo": null,
-   "p": null,
-   "p_minimo": 0.07142857142857142,
-   "redes_coinciden": null,
-   "replicado": false,
-   "comparaciones": 75,
-   "nivel": "pista"
-  },
-  {
-   "variable": "estructura",
-   "valor": "cadena de datos",
-   "metrica": "yt_seg_por_vista",
-   "n": 2,
-   "n_resto": 11,
-   "mediana": 21.95,
-   "mediana_resto": 23.6,
-   "diferencia": -1.6500000000000021,
-   "intervalo": null,
-   "p": 0.9230769230769231,
-   "p_minimo": 0.01282051282051282,
-   "diferencia_otra_red": 8.355,
-   "redes_coinciden": false,
-   "replicado": false,
-   "comparaciones": 75,
-   "nivel": "pista"
-  },
-  {
-   "variable": "estructura",
-   "valor": "comparación",
-   "metrica": "yt_seg_por_vista",
-   "n": 4,
-   "n_resto": 9,
-   "mediana": 26.35,
-   "mediana_resto": 22.5,
-   "diferencia": 3.8500000000000014,
-   "intervalo": [
-    -6.199999999999999,
-    8.8
-   ],
-   "p": 0.413986013986014,
-   "p_minimo": 0.0013986013986013986,
-   "diferencia_otra_red": 3.3999999999999986,
-   "redes_coinciden": true,
-   "replicado": false,
-   "comparaciones": 75,
-   "nivel": "pista"
-  },
-  {
-   "variable": "estructura",
-   "valor": "experimento",
-   "metrica": "yt_seg_por_vista",
-   "n": 3,
-   "n_resto": 10,
-   "mediana": 23.6,
-   "mediana_resto": 22.35,
-   "diferencia": 1.25,
-   "intervalo": [
-    -3.0524999999999984,
-    6.649999999999999
-   ],
-   "p": 1.0,
-   "p_minimo": 0.0034965034965034965,
-   "diferencia_otra_red": -3.1950000000000003,
-   "redes_coinciden": false,
-   "replicado": false,
-   "comparaciones": 75,
-   "nivel": "pista"
-  },
-  {
-   "variable": "estructura",
-   "valor": "metáfora visual",
-   "metrica": "yt_seg_por_vista",
-   "n": 1,
-   "n_resto": 12,
-   "mediana": 19.8,
-   "mediana_resto": 23.75,
-   "diferencia": -3.9499999999999993,
-   "intervalo": null,
-   "p": null,
-   "p_minimo": 0.07692307692307693,
-   "redes_coinciden": null,
-   "replicado": false,
-   "comparaciones": 75,
-   "nivel": "pista"
-  },
-  {
-   "variable": "estructura",
-   "valor": "misterio por pistas",
-   "metrica": "yt_seg_por_vista",
-   "n": 2,
-   "n_resto": 11,
-   "mediana": 20.85,
-   "mediana_resto": 23.6,
-   "diferencia": -2.75,
-   "intervalo": null,
-   "p": 0.7692307692307693,
-   "p_minimo": 0.01282051282051282,
-   "diferencia_otra_red": -6.484999999999999,
-   "redes_coinciden": true,
-   "replicado": false,
-   "comparaciones": 75,
-   "nivel": "pista"
-  },
-  {
-   "variable": "estructura",
-   "valor": "reconstrucción",
-   "metrica": "yt_seg_por_vista",
-   "n": 1,
-   "n_resto": 12,
-   "mediana": 17.7,
-   "mediana_resto": 23.75,
-   "diferencia": -6.050000000000001,
-   "intervalo": null,
-   "p": null,
-   "p_minimo": 0.07692307692307693,
-   "diferencia_otra_red": 2.504999999999999,
-   "redes_coinciden": false,
-   "replicado": false,
-   "comparaciones": 75,
-   "nivel": "pista"
-  },
-  {
-   "variable": "remate",
-   "valor": "bucle",
-   "metrica": "yt_se_quedan",
-   "n": 3,
-   "n_resto": 11,
-   "mediana": 58.6,
-   "mediana_resto": 64.8,
-   "diferencia": -6.199999999999996,
-   "intervalo": [
-    -21.900000000000006,
-    8.0
-   ],
-   "p": 0.554945054945055,
-   "p_minimo": 0.0027472527472527475,
-   "redes_coinciden": null,
-   "replicado": false,
-   "comparaciones": 75,
-   "nivel": "pista"
-  },
-  {
-   "variable": "remate",
-   "valor": "consejo",
-   "metrica": "yt_se_quedan",
-   "n": 3,
-   "n_resto": 11,
-   "mediana": 79.7,
-   "mediana_resto": 63.5,
-   "diferencia": 16.200000000000003,
-   "intervalo": [
-    -17.099999999999994,
-    21.699999999999996
-   ],
-   "p": 0.29120879120879123,
-   "p_minimo": 0.0027472527472527475,
-   "redes_coinciden": null,
-   "replicado": false,
-   "comparaciones": 75,
-   "nivel": "pista"
-  },
-  {
-   "variable": "remate",
-   "valor": "dato",
-   "metrica": "yt_se_quedan",
-   "n": 3,
-   "n_resto": 11,
-   "mediana": 60.1,
-   "mediana_resto": 64.8,
-   "diferencia": -4.699999999999996,
-   "intervalo": [
-    -19.299999999999997,
-    20.800000000000004
-   ],
-   "p": 1.0,
-   "p_minimo": 0.0027472527472527475,
-   "redes_coinciden": null,
-   "replicado": false,
-   "comparaciones": 75,
-   "nivel": "pista"
-  },
-  {
-   "variable": "remate",
-   "valor": "giro",
-   "metrica": "yt_se_quedan",
-   "n": 1,
-   "n_resto": 13,
-   "mediana": 35.2,
-   "mediana_resto": 64.8,
-   "diferencia": -29.599999999999994,
-   "intervalo": null,
-   "p": null,
-   "p_minimo": 0.07142857142857142,
-   "redes_coinciden": null,
-   "replicado": false,
-   "comparaciones": 75,
-   "nivel": "pista"
-  },
-  {
-   "variable": "remate",
-   "valor": "pregunta",
-   "metrica": "yt_se_quedan",
-   "n": 4,
-   "n_resto": 10,
-   "mediana": 66.1,
-   "mediana_resto": 59.35,
-   "diferencia": 6.749999999999993,
-   "intervalo": [
-    -10.82500000000001,
-    18.650000000000006
-   ],
-   "p": 0.6353646353646354,
-   "p_minimo": 0.000999000999000999,
-   "redes_coinciden": null,
-   "replicado": false,
-   "comparaciones": 75,
-   "nivel": "pista"
-  },
-  {
-   "variable": "remate",
-   "valor": "bucle",
-   "metrica": "yt_seg_por_vista",
-   "n": 3,
-   "n_resto": 10,
-   "mediana": 22.5,
-   "mediana_resto": 23.75,
-   "diferencia": -1.25,
-   "intervalo": [
-    -10.399999999999999,
-    5.699999999999999
-   ],
-   "p": 0.6923076923076923,
-   "p_minimo": 0.0034965034965034965,
-   "redes_coinciden": null,
-   "replicado": false,
-   "comparaciones": 75,
-   "nivel": "pista"
-  },
-  {
-   "variable": "remate",
-   "valor": "consejo",
-   "metrica": "yt_seg_por_vista",
-   "n": 2,
-   "n_resto": 11,
-   "mediana": 24.6,
-   "mediana_resto": 23.6,
-   "diferencia": 1.0,
-   "intervalo": null,
-   "p": 0.5128205128205128,
-   "p_minimo": 0.01282051282051282,
-   "diferencia_otra_red": 8.355,
-   "redes_coinciden": true,
-   "replicado": false,
-   "comparaciones": 75,
-   "nivel": "pista"
-  },
-  {
-   "variable": "remate",
-   "valor": "dato",
-   "metrica": "yt_seg_por_vista",
-   "n": 3,
-   "n_resto": 10,
-   "mediana": 17.7,
-   "mediana_resto": 23.75,
-   "diferencia": -6.050000000000001,
-   "intervalo": [
-    -8.249999999999996,
+    -7.957500000000003,
     4.0
    ],
-   "p": 0.6923076923076923,
-   "p_minimo": 0.0034965034965034965,
-   "diferencia_otra_red": 3.210000000000001,
-   "redes_coinciden": false,
-   "replicado": false,
-   "comparaciones": 75,
-   "nivel": "pista"
-  },
-  {
-   "variable": "remate",
-   "valor": "giro",
-   "metrica": "yt_seg_por_vista",
-   "n": 1,
-   "n_resto": 12,
-   "mediana": 11.5,
-   "mediana_resto": 23.75,
-   "diferencia": -12.25,
-   "intervalo": null,
-   "p": null,
-   "p_minimo": 0.07692307692307693,
-   "redes_coinciden": null,
-   "replicado": false,
-   "comparaciones": 75,
-   "nivel": "pista"
-  },
-  {
-   "variable": "remate",
-   "valor": "pregunta",
-   "metrica": "yt_seg_por_vista",
-   "n": 4,
-   "n_resto": 9,
-   "mediana": 24.4,
-   "mediana_resto": 19.8,
-   "diferencia": 4.599999999999998,
-   "intervalo": [
-    -2.25,
-    8.999999999999996
-   ],
-   "p": 0.2601398601398601,
-   "p_minimo": 0.0013986013986013986,
-   "diferencia_otra_red": -5.884999999999998,
-   "redes_coinciden": false,
-   "replicado": false,
-   "comparaciones": 75,
-   "nivel": "pista"
-  },
-  {
-   "variable": "montaje",
-   "valor": "denso",
-   "metrica": "yt_se_quedan",
-   "n": 11,
-   "n_resto": 3,
-   "mediana": 64.8,
-   "mediana_resto": 60.1,
-   "diferencia": 4.699999999999996,
-   "intervalo": [
-    -20.800000000000004,
-    19.299999999999997
-   ],
-   "p": 1.0,
-   "p_minimo": 0.0027472527472527475,
-   "redes_coinciden": null,
-   "replicado": false,
-   "comparaciones": 75,
-   "nivel": "pista"
-  },
-  {
-   "variable": "montaje",
-   "valor": "v2",
-   "metrica": "yt_se_quedan",
-   "n": 1,
-   "n_resto": 13,
-   "mediana": 79.4,
-   "mediana_resto": 63.5,
-   "diferencia": 15.900000000000006,
-   "intervalo": null,
-   "p": null,
-   "p_minimo": 0.07142857142857142,
-   "diferencia_otra_red": 22.0,
-   "redes_coinciden": true,
-   "replicado": false,
-   "comparaciones": 75,
-   "nivel": "pista"
-  },
-  {
-   "variable": "montaje",
-   "valor": "v4",
-   "metrica": "yt_se_quedan",
-   "n": 2,
-   "n_resto": 12,
-   "mediana": 56.05,
-   "mediana_resto": 66.1,
-   "diferencia": -10.049999999999997,
-   "intervalo": null,
-   "p": 0.43956043956043955,
-   "p_minimo": 0.01098901098901099,
-   "diferencia_otra_red": -22.0,
-   "redes_coinciden": true,
-   "replicado": false,
-   "comparaciones": 75,
-   "nivel": "pista"
-  },
-  {
-   "variable": "montaje",
-   "valor": "denso",
-   "metrica": "yt_seg_por_vista",
-   "n": 10,
-   "n_resto": 3,
-   "mediana": 23.75,
-   "mediana_resto": 17.7,
-   "diferencia": 6.050000000000001,
-   "intervalo": [
-    -4.0,
-    8.249999999999996
-   ],
-   "p": 0.6923076923076923,
-   "p_minimo": 0.0034965034965034965,
-   "diferencia_otra_red": -3.210000000000001,
-   "redes_coinciden": false,
-   "replicado": false,
-   "comparaciones": 75,
-   "nivel": "pista"
-  },
-  {
-   "variable": "montaje",
-   "valor": "v2",
-   "metrica": "yt_seg_por_vista",
-   "n": 1,
-   "n_resto": 12,
-   "mediana": 26.5,
-   "mediana_resto": 23.05,
-   "diferencia": 3.4499999999999993,
-   "intervalo": null,
-   "p": null,
-   "p_minimo": 0.07692307692307693,
-   "diferencia_otra_red": 5.734999999999999,
-   "redes_coinciden": true,
-   "replicado": false,
-   "comparaciones": 75,
-   "nivel": "pista"
-  },
-  {
-   "variable": "montaje",
-   "valor": "v4",
-   "metrica": "yt_seg_por_vista",
-   "n": 2,
-   "n_resto": 11,
-   "mediana": 17.25,
-   "mediana_resto": 23.9,
-   "diferencia": -6.649999999999999,
-   "intervalo": null,
-   "p": 0.23076923076923078,
-   "p_minimo": 0.01282051282051282,
-   "diferencia_otra_red": 0.7200000000000006,
-   "redes_coinciden": false,
-   "replicado": false,
-   "comparaciones": 75,
-   "nivel": "pista"
-  },
-  {
-   "variable": "voz",
-   "valor": "clon",
-   "metrica": "yt_se_quedan",
-   "n": 11,
-   "n_resto": 3,
-   "mediana": 64.8,
-   "mediana_resto": 60.1,
-   "diferencia": 4.699999999999996,
-   "intervalo": [
-    -20.800000000000004,
-    19.299999999999997
-   ],
-   "p": 1.0,
-   "p_minimo": 0.0027472527472527475,
-   "redes_coinciden": null,
-   "replicado": false,
-   "comparaciones": 75,
-   "nivel": "pista"
-  },
-  {
-   "variable": "voz",
-   "valor": "v1",
-   "metrica": "yt_se_quedan",
-   "n": 3,
-   "n_resto": 11,
-   "mediana": 60.1,
-   "mediana_resto": 64.8,
-   "diferencia": -4.699999999999996,
-   "intervalo": [
-    -19.299999999999997,
-    20.800000000000004
-   ],
-   "p": 1.0,
-   "p_minimo": 0.0027472527472527475,
-   "redes_coinciden": null,
-   "replicado": false,
-   "comparaciones": 75,
-   "nivel": "pista"
-  },
-  {
-   "variable": "voz",
-   "valor": "clon",
-   "metrica": "yt_seg_por_vista",
-   "n": 10,
-   "n_resto": 3,
-   "mediana": 23.75,
-   "mediana_resto": 17.7,
-   "diferencia": 6.050000000000001,
-   "intervalo": [
-    -4.0,
-    8.249999999999996
-   ],
-   "p": 0.6923076923076923,
-   "p_minimo": 0.0034965034965034965,
-   "diferencia_otra_red": -3.210000000000001,
-   "redes_coinciden": false,
-   "replicado": false,
-   "comparaciones": 75,
-   "nivel": "pista"
-  },
-  {
-   "variable": "voz",
-   "valor": "v1",
-   "metrica": "yt_seg_por_vista",
-   "n": 3,
-   "n_resto": 10,
-   "mediana": 17.7,
-   "mediana_resto": 23.75,
-   "diferencia": -6.050000000000001,
-   "intervalo": [
-    -8.249999999999996,
-    4.0
-   ],
-   "p": 0.6923076923076923,
-   "p_minimo": 0.0034965034965034965,
-   "diferencia_otra_red": 3.210000000000001,
-   "redes_coinciden": false,
-   "replicado": false,
-   "comparaciones": 75,
-   "nivel": "pista"
-  },
-  {
-   "variable": "turno",
-   "valor": "mañana",
-   "metrica": "yt_se_quedan",
-   "n": 8,
-   "n_resto": 9,
-   "mediana": 66.1,
-   "mediana_resto": 63.5,
-   "diferencia": 2.5999999999999943,
-   "intervalo": [
-    -13.850000000000009,
-    11.300000000000004
-   ],
-   "p": 0.9625668449197861,
-   "p_minimo": 4.113533525298231e-05,
-   "redes_coinciden": null,
-   "replicado": false,
-   "comparaciones": 75,
-   "nivel": "pista"
-  },
-  {
-   "variable": "turno",
-   "valor": "tarde",
-   "metrica": "yt_se_quedan",
-   "n": 9,
-   "n_resto": 8,
-   "mediana": 63.5,
-   "mediana_resto": 66.1,
-   "diferencia": -2.5999999999999943,
-   "intervalo": [
-    -11.300000000000004,
-    13.874999999999986
-   ],
-   "p": 0.9625668449197861,
-   "p_minimo": 4.113533525298231e-05,
-   "redes_coinciden": null,
-   "replicado": false,
-   "comparaciones": 75,
-   "nivel": "pista"
-  },
-  {
-   "variable": "turno",
-   "valor": "mañana",
-   "metrica": "yt_seg_por_vista",
-   "n": 7,
-   "n_resto": 9,
-   "mediana": 23.9,
-   "mediana_resto": 23.6,
-   "diferencia": 0.29999999999999716,
-   "intervalo": [
-    -9.100000000000001,
-    7.199999999999999
-   ],
-   "p": 0.7576923076923077,
-   "p_minimo": 8.741258741258741e-05,
-   "diferencia_otra_red": -5.884999999999998,
-   "redes_coinciden": false,
-   "replicado": false,
-   "comparaciones": 75,
-   "nivel": "pista"
-  },
-  {
-   "variable": "turno",
-   "valor": "tarde",
-   "metrica": "yt_seg_por_vista",
-   "n": 9,
-   "n_resto": 7,
-   "mediana": 23.6,
-   "mediana_resto": 23.9,
-   "diferencia": -0.29999999999999716,
-   "intervalo": [
-    -7.199999999999999,
-    9.100000000000001
-   ],
-   "p": 0.7576923076923077,
-   "p_minimo": 8.741258741258741e-05,
+   "p": 0.7513343125576337,
+   "p_minimo": 2.835142154027603e-06,
    "diferencia_otra_red": 5.884999999999998,
    "redes_coinciden": false,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
@@ -7145,39 +7382,39 @@
    "valor": "domingo",
    "metrica": "yt_se_quedan",
    "n": 3,
-   "n_resto": 14,
+   "n_resto": 19,
    "mediana": 60.1,
-   "mediana_resto": 65.35,
-   "diferencia": -5.249999999999993,
+   "mediana_resto": 64.9,
+   "diferencia": -4.800000000000004,
    "intervalo": [
-    -15.499999999999993,
+    -15.299999999999997,
     15.900000000000006
    ],
-   "p": 0.9529411764705882,
-   "p_minimo": 0.0014705882352941176,
+   "p": 0.9194805194805195,
+   "p_minimo": 0.0006493506493506494,
    "redes_coinciden": null,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
    "variable": "dia_semana",
    "valor": "jueves",
    "metrica": "yt_se_quedan",
-   "n": 3,
+   "n": 8,
    "n_resto": 14,
-   "mediana": 65.9,
+   "mediana": 65.4,
    "mediana_resto": 64.15,
-   "diferencia": 1.75,
+   "diferencia": 1.25,
    "intervalo": [
-    -8.949999999999996,
-    10.600000000000009
+    -8.550000000000004,
+    9.852500000000006
    ],
-   "p": 0.9529411764705882,
-   "p_minimo": 0.0014705882352941176,
+   "p": 0.9455693987369629,
+   "p_minimo": 3.127247709291053e-06,
    "redes_coinciden": null,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
@@ -7185,19 +7422,19 @@
    "valor": "lunes",
    "metrica": "yt_se_quedan",
    "n": 3,
-   "n_resto": 14,
+   "n_resto": 19,
    "mediana": 63.5,
-   "mediana_resto": 65.35,
-   "diferencia": -1.8499999999999943,
+   "mediana_resto": 64.9,
+   "diferencia": -1.4000000000000057,
    "intervalo": [
-    -19.700000000000003,
+    -19.599999999999994,
     20.199999999999996
    ],
-   "p": 0.9529411764705882,
-   "p_minimo": 0.0014705882352941176,
+   "p": 0.9922077922077922,
+   "p_minimo": 0.0006493506493506494,
    "redes_coinciden": null,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
@@ -7205,19 +7442,19 @@
    "valor": "martes",
    "metrica": "yt_se_quedan",
    "n": 4,
-   "n_resto": 13,
+   "n_resto": 18,
    "mediana": 66.1,
-   "mediana_resto": 63.5,
-   "diferencia": 2.5999999999999943,
+   "mediana_resto": 64.2,
+   "diferencia": 1.8999999999999915,
    "intervalo": [
-    -21.5,
+    -19.745000000000026,
     9.249999999999993
    ],
-   "p": 0.8705882352941177,
-   "p_minimo": 0.0004201680672268908,
+   "p": 0.8915926179084074,
+   "p_minimo": 0.0001367053998632946,
    "redes_coinciden": null,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
@@ -7225,16 +7462,16 @@
    "valor": "sábado",
    "metrica": "yt_se_quedan",
    "n": 2,
-   "n_resto": 15,
+   "n_resto": 20,
    "mediana": 52.05,
-   "mediana_resto": 65.9,
-   "diferencia": -13.850000000000009,
+   "mediana_resto": 65.4,
+   "diferencia": -13.350000000000009,
    "intervalo": null,
-   "p": 0.1323529411764706,
-   "p_minimo": 0.007352941176470588,
+   "p": 0.10822510822510822,
+   "p_minimo": 0.004329004329004329,
    "redes_coinciden": null,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
@@ -7242,16 +7479,16 @@
    "valor": "viernes",
    "metrica": "yt_se_quedan",
    "n": 2,
-   "n_resto": 15,
+   "n_resto": 20,
    "mediana": 75.6,
-   "mediana_resto": 63.5,
-   "diferencia": 12.099999999999994,
+   "mediana_resto": 64.15,
+   "diferencia": 11.449999999999989,
    "intervalo": null,
-   "p": 0.08823529411764706,
-   "p_minimo": 0.007352941176470588,
+   "p": 0.0735930735930736,
+   "p_minimo": 0.004329004329004329,
    "redes_coinciden": null,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
@@ -7259,40 +7496,40 @@
    "valor": "domingo",
    "metrica": "yt_seg_por_vista",
    "n": 3,
-   "n_resto": 13,
+   "n_resto": 18,
    "mediana": 17.7,
-   "mediana_resto": 23.9,
-   "diferencia": -6.199999999999999,
+   "mediana_resto": 23.75,
+   "diferencia": -6.050000000000001,
    "intervalo": [
-    -8.5,
-    2.8999999999999986
+    -8.099999999999998,
+    4.049999999999997
    ],
-   "p": 0.7035714285714286,
-   "p_minimo": 0.0017857142857142857,
+   "p": 0.6,
+   "p_minimo": 0.0007518796992481203,
    "diferencia_otra_red": 3.210000000000001,
    "redes_coinciden": false,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
    "variable": "dia_semana",
    "valor": "jueves",
    "metrica": "yt_seg_por_vista",
-   "n": 3,
+   "n": 8,
    "n_resto": 13,
-   "mediana": 24.2,
+   "mediana": 22.75,
    "mediana_resto": 23.6,
-   "diferencia": 0.5999999999999979,
+   "diferencia": -0.8500000000000014,
    "intervalo": [
-    -9.899999999999999,
-    9.7
+    -6.349999999999998,
+    7.050000000000001
    ],
-   "p": 0.7035714285714286,
-   "p_minimo": 0.0017857142857142857,
+   "p": 0.6378303899966027,
+   "p_minimo": 4.914246400314512e-06,
    "redes_coinciden": null,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
@@ -7300,20 +7537,20 @@
    "valor": "lunes",
    "metrica": "yt_seg_por_vista",
    "n": 3,
-   "n_resto": 13,
+   "n_resto": 18,
    "mediana": 23.6,
-   "mediana_resto": 23.9,
-   "diferencia": -0.29999999999999716,
+   "mediana_resto": 23.2,
+   "diferencia": 0.40000000000000213,
    "intervalo": [
-    -5.099999999999998,
-    8.600000000000001
+    -4.7499999999999964,
+    8.5
    ],
-   "p": 0.7035714285714286,
-   "p_minimo": 0.0017857142857142857,
+   "p": 0.6691729323308271,
+   "p_minimo": 0.0007518796992481203,
    "diferencia_otra_red": 8.355,
-   "redes_coinciden": false,
+   "redes_coinciden": true,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
@@ -7321,20 +7558,20 @@
    "valor": "martes",
    "metrica": "yt_seg_por_vista",
    "n": 4,
-   "n_resto": 12,
+   "n_resto": 17,
    "mediana": 24.4,
-   "mediana_resto": 23.05,
-   "diferencia": 1.3499999999999979,
+   "mediana_resto": 22.5,
+   "diferencia": 1.8999999999999986,
    "intervalo": [
-    -8.0,
-    6.699999999999999
+    -8.5,
+    5.9999999999999964
    ],
-   "p": 0.9527472527472527,
-   "p_minimo": 0.0005494505494505495,
+   "p": 1.0,
+   "p_minimo": 0.0001670843776106934,
    "diferencia_otra_red": -5.884999999999998,
    "redes_coinciden": false,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
@@ -7342,16 +7579,16 @@
    "valor": "sábado",
    "metrica": "yt_seg_por_vista",
    "n": 2,
-   "n_resto": 14,
+   "n_resto": 19,
    "mediana": 18.5,
-   "mediana_resto": 24.049999999999997,
-   "diferencia": -5.549999999999997,
+   "mediana_resto": 23.9,
+   "diferencia": -5.399999999999999,
    "intervalo": null,
-   "p": 0.26666666666666666,
-   "p_minimo": 0.008333333333333333,
+   "p": 0.2857142857142857,
+   "p_minimo": 0.004761904761904762,
    "redes_coinciden": null,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   },
   {
@@ -7359,16 +7596,16 @@
    "valor": "viernes",
    "metrica": "yt_seg_por_vista",
    "n": 1,
-   "n_resto": 15,
+   "n_resto": 20,
    "mediana": 26.2,
-   "mediana_resto": 23.6,
-   "diferencia": 2.599999999999998,
+   "mediana_resto": 23.05,
+   "diferencia": 3.1499999999999986,
    "intervalo": null,
    "p": null,
-   "p_minimo": 0.0625,
+   "p_minimo": 0.047619047619047616,
    "redes_coinciden": null,
    "replicado": false,
-   "comparaciones": 75,
+   "comparaciones": 85,
    "nivel": "pista"
   }
  ],
@@ -7376,54 +7613,54 @@
   {
    "variable": "gancho_palabras",
    "metrica": "yt_se_quedan",
-   "rho": -0.5262537092845301,
-   "p": 0.055188962207558485,
-   "n": 14,
+   "rho": -0.4465864955011345,
+   "p": 0.05418916216756649,
+   "n": 19,
    "redes_coinciden": null,
    "nivel": "pista"
   },
   {
    "variable": "gancho_palabras",
    "metrica": "yt_seg_por_vista",
-   "rho": -0.5000702373244605,
-   "p": 0.08498300339932013,
-   "n": 13,
+   "rho": -0.33489855717512074,
+   "p": 0.16856628674265148,
+   "n": 18,
    "redes_coinciden": true,
    "nivel": "pista"
   },
   {
    "variable": "f0_palabras",
    "metrica": "yt_se_quedan",
-   "rho": -0.3915615961973431,
-   "p": 0.16756648670265947,
-   "n": 14,
+   "rho": -0.34802750244434194,
+   "p": 0.14577084583083383,
+   "n": 19,
    "redes_coinciden": null,
    "nivel": "pista"
   },
   {
    "variable": "f0_palabras",
    "metrica": "yt_seg_por_vista",
-   "rho": -0.16553453238869142,
-   "p": 0.5822835432913417,
-   "n": 13,
+   "rho": -0.0681549477672665,
+   "p": 0.7884423115376925,
+   "n": 18,
    "redes_coinciden": true,
    "nivel": "pista"
   },
   {
    "variable": "f0_movimiento",
    "metrica": "yt_se_quedan",
-   "rho": 0.3928571428571428,
-   "p": 0.38712257548490303,
-   "n": 7,
+   "rho": 0.46935273378669196,
+   "p": 0.12917416516696661,
+   "n": 12,
    "redes_coinciden": null,
    "nivel": "pista"
   },
   {
    "variable": "f0_movimiento",
    "metrica": "yt_seg_por_vista",
-   "rho": 0.4857142857142857,
-   "p": 0.34953009398120377,
-   "n": 6,
+   "rho": 0.5,
+   "p": 0.1231753649270146,
+   "n": 11,
    "redes_coinciden": null,
    "nivel": "pista"
   },
@@ -7448,126 +7685,126 @@
   {
    "variable": "palabras",
    "metrica": "yt_se_quedan",
-   "rho": 0.34040368075957383,
-   "p": 0.22975404919016196,
-   "n": 14,
+   "rho": 0.4791753448687158,
+   "p": 0.035992801439712056,
+   "n": 19,
    "redes_coinciden": null,
    "nivel": "pista"
   },
   {
    "variable": "palabras",
    "metrica": "yt_seg_por_vista",
-   "rho": 0.42601295360615504,
-   "p": 0.14777044591081784,
-   "n": 13,
+   "rho": 0.5387579402390529,
+   "p": 0.02499500099980004,
+   "n": 18,
    "redes_coinciden": false,
    "nivel": "pista"
   },
   {
    "variable": "palabras_seg",
    "metrica": "yt_se_quedan",
-   "rho": -0.5946187253790689,
-   "p": 0.16856628674265148,
-   "n": 7,
+   "rho": -0.4035087719298245,
+   "p": 0.1861627674465107,
+   "n": 12,
    "redes_coinciden": null,
    "nivel": "pista"
   },
   {
    "variable": "palabras_seg",
    "metrica": "yt_seg_por_vista",
-   "rho": -0.23190841426097938,
-   "p": 0.6454709058188363,
-   "n": 6,
+   "rho": -0.5466984570938462,
+   "p": 0.08618276344731053,
+   "n": 11,
    "redes_coinciden": null,
    "nivel": "pista"
   },
   {
    "variable": "preguntas",
    "metrica": "yt_se_quedan",
-   "rho": 0.36512370309419817,
-   "p": 0.20095980803839233,
-   "n": 14,
+   "rho": 0.30794695445531445,
+   "p": 0.19916016796640673,
+   "n": 19,
    "redes_coinciden": null,
    "nivel": "pista"
   },
   {
    "variable": "preguntas",
    "metrica": "yt_seg_por_vista",
-   "rho": 0.48177912283559166,
-   "p": 0.09998000399920016,
-   "n": 13,
+   "rho": 0.4977040195266101,
+   "p": 0.038792241551689664,
+   "n": 18,
    "redes_coinciden": false,
    "nivel": "pista"
   },
   {
    "variable": "duracion_s",
    "metrica": "yt_se_quedan",
-   "rho": 0.31277608913541044,
-   "p": 0.26774645070985803,
-   "n": 14,
+   "rho": 0.217830499706977,
+   "p": 0.3763247350529894,
+   "n": 19,
    "redes_coinciden": null,
    "nivel": "pista"
   },
   {
    "variable": "duracion_s",
    "metrica": "yt_seg_por_vista",
-   "rho": 0.2837476331617129,
-   "p": 0.34493101379724056,
-   "n": 13,
+   "rho": 0.15909099398256416,
+   "p": 0.5212957408518296,
+   "n": 18,
    "redes_coinciden": false,
    "nivel": "pista"
   },
   {
    "variable": "cortes_min",
    "metrica": "yt_se_quedan",
-   "rho": -0.3928571428571428,
-   "p": 0.40191961607678467,
-   "n": 7,
+   "rho": 0.0,
+   "p": 1.0,
+   "n": 12,
    "redes_coinciden": null,
    "nivel": "pista"
   },
   {
    "variable": "cortes_min",
    "metrica": "yt_seg_por_vista",
-   "rho": 0.3142857142857143,
-   "p": 0.5642871425714857,
-   "n": 6,
+   "rho": 0.13211879379767952,
+   "p": 0.6986602679464107,
+   "n": 11,
    "redes_coinciden": null,
    "nivel": "pista"
   },
   {
    "variable": "nota_calidad",
    "metrica": "yt_se_quedan",
-   "rho": 0.3571428571428571,
-   "p": 0.4373125374925015,
-   "n": 7,
+   "rho": 0.4623474691033085,
+   "p": 0.1305738852229554,
+   "n": 12,
    "redes_coinciden": null,
    "nivel": "pista"
   },
   {
    "variable": "nota_calidad",
    "metrica": "yt_seg_por_vista",
-   "rho": 0.4857142857142857,
-   "p": 0.34953009398120377,
-   "n": 6,
+   "rho": 0.5636363636363636,
+   "p": 0.07898420315936813,
+   "n": 11,
    "redes_coinciden": null,
    "nivel": "pista"
   },
   {
    "variable": "hora",
    "metrica": "yt_se_quedan",
-   "rho": 0.038154200154221184,
-   "p": 0.8882223555288942,
-   "n": 17,
+   "rho": 0.012755175824961341,
+   "p": 0.9548090381923615,
+   "n": 22,
    "redes_coinciden": null,
    "nivel": "pista"
   },
   {
    "variable": "hora",
    "metrica": "yt_seg_por_vista",
-   "rho": 0.0591286553610031,
-   "p": 0.8318336332733454,
-   "n": 16,
+   "rho": 0.007817631049941043,
+   "p": 0.9734053189362127,
+   "n": 21,
    "redes_coinciden": true,
    "nivel": "pista"
   }
@@ -7582,55 +7819,55 @@
  "audiencia": {
   "desde": "2026-11-01",
   "edad": {
-   "age13-17": 7.0,
-   "age18-24": 12.5,
-   "age25-34": 33.3,
-   "age35-44": 26.0,
+   "age13-17": 6.9,
+   "age18-24": 12.600000000000001,
+   "age25-34": 33.7,
+   "age35-44": 25.8,
    "age45-54": 13.3,
-   "age55-64": 4.5,
+   "age55-64": 4.4,
    "age65-": 3.3
   },
   "genero": {
-   "female": 40.099999999999994,
-   "male": 59.8
+   "female": 39.8,
+   "male": 60.199999999999996
   },
   "paises": {
-   "MX": 28.81436865809322,
-   "ES": 20.375495143523796,
-   "AR": 13.130392316457757,
-   "CO": 9.742254056107221,
-   "PE": 8.171902979000487,
-   "CL": 6.415974822290954,
-   "VE": 5.102827066037223,
-   "EC": 2.869390634326334,
-   "DO": 2.7738889793260624,
-   "US": 2.603505344836942
+   "MX": 28.735944320399092,
+   "ES": 20.504696960553577,
+   "AR": 13.219882123388249,
+   "CO": 9.710739645565546,
+   "PE": 8.138716231166898,
+   "CL": 6.348440045863255,
+   "VE": 5.0540100175004525,
+   "EC": 2.907690141411703,
+   "DO": 2.706535513849496,
+   "US": 2.673345000301732
   },
   "seg_por_vista_pais": {
-   "MX": 26.062295205453655,
-   "ES": 18.71744340878828,
-   "AR": 23.228365980659557,
-   "CO": 27.65734655230032,
-   "PE": 25.187250996015937,
-   "CL": 23.10893098782138,
-   "VE": 32.99872394725649,
-   "EC": 25.075642965204235,
-   "DO": 23.028169014084508,
-   "US": 23.684868695289705
+   "MX": 26.05089076336145,
+   "ES": 19.038603031343502,
+   "AR": 23.10712111990262,
+   "CO": 27.256343863283274,
+   "PE": 25.610479485912013,
+   "CL": 23.545627376425855,
+   "VE": 32.13134328358209,
+   "EC": 24.614320304392944,
+   "DO": 23.0546265328874,
+   "US": 23.611738148984198
   },
-  "vistas_con_pais": 92145,
-  "latam": 77.02099951163926,
-  "espana": 20.375495143523796,
+  "vistas_con_pais": 99426,
+  "latam": 76.82195803914469,
+  "espana": 20.504696960553577,
   "suscritos": [
    [
     "UNSUBSCRIBED",
-    108250,
-    68.84
+    116895,
+    68.56
    ],
    [
     "SUBSCRIBED",
-    143,
-    47.04
+    165,
+    44.28
    ]
   ],
   "edad_genero": [
@@ -7642,7 +7879,7 @@
    [
     "age13-17",
     "male",
-    4.8
+    4.7
    ],
    [
     "age18-24",
@@ -7652,7 +7889,7 @@
    [
     "age18-24",
     "male",
-    9.2
+    9.3
    ],
    [
     "age25-34",
@@ -7662,12 +7899,12 @@
    [
     "age25-34",
     "male",
-    20.6
+    21
    ],
    [
     "age35-44",
     "female",
-    12.6
+    12.4
    ],
    [
     "age35-44",
@@ -7687,7 +7924,7 @@
    [
     "age55-64",
     "female",
-    1.9
+    1.8
    ],
    [
     "age55-64",
@@ -7717,39 +7954,39 @@
     "AR",
     "CO"
    ],
-   "dentro_edad": 45.8,
-   "dentro_pais": 72.062510174182
+   "dentro_edad": 46.300000000000004,
+   "dentro_pais": 72.17126304990646
   }
  },
  "audiencia_por_tema": {
   "Espacio": {
-   "videos": 7,
-   "vistas": 21755,
+   "videos": 9,
+   "vistas": 23615,
    "edad": {
-    "age13-17": 2.8126315789473684,
-    "age18-24": 10.650962997012181,
-    "age25-34": 45.785309124339236,
-    "age35-44": 32.971395081590444,
-    "age45-54": 7.7317490232130535
+    "age13-17": 2.5910988778318864,
+    "age18-24": 10.443789964005928,
+    "age25-34": 47.04298115604489,
+    "age35-44": 32.61120897734491,
+    "age45-54": 7.122769426212153
    },
    "genero": {
-    "male": 67.84950586072166,
-    "female": 32.1025419443806
+    "male": 68.0606055473216,
+    "female": 31.75124285411814
    }
   },
   "Histórico": {
-   "videos": 5,
-   "vistas": 6185,
+   "videos": 7,
+   "vistas": 9399,
    "edad": {
-    "age18-24": 9.964413904607923,
-    "age25-34": 46.301649151172185,
-    "age35-44": 24.491156022635412,
-    "age45-54": 16.38362166531932,
-    "age13-17": 2.891236863379143
+    "age18-24": 10.706362378976488,
+    "age25-34": 51.70081923608895,
+    "age35-44": 22.49742525800617,
+    "age45-54": 13.104936695393127,
+    "age13-17": 2.049218001915097
    },
    "genero": {
-    "male": 81.12098625707355,
-    "female": 18.911091350040422
+    "male": 84.56547505053729,
+    "female": 15.493286519842536
    }
   },
   "Misterio": {
@@ -7768,33 +8005,33 @@
   },
   "Ciencia": {
    "videos": 12,
-   "vistas": 30157,
+   "vistas": 30361,
    "edad": {
-    "age13-17": 4.1667771993235405,
-    "age18-24": 6.130314686474118,
-    "age25-34": 45.79306628643432,
-    "age35-44": 32.165172265145735,
-    "age45-54": 10.680548463043408
+    "age13-17": 4.148371265768585,
+    "age18-24": 6.15058463159975,
+    "age25-34": 45.80318500708145,
+    "age35-44": 32.1778630479892,
+    "age45-54": 10.66351898817562
    },
    "genero": {
-    "female": 44.9919885930298,
-    "male": 53.943890307391314
+    "female": 44.97223411613583,
+    "male": 53.97128882447878
    }
   },
   "Cotidiano": {
-   "videos": 4,
-   "vistas": 13434,
+   "videos": 6,
+   "vistas": 15215,
    "edad": {
-    "age13-17": 5.4104138752419235,
-    "age18-24": 9.44625576894447,
-    "age25-34": 40.28887896382313,
-    "age35-44": 29.44354622599375,
-    "age45-54": 14.698250707160932,
-    "age55-64": 0.7279291350305196
+    "age13-17": 4.777094972067039,
+    "age18-24": 8.340519224449556,
+    "age25-34": 38.88067039106144,
+    "age35-44": 29.044534998356887,
+    "age45-54": 12.977739073282942,
+    "age55-64": 0.6427209990141308
    },
    "genero": {
-    "female": 43.199657585231506,
-    "male": 56.81561709096323
+    "female": 42.091975024646736,
+    "male": 52.57130463358527
    }
   }
  }

@@ -1,21 +1,21 @@
-# Estudio de audiencia y rendimiento — 2026-11-28 09:54
+# Estudio de audiencia y rendimiento — 2026-11-29 09:16
 
 Generado por `python3 estadisticas/estudio todo`. Método: `estadisticas/estudio/README.md`. Niveles: **pista** (menos de 5 vídeos por grupo o indistinguible del azar: solo para decidir qué probar), **indicio** (5 o más por grupo, p < 0,10 y mismo sentido en YouTube y TikTok), **regla** (10 o más por grupo, intervalo que no cruza el cero, repetido en dos semanas y p corregido por el número de comparaciones; o un experimento con ficha previa cerrado a favor).
 
 ## 1. Con qué contamos
 
-- Vídeos públicos: **60** · con ficha de variables: **39** (codificadas antes de publicar: 29).
-- Con «se quedaron viendo» leído a edad comparable (24 h o más): **17** (de ellos, ya con la medición de 48 h: 7).
+- Vídeos públicos: **63** · con ficha de variables: **39** (codificadas antes de publicar: 29).
+- Con «se quedaron viendo» leído a edad comparable (24 h o más): **22** (de ellos, ya con la medición de 48 h: 9).
 - Con retención de TikTok Studio a edad comparable: **7**.
 
-«Se quedaron viendo» varía con una desviación típica de **12,6 puntos** (17 vídeos). Con esa variación, para detectar una diferencia hacen falta:
+«Se quedaron viendo» varía con una desviación típica de **11,5 puntos** (22 vídeos). Con esa variación, para detectar una diferencia hacen falta:
 
 | Diferencia | Vídeos por grupo |
 |---|---|
-| 20 puntos | 7 |
-| 15 puntos | 12 |
-| 10 puntos | 25 |
-| 5 puntos | 100 |
+| 20 puntos | 6 |
+| 15 puntos | 10 |
+| 10 puntos | 21 |
+| 5 puntos | 83 |
 
 _Aproximación normal, 80 % de potencia y 5 % de error; con tan pocos vídeos la desviación misma es incierta._
 
@@ -25,16 +25,16 @@ Valor a 48 h; si el vídeo aún no llega, la última lectura con 24 h o más (ma
 
 | Vídeo | Se quedan (YT) | s por vista (YT) | Tiempo medio (TT) | Siguen a 3 s (TT) | Vistas YT | Vistas TT |
 |---|---|---|---|---|---|---|
-| Huellas en la Luna | ~79,4 (1,23) | ~26,5 (1,12) | ~19,8 (1,37) | ~63,0 (1,21) | 11.122 (7,46) | 618 (2,52) |
+| Huellas en la Luna | ~79,4 (1,22) | ~26,5 (1,12) | ~19,8 (1,37) | ~63,0 (1,21) | 11.122 (7,46) | 618 (2,52) |
 | Guerra de 38 minutos | 60,1 (0,93) | 17,7 (0,75) | ~16,5 (1,15) | — | 1.428 (0,96) | 426 (1,74) |
 | Moáis | 52,0 (0,80) | 16,8 (0,71) | ~13,7 (0,95) | ~41,0 (0,79) | 1.220 (0,82) | 409 (1,67) |
-| Luna densa | 80,3 (1,24) | 29,4 (1,24) | 22,4 (1,56) | _60,0 a las 5 h_ | 6.462 (4,33) | 285 (1,16) |
-| Nudillos | 63,5 (0,98) | 23,6 (0,99) | _20,7 a las 4 h_ | — | 2.194 (1,47) | 275 (1,12) |
-| Puertas | ~47,7 (0,74) | ~19,8 (0,83) | _9,2 a las 4 h_ | — | 1.405 (0,94) | 240 (0,98) |
-| Apolo 11 / móvil | ~35,2 (0,54) | ~11,5 (0,48) | — | — | 1.114 (0,75) | 5 (0,02) |
+| Luna densa | 80,3 (1,24) | 29,4 (1,25) | 22,4 (1,56) | _60,0 a las 5 h_ | 6.462 (4,33) | 285 (1,16) |
+| Nudillos | 63,5 (0,98) | 23,6 (1,00) | _20,7 a las 4 h_ | — | 2.194 (1,47) | 275 (1,12) |
+| Puertas | ~47,7 (0,74) | ~19,8 (0,84) | _9,2 a las 4 h_ | — | 1.405 (0,94) | 240 (0,98) |
+| Apolo 11 / móvil | ~35,2 (0,54) | ~11,5 (0,49) | — | — | 1.114 (0,75) | 5 (0,02) |
 | Plátano radiactivo | ~64,8 (1,00) | ~23,9 (1,01) | ~12,2 (0,85) | — | 1.491 (1,00) | 242 (0,99) |
-| Saturno flotaría | ~67,4 (1,04) | ~26,7 (1,12) | ~14,4 (1,00) | — | 2.295 (1,54) | 232 (0,95) |
-| Huella de koala | ~71,3 (1,10) | ~24,9 (1,05) | ~6,4 (0,45) | — | 3.224 (2,16) | 58 (0,24) |
+| Saturno flotaría | ~67,4 (1,04) | ~26,7 (1,13) | ~14,4 (1,00) | — | 2.295 (1,54) | 232 (0,95) |
+| Huella de koala | ~71,3 (1,10) | ~24,9 (1,06) | ~6,4 (0,45) | — | 3.224 (2,16) | 58 (0,24) |
 | cjSc0D_gOaI | — | — | — | — | _0 a las 10 h_ | — |
 | dOdQj9QyoBI | _56,9 a las 24 h_ | _18,0 a las 24 h_ | — | — | 1.813 (1,22) | 455 (1,86) |
 | 5pSKNws_e-s | _64,3 a las 14 h_ | _21,6 a las 14 h_ | — | — | 906 (0,61) | 247 (1,01) |
@@ -43,34 +43,37 @@ Valor a 48 h; si el vídeo aún no llega, la última lectura con 24 h o más (ma
 | dMcGHyKbeaA | _60,8 a las 8 h_ | _17,0 a las 8 h_ | — | — | 1.319 (0,88) | 524 (2,14) |
 | G_xEqU97krk | _65,2 a las 7 h_ | _21,2 a las 7 h_ | — | — | 732 (0,49) | — |
 | _9znalXgInI | — | — | — | — | 1.146 (0,77) | 5 (0,02) |
-| HGERZv5VWiU | 65,9 (1,02) | 24,2 (1,02) | — | — | 1.714 (1,15) | 277 (1,13) |
-| Ve63IT5wgpY | 59,1 (0,91) | 15,0 (0,63) | — | — | 24 (0,02) | 251 (1,02) |
-| QUFe8ovVpJE | 69,7 (1,08) | 29,5 (1,24) | — | — | 3.672 (2,46) | — |
-| 4b3pQCoYOok | ~71,5 (1,10) | ~26,2 (1,10) | — | — | 2.524 (1,69) | 252 (1,03) |
+| HGERZv5VWiU | 65,9 (1,02) | 24,2 (1,03) | — | — | 1.714 (1,15) | 277 (1,13) |
+| Ve63IT5wgpY | 59,1 (0,91) | 15,0 (0,64) | — | — | 24 (0,02) | 251 (1,02) |
+| QUFe8ovVpJE | 69,7 (1,07) | 29,5 (1,25) | — | — | 3.672 (2,46) | — |
+| 4b3pQCoYOok | ~71,5 (1,10) | ~26,2 (1,11) | — | — | 2.524 (1,69) | 252 (1,03) |
 | ng543OmyPag | ~79,7 (1,23) | — | — | — | 10.119 (6,79) | 256 (1,04) |
 | W9NYUO0-CrU | ~45,5 (0,70) | ~14,5 (0,61) | — | — | 822 (0,55) | — |
 | LvYkPN5jc6A | ~58,6 (0,90) | ~22,5 (0,95) | — | — | 448 (0,30) | — |
-| kHT4ncQZNQ4 | — | — | — | — | 5.245 (3,52) | — |
-| awYmnuBzhrQ | — | — | — | — | 2.217 (1,49) | 1.066 (4,35) |
-| F4_DBK1lB50 | — | — | — | — | 4.024 (2,70) | — |
-| 60lZvOqwFtw | — | — | — | — | 4.667 (3,13) | — |
-| MfV8ypLlIU0 | — | — | — | — | 5.407 (3,63) | 972 (3,97) |
-| 3NbMXD2ksMI | — | — | — | — | 2.657 (1,78) | 862 (3,52) |
+| kHT4ncQZNQ4 | _78,5 a las 169 h_ | _28,1 a las 169 h_ | — | — | 5.245 (3,52) | — |
+| awYmnuBzhrQ | _64,9 a las 144 h_ | _19,5 a las 144 h_ | — | — | 2.217 (1,49) | 1.066 (4,35) |
+| F4_DBK1lB50 | _65,2 a las 143 h_ | _26,2 a las 143 h_ | — | — | 4.024 (2,70) | — |
+| 60lZvOqwFtw | _72,6 a las 142 h_ | _20,4 a las 142 h_ | — | — | 4.667 (3,13) | — |
+| MfV8ypLlIU0 | _75,8 a las 118 h_ | _26,3 a las 118 h_ | — | — | 5.407 (3,63) | 972 (3,97) |
+| 3NbMXD2ksMI | _60,0 a las 117 h_ | _23,1 a las 117 h_ | — | — | 2.657 (1,78) | 862 (3,52) |
 | _8lkYb4lUG0 | — | — | — | — | 1.712 (1,15) | 968 (3,95) |
-| NcDWZOO-cEw | — | — | — | — | 1.300 (0,87) | 235 (0,96) |
-| VIZRXKQ8eHQ | — | — | — | — | 1.071 (0,72) | — |
+| NcDWZOO-cEw | _53,5 a las 107 h_ | _19,7 a las 107 h_ | — | — | 1.300 (0,87) | 235 (0,96) |
+| VIZRXKQ8eHQ | _65,5 a las 99 h_ | _19,3 a las 99 h_ | — | — | 1.071 (0,72) | — |
 | cA3b0FdYA8A | — | — | — | — | 109 (0,07) | — |
-| CcqDZeF_IjA | — | — | — | — | 1.915 (1,28) | 11 (0,04) |
-| pzAwPba_UOc | — | — | — | — | 1.538 (1,03) | — |
+| CcqDZeF_IjA | _71,7 a las 97 h_ | _21,3 a las 97 h_ | — | — | 1.915 (1,28) | 11 (0,04) |
+| pzAwPba_UOc | _66,8 a las 84 h_ | _20,2 a las 84 h_ | — | — | 1.538 (1,03) | — |
 | _DU6gOVopOM | — | — | — | — | 1.414 (0,95) | — |
-| WpmGRnjy2CE | — | — | — | — | 1.618 (1,09) | — |
-| E1QFyVyJ7kU | — | — | — | — | ~2.107 (1,41) | — |
-| 0nGefmtqxcs | — | — | — | — | ~1.099 (0,74) | — |
-| 8ISC2-AoXSM | — | — | — | — | ~2.670 (1,79) | — |
-| mDzJGj7ZF0k | — | — | — | — | ~1.000 (0,67) | ~237 (0,97) |
-| DJWK7PCIAdY | — | — | — | — | ~974 (0,65) | ~194 (0,79) |
-| HWHIzTy66Jc | — | — | — | — | ~248 (0,17) | ~176 (0,72) |
-| olrobKKTa44 | — | — | — | — | ~4 (0,00) | — |
+| WpmGRnjy2CE | _67,5 a las 73 h_ | _21,0 a las 73 h_ | — | — | 1.618 (1,09) | — |
+| E1QFyVyJ7kU | 72,3 (1,11) | 38,6 (1,64) | — | — | 5.645 (3,79) | — |
+| 0nGefmtqxcs | 64,9 (1,00) | 21,3 (0,90) | — | — | 1.099 (0,74) | — |
+| 8ISC2-AoXSM | ~67,3 (1,04) | ~28,2 (1,19) | — | — | 5.105 (3,42) | — |
+| mDzJGj7ZF0k | ~58,6 (0,90) | ~19,3 (0,82) | — | — | 1.103 (0,74) | 239 (0,98) |
+| DJWK7PCIAdY | ~52,8 (0,81) | ~15,8 (0,67) | — | — | 1.001 (0,67) | 195 (0,80) |
+| HWHIzTy66Jc | — | — | — | — | 1.251 (0,84) | 180 (0,73) |
+| olrobKKTa44 | — | — | — | — | 4 (0,00) | — |
+| Twgi7PB591o | — | — | — | — | _1.104 a las 20 h_ | — |
+| aSdDivCV7aE | — | — | — | — | _1.538 a las 19 h_ | — |
+| Tk51LhcT_UE | — | — | — | — | _2.924 a las 18 h_ | — |
 | 7709510485921582358 | — | — | — | — | — | 272 (1,11) |
 | 7709974444936006934 | — | — | — | — | — | 280 (1,14) |
 | 7710939317861944598 | — | — | — | — | — | 245 (1,00) |
@@ -84,7 +87,7 @@ Valor a 48 h; si el vídeo aún no llega, la última lectura con 24 h o más (ma
 | 7711881249794706710 | — | — | — | — | — | 9 (0,04) |
 | 7711881802566208790 | — | — | — | — | — | 10 (0,04) |
 | 7711882275591294230 | — | — | — | — | — | 10 (0,04) |
-| 7712633311755128086 | — | — | — | — | — | ~219 (0,89) |
+| 7712633311755128086 | — | — | — | — | — | 220 (0,90) |
 
 _En cursiva: lecturas con menos de 24 h. No entran en ningún cálculo._
 
@@ -94,30 +97,30 @@ Cada fila compara los vídeos que tienen ese valor con todos los demás. «p» e
 
 | Variable | Métrica | Vídeos (con / resto) | Mediana (con / resto) | Diferencia | Intervalo al 90 % | p | ¿Igual en la otra red? | Nivel |
 |---|---|---|---|---|---|---|---|---|
-| `tema` = Histórico | se quedaron viendo (YouTube) | 2 / 12 | 47,7 / 66,1 | −18,4 | no calculable (menos de 3 por grupo) | 0,20 | sin datos | **pista** |
-| `gancho_persona` = impersonal | se quedaron viendo (YouTube) | 10 / 4 | 66,1 / 49,9 | +16,2 | -6,8 a 30,0 | 0,30 | sí | **pista** |
-| `remate` = consejo | se quedaron viendo (YouTube) | 3 / 11 | 79,7 / 63,5 | +16,2 | -17,1 a 21,7 | 0,29 | sin datos | **pista** |
-| `dia_semana` = sábado | se quedaron viendo (YouTube) | 2 / 15 | 52,0 / 65,9 | −13,9 | no calculable (menos de 3 por grupo) | 0,13 | sin datos | **pista** |
-| `dia_semana` = viernes | se quedaron viendo (YouTube) | 2 / 15 | 75,6 / 63,5 | +12,1 | no calculable (menos de 3 por grupo) | 0,09 | sin datos | **pista** |
-| `gancho_cifra` = sí | se quedaron viendo (YouTube) | 4 / 10 | 54,5 / 66,1 | −11,6 | -30,1 a 11,4 | 0,30 | no | **pista** |
-| `epoca` = sin época | se quedaron viendo (YouTube) | 4 / 10 | 69,5 / 59,4 | +10,1 | 0,0 a 24,0 | 0,11 | sin datos | **pista** |
-| `montaje` = v4 | se quedaron viendo (YouTube) | 2 / 12 | 56,0 / 66,1 | −10,0 | no calculable (menos de 3 por grupo) | 0,44 | sí | **pista** |
-| `tema` = Histórico | segundos por vista (YouTube) | 2 / 11 | 14,6 / 23,9 | −9,3 | no calculable (menos de 3 por grupo) | 0,10 | no | **pista** |
-| `tema` = Espacio | se quedaron viendo (YouTube) | 4 / 10 | 69,5 / 61,8 | +7,7 | -14,6 a 18,4 | 0,64 | sí | **pista** |
-| `estructura` = comparación | se quedaron viendo (YouTube) | 4 / 10 | 69,5 / 61,8 | +7,7 | -20,1 a 19,3 | 0,73 | sí | **pista** |
-| `epoca` = siglo XX | se quedaron viendo (YouTube) | 2 / 12 | 57,3 / 64,2 | −6,9 | no calculable (menos de 3 por grupo) | 0,79 | no | **pista** |
-| `alcance` = nicho | se quedaron viendo (YouTube) | 2 / 12 | 59,4 / 66,1 | −6,7 | no calculable (menos de 3 por grupo) | 0,55 | sin datos | **pista** |
-| `remate` = pregunta | se quedaron viendo (YouTube) | 4 / 10 | 66,1 / 59,4 | +6,7 | -10,8 a 18,7 | 0,64 | sin datos | **pista** |
-| `epoca` = sin época | segundos por vista (YouTube) | 4 / 9 | 26,4 / 19,8 | +6,6 | 1,6 a 11,2 | 0,02 | no | **pista** |
-| `montaje` = v4 | segundos por vista (YouTube) | 2 / 11 | 17,2 / 23,9 | −6,6 | no calculable (menos de 3 por grupo) | 0,23 | no | **pista** |
-| `dia_semana` = domingo | segundos por vista (YouTube) | 3 / 13 | 17,7 / 23,9 | −6,2 | -8,5 a 2,9 | 0,70 | no | **pista** |
-| `remate` = bucle | se quedaron viendo (YouTube) | 3 / 11 | 58,6 / 64,8 | −6,2 | -21,9 a 8,0 | 0,55 | sin datos | **pista** |
-| `remate` = dato | segundos por vista (YouTube) | 3 / 10 | 17,7 / 23,8 | −6,1 | -8,2 a 4,0 | 0,69 | no | **pista** |
-| `montaje` = denso | segundos por vista (YouTube) | 10 / 3 | 23,8 / 17,7 | +6,1 | -4,0 a 8,2 | 0,69 | no | **pista** |
-| `voz` = clon | segundos por vista (YouTube) | 10 / 3 | 23,8 / 17,7 | +6,1 | -4,0 a 8,2 | 0,69 | no | **pista** |
-| `gancho_persona` = impersonal | segundos por vista (YouTube) | 9 / 4 | 23,9 / 18,3 | +5,6 | -4,5 a 12,0 | 0,41 | no | **pista** |
-| `dia_semana` = sábado | segundos por vista (YouTube) | 2 / 14 | 18,5 / 24,0 | −5,5 | no calculable (menos de 3 por grupo) | 0,27 | sin datos | **pista** |
-| `dia_semana` = domingo | se quedaron viendo (YouTube) | 3 / 14 | 60,1 / 65,3 | −5,2 | -15,5 a 15,9 | 0,95 | sin datos | **pista** |
+| `dia_semana` = sábado | se quedaron viendo (YouTube) | 2 / 20 | 52,0 / 65,4 | −13,4 | no calculable (menos de 3 por grupo) | 0,11 | sin datos | **pista** |
+| `estructura` = cadena de datos | se quedaron viendo (YouTube) | 3 / 16 | 52,8 / 64,8 | −12,0 | -21,8 a 17,8 | 0,70 | sin datos | **pista** |
+| `gancho_persona` = impersonal | se quedaron viendo (YouTube) | 13 / 6 | 67,3 / 55,3 | +12,0 | -2,2 a 22,5 | 0,19 | sí | **pista** |
+| `dia_semana` = viernes | se quedaron viendo (YouTube) | 2 / 20 | 75,6 / 64,2 | +11,4 | no calculable (menos de 3 por grupo) | 0,07 | sin datos | **pista** |
+| `gancho_cifra` = sí | se quedaron viendo (YouTube) | 4 / 15 | 54,5 / 64,9 | −10,4 | -27,1 a 12,0 | 0,30 | no | **pista** |
+| `tema` = Espacio | se quedaron viendo (YouTube) | 5 / 14 | 71,5 / 61,8 | +9,7 | -10,2 a 16,9 | 0,25 | sí | **pista** |
+| `epoca` = sin época | se quedaron viendo (YouTube) | 4 / 15 | 69,5 / 60,1 | +9,4 | 0,9 a 18,7 | 0,10 | sin datos | **pista** |
+| `gancho` = orden | se quedaron viendo (YouTube) | 2 / 17 | 72,6 / 63,5 | +9,1 | no calculable (menos de 3 por grupo) | 0,23 | sin datos | **pista** |
+| `montaje` = v4 | se quedaron viendo (YouTube) | 2 / 17 | 56,0 / 64,9 | −8,9 | no calculable (menos de 3 por grupo) | 0,35 | sí | **pista** |
+| `remate` = consejo | se quedaron viendo (YouTube) | 4 / 15 | 72,3 / 63,5 | +8,8 | -11,0 a 21,1 | 0,30 | sin datos | **pista** |
+| `tema` = Histórico | se quedaron viendo (YouTube) | 4 / 15 | 56,5 / 64,9 | −8,5 | -28,2 a 1,5 | 0,18 | sin datos | **pista** |
+| `estructura` = cadena de datos | segundos por vista (YouTube) | 3 / 15 | 15,8 / 23,6 | −7,8 | -10,4 a 8,1 | 0,50 | no | **pista** |
+| `tema` = Histórico | segundos por vista (YouTube) | 4 / 14 | 16,8 / 23,8 | −7,0 | -11,9 a 2,1 | 0,19 | no | **pista** |
+| `montaje` = v4 | segundos por vista (YouTube) | 2 / 16 | 17,2 / 23,8 | −6,5 | no calculable (menos de 3 por grupo) | 0,21 | no | **pista** |
+| `epoca` = actual | se quedaron viendo (YouTube) | 8 / 11 | 61,0 / 67,3 | −6,2 | -14,2 a 8,0 | 0,43 | sin datos | **pista** |
+| `estructura` = misterio por pistas | se quedaron viendo (YouTube) | 3 / 16 | 58,6 / 64,8 | −6,2 | -15,3 a 8,8 | 0,57 | sí | **pista** |
+| `remate` = bucle | se quedaron viendo (YouTube) | 3 / 16 | 58,6 / 64,8 | −6,2 | -21,8 a 9,0 | 0,50 | sin datos | **pista** |
+| `dia_semana` = domingo | segundos por vista (YouTube) | 3 / 18 | 17,7 / 23,8 | −6,1 | -8,1 a 4,0 | 0,60 | no | **pista** |
+| `gancho` = dato | se quedaron viendo (YouTube) | 8 / 11 | 66,0 / 60,1 | +5,9 | -7,1 a 14,6 | 0,62 | sin datos | **pista** |
+| `remate` = pregunta | se quedaron viendo (YouTube) | 8 / 11 | 66,0 / 60,1 | +5,9 | -12,0 a 17,1 | 0,68 | sin datos | **pista** |
+| `gancho` = contraste | segundos por vista (YouTube) | 5 / 13 | 17,7 / 23,6 | −5,9 | -11,0 a 4,9 | 0,29 | no | **pista** |
+| `remate` = dato | segundos por vista (YouTube) | 3 / 15 | 17,7 / 23,6 | −5,9 | -8,5 a 5,2 | 0,57 | no | **pista** |
+| `montaje` = denso | segundos por vista (YouTube) | 15 / 3 | 23,6 / 17,7 | +5,9 | -5,2 a 8,5 | 0,57 | no | **pista** |
+| `voz` = clon | segundos por vista (YouTube) | 15 / 3 | 23,6 / 17,7 | +5,9 | -5,2 a 8,5 | 0,57 | no | **pista** |
 
 **Ninguna comparación pasa de «pista».** Las de arriba son las de mayor diferencia y sirven solo para elegir qué experimento hacer.
 
@@ -127,28 +130,28 @@ Cada fila compara los vídeos que tienen ese valor con todos los demás. «p» e
 
 | Variable | Métrica | Vídeos | Correlación (Spearman) | p | ¿Igual en la otra red? | Nivel |
 |---|---|---|---|---|---|---|
-| `palabras_seg` | se quedaron viendo (YouTube) | 7 | -0,59 | 0,17 | sin datos | **pista** |
-| `gancho_palabras` | se quedaron viendo (YouTube) | 14 | -0,53 | 0,06 | sin datos | **pista** |
-| `gancho_palabras` | segundos por vista (YouTube) | 13 | -0,50 | 0,08 | sí | **pista** |
-| `f0_movimiento` | segundos por vista (YouTube) | 6 | 0,49 | 0,35 | sin datos | **pista** |
-| `nota_calidad` | segundos por vista (YouTube) | 6 | 0,49 | 0,35 | sin datos | **pista** |
-| `preguntas` | segundos por vista (YouTube) | 13 | 0,48 | 0,10 | no | **pista** |
+| `nota_calidad` | segundos por vista (YouTube) | 11 | 0,56 | 0,08 | sin datos | **pista** |
+| `palabras_seg` | segundos por vista (YouTube) | 11 | -0,55 | 0,09 | sin datos | **pista** |
+| `palabras` | segundos por vista (YouTube) | 18 | 0,54 | 0,02 | no | **pista** |
+| `f0_movimiento` | segundos por vista (YouTube) | 11 | 0,50 | 0,12 | sin datos | **pista** |
+| `preguntas` | segundos por vista (YouTube) | 18 | 0,50 | 0,04 | no | **pista** |
+| `palabras` | se quedaron viendo (YouTube) | 19 | 0,48 | 0,04 | sin datos | **pista** |
+| `f0_movimiento` | se quedaron viendo (YouTube) | 12 | 0,47 | 0,13 | sin datos | **pista** |
+| `nota_calidad` | se quedaron viendo (YouTube) | 12 | 0,46 | 0,13 | sin datos | **pista** |
+| `gancho_palabras` | se quedaron viendo (YouTube) | 19 | -0,45 | 0,05 | sin datos | **pista** |
 | `f0_mov_hoja` | se quedaron viendo (YouTube) | 7 | 0,43 | 0,36 | sin datos | **pista** |
-| `palabras` | segundos por vista (YouTube) | 13 | 0,43 | 0,15 | no | **pista** |
-| `f0_movimiento` | se quedaron viendo (YouTube) | 7 | 0,39 | 0,39 | sin datos | **pista** |
+| `palabras_seg` | se quedaron viendo (YouTube) | 12 | -0,40 | 0,19 | sin datos | **pista** |
 | `f0_mov_hoja` | segundos por vista (YouTube) | 7 | 0,39 | 0,41 | sí | **pista** |
-| `cortes_min` | se quedaron viendo (YouTube) | 7 | -0,39 | 0,40 | sin datos | **pista** |
-| `f0_palabras` | se quedaron viendo (YouTube) | 14 | -0,39 | 0,17 | sin datos | **pista** |
-| `preguntas` | se quedaron viendo (YouTube) | 14 | 0,37 | 0,20 | sin datos | **pista** |
-| `nota_calidad` | se quedaron viendo (YouTube) | 7 | 0,36 | 0,44 | sin datos | **pista** |
-| `palabras` | se quedaron viendo (YouTube) | 14 | 0,34 | 0,23 | sin datos | **pista** |
-| `cortes_min` | segundos por vista (YouTube) | 6 | 0,31 | 0,56 | sin datos | **pista** |
-| `duracion_s` | se quedaron viendo (YouTube) | 14 | 0,31 | 0,27 | sin datos | **pista** |
-| `duracion_s` | segundos por vista (YouTube) | 13 | 0,28 | 0,34 | no | **pista** |
-| `palabras_seg` | segundos por vista (YouTube) | 6 | -0,23 | 0,65 | sin datos | **pista** |
-| `f0_palabras` | segundos por vista (YouTube) | 13 | -0,17 | 0,58 | sí | **pista** |
-| `hora` | segundos por vista (YouTube) | 16 | 0,06 | 0,83 | sí | **pista** |
-| `hora` | se quedaron viendo (YouTube) | 17 | 0,04 | 0,89 | sin datos | **pista** |
+| `f0_palabras` | se quedaron viendo (YouTube) | 19 | -0,35 | 0,15 | sin datos | **pista** |
+| `gancho_palabras` | segundos por vista (YouTube) | 18 | -0,33 | 0,17 | sí | **pista** |
+| `preguntas` | se quedaron viendo (YouTube) | 19 | 0,31 | 0,20 | sin datos | **pista** |
+| `duracion_s` | se quedaron viendo (YouTube) | 19 | 0,22 | 0,38 | sin datos | **pista** |
+| `duracion_s` | segundos por vista (YouTube) | 18 | 0,16 | 0,52 | no | **pista** |
+| `cortes_min` | segundos por vista (YouTube) | 11 | 0,13 | 0,70 | sin datos | **pista** |
+| `f0_palabras` | segundos por vista (YouTube) | 18 | -0,07 | 0,79 | sí | **pista** |
+| `hora` | se quedaron viendo (YouTube) | 22 | 0,01 | 0,95 | sin datos | **pista** |
+| `hora` | segundos por vista (YouTube) | 21 | 0,01 | 0,97 | sí | **pista** |
+| `cortes_min` | se quedaron viendo (YouTube) | 12 | 0,00 | 1,00 | sin datos | **pista** |
 
 _Una correlación no dice qué causa qué. Sin experimento, nunca pasa de «indicio»._
 
@@ -164,28 +167,28 @@ Desde 2026-11-01. Solo usuarios con sesión iniciada; edad y género los estima 
 
 | Edad | % | Mujeres | Hombres |
 |---|---|---|---|
-| 13–17 | 7,0 | 2,2 | 4,8 |
-| 18–24 | 12,5 | 3,3 | 9,2 |
-| 25–34 | 33,3 | 12,7 | 20,6 |
-| 35–44 | 26,0 | 12,6 | 13,4 |
+| 13–17 | 6,9 | 2,2 | 4,7 |
+| 18–24 | 12,6 | 3,3 | 9,3 |
+| 25–34 | 33,7 | 12,7 | 21,0 |
+| 35–44 | 25,8 | 12,4 | 13,4 |
 | 45–54 | 13,3 | 5,9 | 7,4 |
-| 55–64 | 4,5 | 1,9 | 2,6 |
+| 55–64 | 4,4 | 1,8 | 2,6 |
 | 65+ | 3,3 | 1,5 | 1,8 |
 
-- Hombres 59,8 % · mujeres 40,1 %.
-- España 20,4 % · Latinoamérica 77,0 % de las 92.145 vistas con país.
-- Por país (% de vistas · segundos por vista): México 28,8 % · 26,1 s · España 20,4 % · 18,7 s · Argentina 13,1 % · 23,2 s · Colombia 9,7 % · 27,7 s · Perú 8,2 % · 25,2 s · Chile 6,4 % · 23,1 s · Venezuela 5,1 % · 33,0 s · Ecuador 2,9 % · 25,1 s.
+- Hombres 60,2 % · mujeres 39,8 %.
+- España 20,5 % · Latinoamérica 76,8 % de las 99.426 vistas con país.
+- Por país (% de vistas · segundos por vista): México 28,7 % · 26,1 s · España 20,5 % · 19,0 s · Argentina 13,2 % · 23,1 s · Colombia 9,7 % · 27,3 s · Perú 8,1 % · 25,6 s · Chile 6,3 % · 23,5 s · Venezuela 5,1 % · 32,1 s · Ecuador 2,9 % · 24,6 s.
 
 **Público objetivo (propuesta de Claude, sin confirmar por Nico y Jorge)**: edades 18–24, 25–34; países España, México, Argentina, Colombia.
-- Hoy el **45,8 %** de la audiencia está en esas edades y el **72,1 %** de las vistas viene de esos países.
+- Hoy el **46,3 %** de la audiencia está en esas edades y el **72,2 %** de las vistas viene de esos países.
 
 ### Público por tema
 
 | Tema | Vídeos | Vistas | 18–34 | 35+ | Hombres |
 |---|---|---|---|---|---|
-| Ciencia | 12 | 30.157 | 51,9 % | 42,8 % | 53,9 % |
-| Espacio | 7 | 21.755 | 56,4 % | 40,7 % | 67,8 % |
-| Cotidiano | 4 | 13.434 | 49,7 % | 44,9 % | 56,8 % |
-| Histórico | 5 | 6.185 | 56,3 % | 40,9 % | 81,1 % |
+| Ciencia | 12 | 30.361 | 52,0 % | 42,8 % | 54,0 % |
+| Espacio | 9 | 23.615 | 57,5 % | 39,7 % | 68,1 % |
+| Cotidiano | 6 | 15.215 | 47,2 % | 42,7 % | 52,6 % |
+| Histórico | 7 | 9.399 | 62,4 % | 35,6 % | 84,6 % |
 | Misterio | 2 | 3.746 | 75,3 % | 24,7 % | 72,3 % |
 
