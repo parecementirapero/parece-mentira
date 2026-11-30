@@ -421,5 +421,38 @@
   "estructura": "historia",
   "experimento": "no",
   "portada": "compuesta"
+ },
+ "DLdtzPxbGBY": {
+  "tema": "Ciencia",
+  "gancho": "paradoja",
+  "estructura": "comparación",
+  "experimento": "gancho de paradoja",
+  "alcance": "universal",
+  "tendencia": "burj khalifa",
+  "portada": "arriba",
+  "tiktok": "7713990622788472086",
+  "lote": "2026-11-27-tarde"
+ },
+ "pIY2c8HEgeA": {
+  "tema": "Ciencia",
+  "gancho": "dato",
+  "estructura": "reconstrucción",
+  "experimento": "no",
+  "alcance": "universal",
+  "tendencia": "agujero de la capa de ozono",
+  "portada": "arriba",
+  "tiktok": "7713991308267834646",
+  "lote": "2026-11-27-tarde"
+ },
+ "FleBcNdPf_I": {
+  "tema": "Cotidiano",
+  "gancho": "dato",
+  "estructura": "misterio por pistas",
+  "experimento": "no",
+  "alcance": "universal",
+  "tendencia": "no",
+  "portada": "arriba",
+  "tiktok": "7713991873085328662",
+  "lote": "2026-11-27-tarde"
  }
 }

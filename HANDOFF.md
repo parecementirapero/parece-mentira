@@ -4,6 +4,13 @@ Lo más reciente arriba. Cada entrada: fecha, quién, rama, commit, qué se hizo
 
 ---
 
+## 2026-11-30 16:50 — Jorge (con el agente) — rama `main` — lote 2026-11-27-tarde publicado
+**Qué pasó**: Jorge: «vamos a subir los del 27», «cada uno con una hora de diferencia». Antes había dicho «no subas nada» al primer «ok» (ambiguo entre dos lotes) y se pidió un correo recordatorio (id 1a223215b0adaf53).
+**Hecho**: YouTube por API con portada (01 público, 02 17:40, 03 18:40); TikTok desde el navegador integrado (Jorge eligió los archivos de `PARA PUBLICAR/2711t-*`), con texto y portada subida (01 ya, 02 17:40, 03 18:40). `publicado.json`, `etiquetas.json` y fichas con ids.
+**Pendiente**: comentarios fijados; lote 2026-11-28-tarde sigue en revisión (no se ha dado «ok»).
+
+---
+
 ## 2026-11-28 18:40 — Jorge (con el agente) — rama `main` — lote 2026-11-28-tarde adelantado, en revisión
 **Qué pasó**: Jorge pidió en el chat del lote 2026-11-27-tarde «hazme el lote de hoy adelantado».
 **Hecho**: reserva; temas de `tendencias/2026-11-28.md` (Studio · Investigación) + un cotidiano, verificados; guiones; voz por API (2.391 caracteres, quedan ≈5.900); arte `ilus_1128t.py`; `gen_01..03.py`; render, `motor.calidad` sin ❌ (66/60/55), portadas, fichas; vídeos al chat y al Mac; correo (id 1a2231f1ddc15690). También se copiaron al Mac los MP4 y portadas del lote 2026-11-27-tarde (01 v2).

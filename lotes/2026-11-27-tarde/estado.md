@@ -16,7 +16,7 @@ _Agente 20:00 (Jorge). Arranque 2026-11-27 19:53 (Madrid). Chat: https://claude.
 - [x] Vídeos y portadas enviados al chat. Correo de aviso enviado (id 1a21e77f9d68c858).
 - [ ] **Copia de MP4, SRT, manifiestos y portadas a `Documents/Parece Mentira/lotes/2026-11-27-tarde/` en el Mac**: el Mac estaba fuera del puente al terminar. Hacerlo al dar el «ok» (están en el chat: file_uuid 01 a8c427ce-0d31-4329-92cb-9dfc334f4475 · 02 f6156625-4c18-47cd-ab9b-20ec008a506c · 03 fb726403-85b0-4cb6-b9de-60e52207d9bf; portadas 82e2f296-6a06-408d-aca2-8dcf51b107d1, ee9055a7-d65e-472a-a69c-d085d574ab28, a888c8b4-0c2c-4938-a147-16821c07b3ec).
 
-## Estado: **en revisión** (v1) — esperando «ok» en el chat
+## Estado: **publicado** (2026-11-30, «subimos los del 27, cada uno con una hora de diferencia», Jorge)
 
 | # | Archivo | Duración | SHA-256 |
 |---|---|---|---|
@@ -58,3 +58,14 @@ Archivo: `lotes/tendencias/2026-11-27.md`. 01 ← «burj khalifa» (MX, CO); 02 
 
 ## Cambios pedidos en el chat
 - 2026-11-27 ≈20:45 — «Anda haz mejor el edificio q parece un cohete vertebrado» → **01 v2**: rascacielos rehecho (aguja fina que se estrecha poco a poco, retranqueos escalonados que se alternan a los lados, cristal con montantes verticales, sin bandas horizontales; de noche la sombra ya no forma un rectángulo). «+2 MIN» más grande y centrado. Portada nueva (segundo 41,25, diseño «arriba»). `motor.calidad` sin ❌ (64/100). file_uuid v2: 4ebeeb8f-2674-4d87-af08-351cefbcf3c7; portada b004636d-5588-4563-a7ce-917a51f10df9. El «ok» vale para 01 v2, 02 v1 y 03 v1.
+
+## Publicación (2026-11-30, Jorge en el chat: «vamos a subir los del 27» / «cada uno con una hora de diferencia»)
+| # | YouTube (API, con portada) | TikTok (navegador integrado, con texto y portada subida) |
+|---|---|---|
+| 01 v2 | https://youtube.com/shorts/DLdtzPxbGBY — público 16:38 | https://www.tiktok.com/@parece.mentira85/video/7713990622788472086 — 16:43 |
+| 02 | https://youtube.com/shorts/pIY2c8HEgeA — programado 17:40 | https://www.tiktok.com/@parece.mentira85/video/7713991308267834646 — programado 17:40 |
+| 03 | https://youtube.com/shorts/FleBcNdPf_I — programado 18:40 | https://www.tiktok.com/@parece.mentira85/video/7713991873085328662 — programado 18:40 |
+
+- Antes de subir: comprobado en `estadisticas/datos/data.json` y en TikTok Studio que no estaban publicados. Los MP4 del Mac tienen el mismo vídeo y audio que los aprobados (hash de flujos idéntico; el contenedor cambia al pasar por el chat).
+- Instagram: no (la cuenta ya no existe, DECISIONS).
+- **Pendiente**: comentarios fijados (YouTube y TikTok). En YouTube los comentarios no cargaron en el navegador integrado (panel oculto); hacerlo desde Studio o la app.
