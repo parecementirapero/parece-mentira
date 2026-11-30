@@ -59,6 +59,7 @@ def main():
     ap.add_argument("--prueba", action="store_true")
     ap.add_argument("--portada", help="JPEG de la portada elegida (motor.portadas → portada.jpg). Si YouTube no deja ponerla, sigue sin ella")
     ap.add_argument("--solo-portada", dest="solo_portada", help="id de un vídeo ya subido: solo pone la portada")
+    ap.add_argument("--reemplaza", help="id del vídeo antiguo con el mismo título que se va a sustituir: no cuenta como duplicado (no lo borra)")
     a = ap.parse_args()
 
     if a.solo_portada and not a.portada:
@@ -90,7 +91,7 @@ def main():
         subidas = json.loads(cuerpo)["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
         st, _, cuerpo = peticion(f"{API}/playlistItems?part=snippet&maxResults=50&playlistId={subidas}", cabeceras=auth)
         for it in json.loads(cuerpo).get("items", []) if st == 200 else []:
-            if norma(it["snippet"]["title"]) == norma(titulo):
+            if norma(it["snippet"]["title"]) == norma(titulo) and it["snippet"]["resourceId"]["videoId"] != a.reemplaza:
                 vid = it["snippet"]["resourceId"]["videoId"]
                 print(json.dumps({"ok": True, "yaEstaba": True, "id": vid, "url": f"https://youtube.com/shorts/{vid}"}, ensure_ascii=False))
                 return

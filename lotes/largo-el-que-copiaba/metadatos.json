@@ -1,7 +1,7 @@
 {
  "largo": {
   "formato": "16:9 1920×1080 · YouTube",
-  "archivo": "el-que-copiaba-16x9_v2.mp4",
+  "archivo": "el-que-copiaba-16x9_v5.mp4",
   "titulo": "El que copiaba en el colegio iba un paso por delante",
   "youtube": {
    "titulo": "El que copiaba en el colegio iba un paso por delante",
@@ -11,21 +11,21 @@
   },
   "comentario": "¿Qué copiarías tú… y qué le cambiarías? 👇",
   "portada": {
-   "archivo": "portada-16x9.jpg",
+   "archivo": "portada-16x9-v5.jpg",
    "texto": "EL QUE COPIABA GANÓ",
-   "motivo": "compuesta a mano: Lucas niño copiando (aula) frente a Lucas adulto con su local y la cola"
+   "motivo": "fotograma de v5 (estilo monigotes): Lucas pensando en la cola de la hamburguesería; texto abajo"
   },
   "etiquetas": {
    "tema": "Cotidiano",
    "gancho": "contraste",
    "estructura": "historia",
    "experimento": "no",
-   "portada": "compuesta"
+   "portada": "fotograma"
   }
  },
  "corto": {
   "formato": "9:16 1080×1920 · TikTok y YouTube Shorts",
-  "archivo": "el-que-copiaba-corto-9x16_v2.mp4",
+  "archivo": "el-que-copiaba-corto-9x16_v5.mp4",
   "titulo": "Copiar bien te puede hacer rico 🍔💡",
   "youtube": {
    "titulo": "Copiar bien te puede hacer rico 🍔💡 #Shorts",
@@ -38,19 +38,19 @@
   },
   "comentario": "¿Qué copiarías tú… y qué le cambiarías? 👇",
   "portada": {
-   "archivo": "portada-corto.jpg",
+   "archivo": "portada-corto-v5.jpg",
    "texto": "COPIAR BIEN TE HACE RICO",
    "clave": "RICO",
-   "diseno": "dato",
-   "t": 36.3,
-   "motivo": "la cola en la hamburguesería es la idea del vídeo"
+   "diseno": "arriba",
+   "t": 50.75,
+   "motivo": "motor.portadas sobre v5: cola y hamburguesería"
   },
   "etiquetas": {
    "tema": "Cotidiano",
    "gancho": "contraste",
    "estructura": "historia",
    "experimento": "no",
-   "portada": "dato"
+   "portada": "arriba"
   }
  },
  "fuentes": []
