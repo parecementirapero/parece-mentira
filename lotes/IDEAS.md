@@ -5,7 +5,6 @@ Regla: no repetir temas de «Usados». Las continuaciones valen si aportan infor
 ## Candidatos
 - Cataratas del Iguazú: más saltos que el Niágara (tendencia AR 2026-11-27; sin verificar)
 - Por qué la goma de los neumáticos se endurece con el frío (tendencia ES 2026-11-27; sin verificar)
-- Nadie sonreía en las fotos antiguas: exposiciones largas, soportes para la cabeza y costumbre (histórico; sin verificar)
 - La canción que no se te va de la cabeza: por qué se pega y cómo quitarla (cotidiano)
 - ¿Flota un reloj de arena? (Studio · Investigación 2026-11-28; sin verificar)
 _(el agente añade aquí ideas que no use en su lote; cualquiera puede proponer)_
@@ -104,6 +103,9 @@ _(formato: `- tema — lote AAAA-MM-DD-manana|tarde`)_
 - En enero estamos más cerca del Sol (perihelio ≈147 millones de km, afelio ≈152; las estaciones por la inclinación ≈23°; enero es verano en Argentina, Chile y Australia) — lote 2026-11-28-manana
 - La nevada de Ciudad de México del 11-1-1967 (2 a. m. en Reforma, −4 °C, ≈5 cm en San Ángel, Chapultepec y el Zócalo; solo 1907, 1920 y 1967) — lote 2026-11-28-manana
 - El vidrio no se escurre (vidrieras más gruesas abajo por fabricación a mano; Westminster 2017: ≈1 nm en mil millones de años; sólido amorfo) — lote 2026-11-28-manana
+- Nadie sonreía en las fotos antiguas (1839 hasta un cuarto de hora; siguieron serios con segundos; convención del retrato pintado; dientes; «prunes»; cámaras sencillas de 1888) — lote 2026-11-29-tarde 01
+- El Olympus Mons (≈22 km, 2,5 veces el Everest; ≈600 km; 6 calderas de hasta 3 km; pendiente ≈5 %: la cima más allá del horizonte; punto caliente fijo sin placas) — lote 2026-11-29-tarde 02
+- Los fosfenos (presión sobre la retina → el cerebro lo lee como luz; puntos, manchas y rejillas; griegos y el fuego del ojo; Newton y el anillo; estornudo, tos, levantarse; astronautas y partículas) — lote 2026-11-29-tarde 03
 
 ## Continuaciones prometidas
 
