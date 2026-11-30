@@ -4,6 +4,15 @@ Lo más reciente arriba. Cada entrada: fecha, quién, rama, commit, qué se hizo
 
 ---
 
+## 2026-11-30 17:35 — Agente 20:00 (Jorge) — rama `main` — lote 2026-11-29-tarde en revisión
+**Qué pasó**: la tarea de las 20:00 del 29-11 se disparó el 30-11 a las 16:53 (≈21 h tarde); se nombra el lote con la fecha programada. A la vez, Jorge trabajaba con otra sesión en «El que copiaba» v3 (no se tocó).
+**Hecho**: reserva (4988124); créditos (7.342 → ≈4.926); tendencias sin archivo y feeds de Trends sin respuesta (no se usa ninguna); 3 temas verificados (2+ fuentes); guiones (`motor.guion` sin ❌); voz por API desde el Mac (2.416 caracteres); arte nuevo `ilus_1129t.py` y `gen_01..03.py`; render, `motor.calidad` sin ❌ (76/52/66), portadas, fichas; vídeos y portadas al chat y al Mac; correo (id 1a22d47e8dc86a07).
+**Pruebas**: `motor.guion` ×3, hojas de fotogramas con voz real y del MP4 final mirados, ffprobe ×3, `motor.calidad` ×3, `ficha comprobar`. No se tocó `motor/`.
+**Pendiente**: «ok» del lote; datos de Studio (§1.8) y comentarios (§8b) sin hacer; decidir créditos de ElevenLabs (≈2 lotes hasta el 15-12).
+**Siguiente paso**: «ok» (o cambios) en https://claude.ai/code/session_019BG1dHvwhLiWDy2KBkMVz6 → publicar según AGENTE §8 (YouTube por API con 1 h entre vídeos; TikTok en el navegador).
+
+---
+
 ## 2026-11-30 16:50 — Jorge (con el agente) — rama `main` — lote 2026-11-27-tarde publicado
 **Qué pasó**: Jorge: «vamos a subir los del 27», «cada uno con una hora de diferencia». Antes había dicho «no subas nada» al primer «ok» (ambiguo entre dos lotes) y se pidió un correo recordatorio (id 1a223215b0adaf53).
 **Hecho**: YouTube por API con portada (01 público, 02 17:40, 03 18:40); TikTok desde el navegador integrado (Jorge eligió los archivos de `PARA PUBLICAR/2711t-*`), con texto y portada subida (01 ya, 02 17:40, 03 18:40). `publicado.json`, `etiquetas.json` y fichas con ids.

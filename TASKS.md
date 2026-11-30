@@ -4,7 +4,6 @@ Formato en curso: `- [ ] tarea — Nico|Jorge — AAAA-MM-DD HH:MM — nota`
 Regla: si una tarea está en curso por la otra persona, no se toca.
 
 ## En curso
-- [ ] Lote 2026-11-29-tarde — Agente 20:00 (Jorge) — 2026-11-30 16:58 — la tarea de las 20:00 del 29-11 se disparó el 30-11 a las 16:53
 - [ ] «El que copiaba» v3 con estilo nuevo (fondo negro y monigotes, referencia que pasa Jorge), misma voz y música, largo 16:9 + corto vertical; al aprobarla, borrar YouTube olrobKKTa44 y TikTok 7712633311755128086 — Jorge (con el agente) — 2026-11-30 17:05 — v3 renderizada y enviada (largo y corto); esperando «ok» para publicar y borrar los antiguos
 - [ ] Lote 2026-11-26-tarde — Agente 20:00 (Jorge) — 2026-11-26 21:20 — **pendiente de voz**: guiones, metadatos, arte y generadores hechos (`lotes/2026-11-26-tarde/`). El Mac de Jorge se cayó del puente a las 20:10. Se retoma escribiendo «sigue» en https://claude.ai/code/session_019BG1dJQa777yvYo7vRNCi3 con el Mac encendido
 - [ ] Lote 2026-11-19-tarde — Agente 20:00 (Jorge) — 2026-11-20 12:55 — **pendiente de voz**: guiones, metadatos y generadores hechos (`lotes/2026-11-19-tarde/`); el Mac de Jorge se cayó del puente a las 12:55. Se retoma en https://claude.ai/code/session_019BG1dKjUgmMjL827TDKKHq (reintentos 14:21 y 15:21 sin Mac; se retoma escribiendo en ese chat). La tarea de las 20:00 del 19-11 se disparó el 20-11 a las 12:49
@@ -12,6 +11,7 @@ Regla: si una tarea está en curso por la otra persona, no se toca.
 - [ ] Voz nueva «Narrador PM - Curiosidades v2» con Voice Design (prompt de documental de misterio de Nico; motivo: la v1 suena robótica/plana, nasal y con mal ritmo) — Nico — 2026-11-16 09:58 — falta generarla en ElevenLabs y pasar el voice_id
 
 ## Pendiente
+- [ ] **ElevenLabs: quedan ≈4.926 caracteres (≈2 lotes) hasta el 15-12**. Decidir: ampliar plan o bajar a un lote al día — Nico/Jorge
 - [ ] Comentarios fijados del lote 2026-11-27-tarde (YouTube y TikTok; texto en `metadatos.json` → `comentario`) — Jorge
 - [ ] TikTok 7710939317861944598 («Tu sangre viene de estrellas», lote 2026-11-22-manana) publicado sin texto: sale el nombre del archivo. Ponerle el texto de `metadatos.json` → `tiktok.texto` (Editar en TikTok Studio) — Nico/Jorge
 - [ ] **Lote 2026-11-22-manana — rematar la publicación** (Mac de Nico desconectado desde ≈13:00): comprobar que los 3 Shorts programados (13:00/14:00/15:00) son públicos, fijar los 3 comentarios, subir el 02 a TikTok y comentarios de TikTok. Detalle en `lotes/2026-11-22-manana/estado.md` → «Publicación». Se retoma en https://claude.ai/code/session_019BG1dJXULpjXQekLYXshSe — Agente 08:00 (Nico) — 2026-11-22 15:06
@@ -66,6 +66,7 @@ Regla: si una tarea está en curso por la otra persona, no se toca.
 - [ ] Decidir si se limpian los títulos de los vídeos antiguos (ahora privados)
 
 ## Hecho
+- [x] Lote 2026-11-29-tarde — Agente 20:00 (Jorge) — 2026-11-30 17:35 — **en revisión** (v1: nadie sonreía en las fotos antiguas, el Olympus Mons, los fosfenos; experimento: duración corta en el 03). «ok» en https://claude.ai/code/session_019BG1dHvwhLiWDy2KBkMVz6. MP4 ya en el Mac. La tarea se disparó ≈21 h tarde
 - [x] Lote 2026-11-28-tarde (adelantado, pedido por Jorge) — Jorge (con el agente) — 2026-11-28 18:40 — **en revisión** (v1: el segundo intercalar, las estrellas en las fotos del Apolo, la tostada). «ok» en https://claude.ai/code/session_019BG1dK7GpyrYsYXE518JkF. MP4 ya en el Mac
 - [x] Lote 2026-11-28-manana — Agente 08:00 (Nico) — 2026-11-28 12:25 — **en revisión** (v1: en enero estamos más cerca del Sol, la nevada de Ciudad de México de 1967, el vidrio no se escurre; los tres de tendencias). «ok» en https://claude.ai/code/session_019BG1dKjnnRjJqNw5DCuPje. Falta copiar los MP4 al Mac (se desconectó) y oír los empalmes del 03
 - [x] Lote 2026-11-27-tarde — Agente 20:00 (Jorge) — 2026-11-27 20:35 — **publicado 30-11** en YouTube y TikTok (01 16:38, 02 17:40, 03 18:40; ver `estado.md`) (v1: anochece dos veces en el Burj Khalifa, la capa de ozono mide tres milímetros, la piel de gallina). «ok» en https://claude.ai/code/session_019BG1dK7GpyrYsYXE518JkF. MP4 copiados al Mac el 28-11
