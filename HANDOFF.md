@@ -4,6 +4,14 @@ Lo más reciente arriba. Cada entrada: fecha, quién, rama, commit, qué se hizo
 
 ---
 
+
+## 2026-11-30 19:20 — Jorge (con el agente) — main
+- **«El que copiaba» v5 publicado** (estilo monigotes): YouTube largo mqmFO_wK7HU, TikTok corto 7714029813891190038. Borrados los antiguos (YouTube olrobKKTa44 definitivo; TikTok 7712633311755128086 a la papelera, 30 días).
+- Portadas nuevas en `lotes/largo-el-que-copiaba/portada-*-v5.jpg`. Jorge prefiere descripciones de TikTok cortas: título + gancho + pocos hashtags.
+- `publicar/subir_youtube.py`: nueva opción `--reemplaza ID` (no da por duplicado el vídeo que se sustituye; no lo borra).
+- Navegador integrado: si el panel está oculto, el selector de archivos no sale; Jorge tiene que abrir el panel. En TikTok Studio el diálogo «Delete post?» no se pinta en la captura: confirmar por DOM.
+- Pendiente: comentario fijado «¿Qué copiarías tú… y qué le cambiarías? 👇» en los dos vídeos nuevos; lote 2026-11-28-tarde sigue esperando «ok».
+
 ## 2026-11-30 17:35 — Agente 20:00 (Jorge) — rama `main` — lote 2026-11-29-tarde en revisión
 **Qué pasó**: la tarea de las 20:00 del 29-11 se disparó el 30-11 a las 16:53 (≈21 h tarde); se nombra el lote con la fecha programada. A la vez, Jorge trabajaba con otra sesión en «El que copiaba» v3 (no se tocó).
 **Hecho**: reserva (4988124); créditos (7.342 → ≈4.926); tendencias sin archivo y feeds de Trends sin respuesta (no se usa ninguna); 3 temas verificados (2+ fuentes); guiones (`motor.guion` sin ❌); voz por API desde el Mac (2.416 caracteres); arte nuevo `ilus_1129t.py` y `gen_01..03.py`; render, `motor.calidad` sin ❌ (76/52/66), portadas, fichas; vídeos y portadas al chat y al Mac; correo (id 1a22d47e8dc86a07).

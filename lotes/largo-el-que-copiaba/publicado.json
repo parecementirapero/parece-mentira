@@ -3,16 +3,23 @@
   "youtube": "mqmFO_wK7HU",
   "youtube_publica": "2026-11-30T19:15:00+01:00",
   "version": "v5",
-  "portada": "puesta",
+  "portada": "portada-16x9-v5.jpg",
   "comentario_fijado": false,
-  "antiguo_por_borrar": "olrobKKTa44 (v2)"
+  "borrados": [
+   "olrobKKTa44 (v2, borrado definitivo en YouTube Studio 2026-11-30)"
+  ]
  },
  "corto": {
   "youtube": null,
   "youtube_nota": "Short zKW16umj_VE subido y borrado a petición de Jorge (solo TikTok)",
-  "tiktok_publica": "2026-11-27T01:05:00+01:00",
-  "tiktok_antiguo_por_borrar": "7712633311755128086",
-  "tiktok": null,
-  "tiktok_nota": "v5 pendiente de subir (panel del navegador oculto); se hace desde otro chat"
+  "tiktok": "7714029813891190038",
+  "tiktok_publica": "2026-11-30T19:15:00+01:00",
+  "version": "v5",
+  "portada": "portada-corto-v5.jpg (subida)",
+  "tiktok_texto": "Copiar bien te puede hacer rico 🍔💡 ¿Tú qué copiarías? #emprender #negocios #parecementira #fyp",
+  "comentario_fijado": false,
+  "borrados": [
+   "TikTok 7712633311755128086 (v2, a «Recently deleted»: se puede recuperar 30 días)"
+  ]
  }
 }
