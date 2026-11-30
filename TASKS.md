@@ -4,6 +4,7 @@ Formato en curso: `- [ ] tarea — Nico|Jorge — AAAA-MM-DD HH:MM — nota`
 Regla: si una tarea está en curso por la otra persona, no se toca.
 
 ## En curso
+- [ ] Lote 2026-11-29-tarde — Agente 20:00 (Jorge) — 2026-11-30 16:58 — la tarea de las 20:00 del 29-11 se disparó el 30-11 a las 16:53
 - [ ] «El que copiaba» v3 con estilo nuevo (fondo negro y monigotes, referencia que pasa Jorge), misma voz y música, largo 16:9 + corto vertical; al aprobarla, borrar YouTube olrobKKTa44 y TikTok 7712633311755128086 — Jorge (con el agente) — 2026-11-30 17:05 — esperando la referencia
 - [ ] Lote 2026-11-26-tarde — Agente 20:00 (Jorge) — 2026-11-26 21:20 — **pendiente de voz**: guiones, metadatos, arte y generadores hechos (`lotes/2026-11-26-tarde/`). El Mac de Jorge se cayó del puente a las 20:10. Se retoma escribiendo «sigue» en https://claude.ai/code/session_019BG1dJQa777yvYo7vRNCi3 con el Mac encendido
 - [ ] Lote 2026-11-19-tarde — Agente 20:00 (Jorge) — 2026-11-20 12:55 — **pendiente de voz**: guiones, metadatos y generadores hechos (`lotes/2026-11-19-tarde/`); el Mac de Jorge se cayó del puente a las 12:55. Se retoma en https://claude.ai/code/session_019BG1dKjUgmMjL827TDKKHq (reintentos 14:21 y 15:21 sin Mac; se retoma escribiendo en ese chat). La tarea de las 20:00 del 19-11 se disparó el 20-11 a las 12:49
