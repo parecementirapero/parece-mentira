@@ -21,3 +21,8 @@
 - YouTube largo: https://youtu.be/olrobKKTa44 (público, portada `portada-16x9.jpg` puesta por API, comentario fijado).
 - TikTok corto: https://www.tiktok.com/@parece.mentira85/video/7712633311755128086 (portada `portada-corto.jpg`, comentario escrito; la web no deja fijar).
 - Short de YouTube zKW16umj_VE: subido programado y borrado sin publicarse, a petición de Jorge.
+
+## v3 estilo «mono» (2026-11-30, Jorge: «mucho más simple con tonos negros y monigotes», con un vídeo de referencia de fondo negro y figuras blancas tipo peón)
+- Mismos planos, misma voz y misma música: solo cambia el dibujo. `generadores/mono.py` transforma el episodio ya construido (personas → peones blancos con halo, Marta con coleta y la profesora con moño; fondos → negro con rejilla de puntos, suelo discontinuo y contornos; objetos → gris apagado con contorno blanco; colores de planos y rótulos a grises).
+- `gen.py`: arreglado que cargara los `planos_p*.py` y `ilus_extra_p*` del vídeo de la cueva (mismo nombre; el `from comun import *` pisaba `AQUI`).
+- Fotogramas de prueba enviados al chat (largo s. 21 y corto s. 40). Falta el visto bueno de Jorge → render completo, audio original (pista de la v2) → «ok» → publicar y entonces borrar YouTube olrobKKTa44 y TikTok 7712633311755128086.
