@@ -1,4 +1,4 @@
-# Estudio de audiencia y rendimiento — 2026-11-29 09:54
+# Estudio de audiencia y rendimiento — 2026-11-30 09:44
 
 Generado por `python3 estadisticas/estudio todo`. Método: `estadisticas/estudio/README.md`. Niveles: **pista** (menos de 5 vídeos por grupo o indistinguible del azar: solo para decidir qué probar), **indicio** (5 o más por grupo, p < 0,10 y mismo sentido en YouTube y TikTok), **regla** (10 o más por grupo, intervalo que no cruza el cero, repetido en dos semanas y p corregido por el número de comparaciones; o un experimento con ficha previa cerrado a favor).
 
@@ -25,55 +25,55 @@ Valor a 48 h; si el vídeo aún no llega, la última lectura con 24 h o más (ma
 
 | Vídeo | Se quedan (YT) | s por vista (YT) | Tiempo medio (TT) | Siguen a 3 s (TT) | Vistas YT | Vistas TT |
 |---|---|---|---|---|---|---|
-| Huellas en la Luna | ~79,4 (1,22) | ~26,5 (1,12) | ~19,8 (1,37) | ~63,0 (1,21) | 11.122 (7,46) | 618 (2,52) |
-| Guerra de 38 minutos | 60,1 (0,93) | 17,7 (0,75) | ~16,5 (1,15) | — | 1.428 (0,96) | 426 (1,74) |
-| Moáis | 52,0 (0,80) | 16,8 (0,71) | ~13,7 (0,95) | ~41,0 (0,79) | 1.220 (0,82) | 409 (1,67) |
-| Luna densa | 80,3 (1,24) | 29,4 (1,25) | 22,4 (1,56) | _60,0 a las 5 h_ | 6.462 (4,33) | 285 (1,16) |
-| Nudillos | 63,5 (0,98) | 23,6 (1,00) | _20,7 a las 4 h_ | — | 2.194 (1,47) | 275 (1,12) |
-| Puertas | ~47,7 (0,74) | ~19,8 (0,84) | _9,2 a las 4 h_ | — | 1.405 (0,94) | 240 (0,98) |
-| Apolo 11 / móvil | ~35,2 (0,54) | ~11,5 (0,49) | — | — | 1.114 (0,75) | 5 (0,02) |
-| Plátano radiactivo | ~64,8 (1,00) | ~23,9 (1,01) | ~12,2 (0,85) | — | 1.491 (1,00) | 242 (0,99) |
-| Saturno flotaría | ~67,4 (1,04) | ~26,7 (1,13) | ~14,4 (1,00) | — | 2.295 (1,54) | 232 (0,95) |
-| Huella de koala | ~71,3 (1,10) | ~24,9 (1,06) | ~6,4 (0,45) | — | 3.224 (2,16) | 58 (0,24) |
+| Huellas en la Luna | ~79,4 (1,22) | ~26,5 (1,12) | ~19,8 (1,37) | ~63,0 (1,21) | 11.122 (7,34) | 618 (2,52) |
+| Guerra de 38 minutos | 60,1 (0,93) | 17,7 (0,75) | ~16,5 (1,15) | — | 1.428 (0,94) | 426 (1,74) |
+| Moáis | 52,0 (0,80) | 16,8 (0,71) | ~13,7 (0,95) | ~41,0 (0,79) | 1.220 (0,81) | 409 (1,67) |
+| Luna densa | 80,3 (1,24) | 29,4 (1,25) | 22,4 (1,56) | _60,0 a las 5 h_ | 6.462 (4,27) | 285 (1,16) |
+| Nudillos | 63,5 (0,98) | 23,6 (1,00) | _20,7 a las 4 h_ | — | 2.194 (1,45) | 275 (1,12) |
+| Puertas | ~47,7 (0,74) | ~19,8 (0,84) | _9,2 a las 4 h_ | — | 1.405 (0,93) | 240 (0,98) |
+| Apolo 11 / móvil | ~35,2 (0,54) | ~11,5 (0,49) | — | — | 1.114 (0,74) | 5 (0,02) |
+| Plátano radiactivo | ~64,8 (1,00) | ~23,9 (1,01) | ~12,2 (0,85) | — | 1.491 (0,98) | 242 (0,99) |
+| Saturno flotaría | ~67,4 (1,04) | ~26,7 (1,13) | ~14,4 (1,00) | — | 2.295 (1,52) | 232 (0,95) |
+| Huella de koala | ~71,3 (1,10) | ~24,9 (1,06) | ~6,4 (0,45) | — | 3.224 (2,13) | 58 (0,24) |
 | cjSc0D_gOaI | — | — | — | — | _0 a las 10 h_ | — |
-| dOdQj9QyoBI | _56,9 a las 24 h_ | _18,0 a las 24 h_ | — | — | 1.813 (1,22) | 455 (1,86) |
-| 5pSKNws_e-s | _64,3 a las 14 h_ | _21,6 a las 14 h_ | — | — | 906 (0,61) | 247 (1,01) |
+| dOdQj9QyoBI | _56,9 a las 24 h_ | _18,0 a las 24 h_ | — | — | 1.813 (1,20) | 455 (1,86) |
+| 5pSKNws_e-s | _64,3 a las 14 h_ | _21,6 a las 14 h_ | — | — | 906 (0,60) | 247 (1,01) |
 | rEiiPtGXz84 | _41,7 a las 13 h_ | — | — | — | 10 (0,01) | 244 (1,00) |
 | tp7XFLAIkS0 | _54,6 a las 12 h_ | — | — | — | 15 (0,01) | 218 (0,89) |
-| dMcGHyKbeaA | _60,8 a las 8 h_ | _17,0 a las 8 h_ | — | — | 1.319 (0,88) | 524 (2,14) |
-| G_xEqU97krk | _65,2 a las 7 h_ | _21,2 a las 7 h_ | — | — | 732 (0,49) | — |
-| _9znalXgInI | — | — | — | — | 1.146 (0,77) | 5 (0,02) |
-| HGERZv5VWiU | 65,9 (1,02) | 24,2 (1,03) | — | — | 1.714 (1,15) | 277 (1,13) |
+| dMcGHyKbeaA | _60,8 a las 8 h_ | _17,0 a las 8 h_ | — | — | 1.319 (0,87) | 524 (2,14) |
+| G_xEqU97krk | _65,2 a las 7 h_ | _21,2 a las 7 h_ | — | — | 732 (0,48) | — |
+| _9znalXgInI | — | — | — | — | 1.146 (0,76) | 5 (0,02) |
+| HGERZv5VWiU | 65,9 (1,02) | 24,2 (1,03) | — | — | 1.714 (1,13) | 277 (1,13) |
 | Ve63IT5wgpY | 59,1 (0,91) | 15,0 (0,64) | — | — | 24 (0,02) | 251 (1,02) |
-| QUFe8ovVpJE | 69,7 (1,07) | 29,5 (1,25) | — | — | 3.672 (2,46) | — |
-| 4b3pQCoYOok | ~71,5 (1,10) | ~26,2 (1,11) | — | — | 2.524 (1,69) | 252 (1,03) |
-| ng543OmyPag | ~79,7 (1,23) | — | — | — | 10.119 (6,79) | 256 (1,04) |
-| W9NYUO0-CrU | ~45,5 (0,70) | ~14,5 (0,61) | — | — | 822 (0,55) | — |
+| QUFe8ovVpJE | 69,7 (1,07) | 29,5 (1,25) | — | — | 3.672 (2,42) | — |
+| 4b3pQCoYOok | ~71,5 (1,10) | ~26,2 (1,11) | — | — | 2.524 (1,67) | 252 (1,03) |
+| ng543OmyPag | ~79,7 (1,23) | — | — | — | 10.119 (6,68) | 256 (1,04) |
+| W9NYUO0-CrU | ~45,5 (0,70) | ~14,5 (0,61) | — | — | 822 (0,54) | — |
 | LvYkPN5jc6A | ~58,6 (0,90) | ~22,5 (0,95) | — | — | 448 (0,30) | — |
-| kHT4ncQZNQ4 | _78,5 a las 169 h_ | _28,1 a las 169 h_ | — | — | 5.245 (3,52) | — |
-| awYmnuBzhrQ | _64,9 a las 144 h_ | _19,5 a las 144 h_ | — | — | 2.217 (1,49) | 1.066 (4,35) |
-| F4_DBK1lB50 | _65,2 a las 143 h_ | _26,2 a las 143 h_ | — | — | 4.024 (2,70) | — |
-| 60lZvOqwFtw | _72,6 a las 142 h_ | _20,4 a las 142 h_ | — | — | 4.667 (3,13) | — |
-| MfV8ypLlIU0 | _75,8 a las 118 h_ | _26,3 a las 118 h_ | — | — | 5.407 (3,63) | 972 (3,97) |
-| 3NbMXD2ksMI | _60,0 a las 117 h_ | _23,1 a las 117 h_ | — | — | 2.657 (1,78) | 862 (3,52) |
-| _8lkYb4lUG0 | — | — | — | — | 1.712 (1,15) | 968 (3,95) |
-| NcDWZOO-cEw | _53,5 a las 107 h_ | _19,7 a las 107 h_ | — | — | 1.300 (0,87) | 235 (0,96) |
-| VIZRXKQ8eHQ | _65,5 a las 99 h_ | _19,3 a las 99 h_ | — | — | 1.071 (0,72) | — |
+| kHT4ncQZNQ4 | _78,5 a las 169 h_ | _28,1 a las 169 h_ | — | — | 5.245 (3,46) | — |
+| awYmnuBzhrQ | _64,9 a las 144 h_ | _19,5 a las 144 h_ | — | — | 2.217 (1,46) | 1.066 (4,35) |
+| F4_DBK1lB50 | _65,2 a las 143 h_ | _26,2 a las 143 h_ | — | — | 4.024 (2,66) | — |
+| 60lZvOqwFtw | _72,6 a las 142 h_ | _20,4 a las 142 h_ | — | — | 4.667 (3,08) | — |
+| MfV8ypLlIU0 | _75,8 a las 118 h_ | _26,3 a las 118 h_ | — | — | 5.407 (3,57) | 972 (3,97) |
+| 3NbMXD2ksMI | _60,0 a las 117 h_ | _23,1 a las 117 h_ | — | — | 2.657 (1,75) | 862 (3,52) |
+| _8lkYb4lUG0 | — | — | — | — | 1.712 (1,13) | 968 (3,95) |
+| NcDWZOO-cEw | _53,5 a las 107 h_ | _19,7 a las 107 h_ | — | — | 1.300 (0,86) | 235 (0,96) |
+| VIZRXKQ8eHQ | _65,5 a las 99 h_ | _19,3 a las 99 h_ | — | — | 1.071 (0,71) | — |
 | cA3b0FdYA8A | — | — | — | — | 109 (0,07) | — |
-| CcqDZeF_IjA | _71,7 a las 97 h_ | _21,3 a las 97 h_ | — | — | 1.915 (1,28) | 11 (0,04) |
-| pzAwPba_UOc | _66,8 a las 84 h_ | _20,2 a las 84 h_ | — | — | 1.538 (1,03) | — |
-| _DU6gOVopOM | — | — | — | — | 1.414 (0,95) | — |
-| WpmGRnjy2CE | _67,5 a las 73 h_ | _21,0 a las 73 h_ | — | — | 1.618 (1,09) | — |
-| E1QFyVyJ7kU | 72,3 (1,11) | 38,6 (1,64) | — | — | 5.645 (3,79) | — |
-| 0nGefmtqxcs | 64,9 (1,00) | 21,3 (0,90) | — | — | 1.099 (0,74) | — |
-| 8ISC2-AoXSM | ~67,3 (1,04) | ~28,2 (1,19) | — | — | 5.105 (3,42) | — |
-| mDzJGj7ZF0k | ~58,6 (0,90) | ~19,3 (0,82) | — | — | 1.103 (0,74) | 239 (0,98) |
-| DJWK7PCIAdY | ~52,8 (0,81) | ~15,8 (0,67) | — | — | 1.001 (0,67) | 195 (0,80) |
-| HWHIzTy66Jc | — | — | — | — | 1.251 (0,84) | 180 (0,73) |
+| CcqDZeF_IjA | _71,7 a las 97 h_ | _21,3 a las 97 h_ | — | — | 1.915 (1,26) | 11 (0,04) |
+| pzAwPba_UOc | _66,8 a las 84 h_ | _20,2 a las 84 h_ | — | — | 1.538 (1,02) | — |
+| _DU6gOVopOM | — | — | — | — | 1.414 (0,93) | — |
+| WpmGRnjy2CE | _67,5 a las 73 h_ | _21,0 a las 73 h_ | — | — | 1.618 (1,07) | — |
+| E1QFyVyJ7kU | 72,3 (1,11) | 38,6 (1,64) | — | — | 5.645 (3,73) | — |
+| 0nGefmtqxcs | 64,9 (1,00) | 21,3 (0,90) | — | — | 1.099 (0,73) | — |
+| 8ISC2-AoXSM | ~67,3 (1,04) | ~28,2 (1,19) | — | — | 5.105 (3,37) | — |
+| mDzJGj7ZF0k | ~58,6 (0,90) | ~19,3 (0,82) | — | — | 1.103 (0,73) | 239 (0,98) |
+| DJWK7PCIAdY | ~52,8 (0,81) | ~15,8 (0,67) | — | — | 1.001 (0,66) | 195 (0,80) |
+| HWHIzTy66Jc | — | — | — | — | 1.251 (0,83) | 180 (0,73) |
 | olrobKKTa44 | — | — | — | — | 4 (0,00) | — |
-| Twgi7PB591o | — | — | — | — | _1.104 a las 20 h_ | — |
-| aSdDivCV7aE | — | — | — | — | _1.538 a las 19 h_ | — |
-| Tk51LhcT_UE | — | — | — | — | _2.924 a las 18 h_ | — |
+| Twgi7PB591o | — | — | — | — | ~1.113 (0,73) | — |
+| aSdDivCV7aE | — | — | — | — | ~1.574 (1,04) | — |
+| Tk51LhcT_UE | — | — | — | — | ~3.274 (2,16) | — |
 | 7709510485921582358 | — | — | — | — | — | 272 (1,11) |
 | 7709974444936006934 | — | — | — | — | — | 280 (1,14) |
 | 7710939317861944598 | — | — | — | — | — | 245 (1,00) |
@@ -163,32 +163,32 @@ _Una correlación no dice qué causa qué. Sin experimento, nunca pasa de «indi
 
 ## 5. Quién nos ve (YouTube, canal)
 
-Desde 2026-11-01. Solo usuarios con sesión iniciada; edad y género los estima YouTube.
+Desde 2026-11-02. Solo usuarios con sesión iniciada; edad y género los estima YouTube.
 
 | Edad | % | Mujeres | Hombres |
 |---|---|---|---|
-| 13–17 | 6,9 | 2,2 | 4,7 |
-| 18–24 | 12,6 | 3,3 | 9,3 |
-| 25–34 | 33,7 | 12,7 | 21,0 |
-| 35–44 | 25,8 | 12,4 | 13,4 |
-| 45–54 | 13,3 | 5,9 | 7,4 |
-| 55–64 | 4,4 | 1,8 | 2,6 |
-| 65+ | 3,3 | 1,5 | 1,8 |
+| 13–17 | 6,9 | 2,1 | 4,8 |
+| 18–24 | 12,6 | 3,2 | 9,4 |
+| 25–34 | 33,5 | 12,4 | 21,1 |
+| 35–44 | 25,6 | 12,1 | 13,5 |
+| 45–54 | 13,2 | 5,7 | 7,5 |
+| 55–64 | 4,6 | 1,8 | 2,8 |
+| 65+ | 3,4 | 1,5 | 1,9 |
 
-- Hombres 60,2 % · mujeres 39,8 %.
-- España 20,5 % · Latinoamérica 76,8 % de las 99.426 vistas con país.
-- Por país (% de vistas · segundos por vista): México 28,7 % · 26,1 s · España 20,5 % · 19,0 s · Argentina 13,2 % · 23,1 s · Colombia 9,7 % · 27,3 s · Perú 8,1 % · 25,6 s · Chile 6,3 % · 23,5 s · Venezuela 5,1 % · 32,1 s · Ecuador 2,9 % · 24,6 s.
+- Hombres 61,0 % · mujeres 38,8 %.
+- España 20,7 % · Latinoamérica 76,6 % de las 106.203 vistas con país.
+- Por país (% de vistas · segundos por vista): México 29,1 % · 26,6 s · España 20,7 % · 19,5 s · Argentina 13,0 % · 23,7 s · Colombia 9,6 % · 27,6 s · Perú 8,0 % · 25,8 s · Chile 6,3 % · 23,9 s · Venezuela 5,0 % · 35,6 s · Ecuador 2,9 % · 25,0 s.
 
 **Público objetivo (propuesta de Claude, sin confirmar por Nico y Jorge)**: edades 18–24, 25–34; países España, México, Argentina, Colombia.
-- Hoy el **46,3 %** de la audiencia está en esas edades y el **72,2 %** de las vistas viene de esos países.
+- Hoy el **46,1 %** de la audiencia está en esas edades y el **72,4 %** de las vistas viene de esos países.
 
 ### Público por tema
 
 | Tema | Vídeos | Vistas | 18–34 | 35+ | Hombres |
 |---|---|---|---|---|---|
-| Ciencia | 12 | 30.361 | 52,0 % | 42,8 % | 54,0 % |
-| Espacio | 9 | 23.615 | 57,5 % | 39,7 % | 68,1 % |
-| Cotidiano | 6 | 15.215 | 47,2 % | 42,7 % | 52,6 % |
-| Histórico | 7 | 9.399 | 62,4 % | 35,6 % | 84,6 % |
+| Ciencia | 12 | 30.428 | 52,0 % | 42,8 % | 54,0 % |
+| Espacio | 9 | 27.663 | 57,9 % | 39,4 % | 68,6 % |
+| Cotidiano | 6 | 15.252 | 47,1 % | 42,6 % | 52,4 % |
+| Histórico | 7 | 11.680 | 57,5 % | 40,0 % | 87,4 % |
 | Misterio | 2 | 3.746 | 75,3 % | 24,7 % | 72,3 % |
 
