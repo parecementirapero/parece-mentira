@@ -83,13 +83,15 @@ def monigote(nombre, vx, vy, W, H, apoyo=None):
         if "sorpresa" in n:
             linea([(cx, hy - r * 2.3), (cx, hy - r * 1.7)], g * 0.8); bola(cx, hy - r * 1.45, g * 0.5)
     else:
+        # proporciones del vídeo de referencia (v4b, Jorge: «no con las piernas tan largas»): cabeza grande,
+        # tronco y piernas cortos
         if sentado:
-            r = alto * 0.13
+            r = alto * 0.17
         elif nino:
-            r = alto * 0.11
+            r = alto * 0.17
         else:
-            r = alto * 0.085
-        g = max(alto * 0.03, r * 0.33)
+            r = alto * 0.15
+        g = max(alto * 0.035, r * 0.36)
         hy = arriba + r
         cuello = hy + r * 1.05
         if triste:
@@ -109,16 +111,16 @@ def monigote(nombre, vx, vy, W, H, apoyo=None):
             linea([(cx, cadera), (cx + r * 1.6, cadera), (cx + r * 1.6, pies)], g)
             linea([(cx, cadera), (cx + r * 1.2, cadera + r * 0.2), (cx + r * 1.1, pies)], g)
         else:
-            cadera = arriba + alto * (0.56 if not nino else 0.6)
-            hombro = cuello + r * 0.35
+            cadera = arriba + alto * (0.70 if not nino else 0.72)
+            hombro = cuello + r * 0.25
             pierna = pies - cadera
-            brazo = alto * (0.3 if not nino else 0.28)
+            brazo = alto * 0.25
             paso = 0
             if re.search(r"camina_a|se_va_a|regate_a", n):
                 paso = 1
             elif re.search(r"camina_b|se_va_b|regate_b", n):
                 paso = -1
-            ab = 0.16 if paso == 0 else 0.3
+            ab = 0.22 if paso == 0 else 0.42
             # piernas
             linea([(cx, cadera), (cx - pierna * ab * (1 if paso >= 0 else 0.4) + pierna * 0.05 * paso, cadera + pierna * 0.5),
                    (cx - pierna * ab * (1 if paso >= 0 else 0.3), pies)], g)
@@ -157,7 +159,8 @@ def monigote(nombre, vx, vy, W, H, apoyo=None):
         lim = W * 0.48
         if ext > lim:
             k = lim / ext
-            trans = f' transform="translate({_f(cx)} 0) scale({k:.3f} 1) translate({_f(-cx)} 0)"'
+            fy = pies if not cara else vy + H   # se encoge entero, con los pies (o el borde de abajo) en su sitio
+            trans = f' transform="translate({_f(cx)} {_f(fy)}) scale({k:.3f}) translate({_f(-cx)} {_f(-fy)})"'
     fid = "mg" + re.sub(r"\W", "", nombre)
     defs = (f'<defs><filter id="{fid}" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur in="SourceAlpha" stdDeviation="{_f(glow)}" result="b"/>'
             f'<feFlood flood-color="#ffffff" flood-opacity="0.45"/><feComposite in2="b" operator="in" result="h"/>'
