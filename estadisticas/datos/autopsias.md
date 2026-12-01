@@ -2,7 +2,7 @@
 
 Generado por `python3 estadisticas/estudio todo`. Una por vídeo con lecturas de 24 h o más, la más reciente arriba. El índice «frente al canal» es el valor dividido por la mediana del canal (1,00 = lo normal).
 
-Vídeos con autopsia: 22 de 63. 
+Vídeos con autopsia: 22 de 68. 
 
 ### DJWK7PCIAdY (`DJWK7PCIAdY`)
 
@@ -15,7 +15,7 @@ Vídeos con autopsia: 22 de 63.
 
 **Diagnóstico: Fallo de tema: el primer segundo está dentro de norma y aun así la gente desliza.**
 
-Curva de YouTube: se va el **-8 %** en los 3 primeros segundos; en el segundo 10 queda el 68 %.
+Curva de YouTube: se va el **-8 %** en los 3 primeros segundos; en el segundo 10 queda el 69 %.
 - Escalón en 5–6 s (93 → 84 %): «entre mil novecientos doce y mil novecientos cuarenta y ocho, los Juegos Olímpicos daban medallas de oro, plata y bronce al arte.»
 - Escalón en 7–7 s (80 → 75 %): «entre mil novecientos doce y mil novecientos cuarenta y ocho, los Juegos Olímpicos daban medallas de oro, plata y bronce al arte.»
 - Escalón en 6–7 s (84 → 80 %): «entre mil novecientos doce y mil novecientos cuarenta y ocho, los Juegos Olímpicos daban medallas de oro, plata y bronce al arte.»
@@ -52,10 +52,10 @@ _Las frases se sitúan por estimación (±2 s)._
 
 **Diagnóstico: Dentro de lo normal del canal.**
 
-Curva de YouTube: se va el **-29 %** en los 3 primeros segundos; en el segundo 10 queda el 103 %.
-- Escalón en 7–8 s (113 → 110 %): «Lo plantaron en el año trescientos catorce, cuando mandaba el emperador Constantino.»
-- Escalón en 54–54 s (69 → 66 %): «Aceite de un árbol que plantó un romano.»
-- Escalón en 6–7 s (118 → 115 %): «Es un olivo y está en Ulldecona, en España.»
+Curva de YouTube: se va el **-28 %** en los 3 primeros segundos; en el segundo 10 queda el 102 %.
+- Escalón en 54–54 s (69 → 65 %): «Aceite de un árbol que plantó un romano.»
+- Escalón en 7–8 s (112 → 109 %): «Lo plantaron en el año trescientos catorce, cuando mandaba el emperador Constantino.»
+- Escalón en 5–6 s (122 → 119 %): «Es un olivo y está en Ulldecona, en España.»
 _Las frases se sitúan por estimación (±2 s)._
 
 **Acción:** Ninguna.
@@ -89,9 +89,9 @@ _Las frases se sitúan por estimación (±2 s)._
 **Diagnóstico: Dentro de lo normal del canal.**
 
 Curva de YouTube: se va el **-26 %** en los 3 primeros segundos; en el segundo 10 queda el 104 %.
-- Escalón en 54–54 s (71 → 60 %): «Entonces ya tienes algo en común con él.»
+- Escalón en 54–54 s (72 → 60 %): «Entonces ya tienes algo en común con él.»
 - Escalón en 54–55 s (60 → 52 %): «Entonces ya tienes algo en común con él.»
-- Escalón en 53–54 s (76 → 71 %): «¿Tú también llevas gafas?»
+- Escalón en 53–54 s (76 → 72 %): «¿Tú también llevas gafas?»
 _Las frases se sitúan por estimación (±2 s)._
 
 **Acción:** Ninguna.
@@ -438,4 +438,4 @@ _Las frases se sitúan por estimación (±2 s)._
 
 ## Aún sin lecturas de 24 h
 
-Tk51LhcT_UE, aSdDivCV7aE, Twgi7PB591o, olrobKKTa44, HWHIzTy66Jc, WpmGRnjy2CE, _DU6gOVopOM, pzAwPba_UOc, CcqDZeF_IjA, cA3b0FdYA8A, VIZRXKQ8eHQ, NcDWZOO-cEw, _8lkYb4lUG0, 3NbMXD2ksMI, MfV8ypLlIU0, 60lZvOqwFtw, F4_DBK1lB50, awYmnuBzhrQ, kHT4ncQZNQ4, _9znalXgInI, G_xEqU97krk, dMcGHyKbeaA, tp7XFLAIkS0, rEiiPtGXz84, 5pSKNws_e-s, cjSc0D_gOaI, dOdQj9QyoBI, 7709510485921582358, 7709974444936006934, 7710939317861944598, 7710939621420535062, 7711528083202886934, 7711684201434582294, 7711684498743708931, 7711684803371765014, 7711685171556273430, 7711685505779338519, 7711881249794706710, 7711881802566208790, 7711882275591294230, 7712633311755128086.
+mqmFO_wK7HU, FleBcNdPf_I, pIY2c8HEgeA, DLdtzPxbGBY, Tk51LhcT_UE, aSdDivCV7aE, Twgi7PB591o, olrobKKTa44, HWHIzTy66Jc, WpmGRnjy2CE, _DU6gOVopOM, pzAwPba_UOc, CcqDZeF_IjA, cA3b0FdYA8A, VIZRXKQ8eHQ, NcDWZOO-cEw, _8lkYb4lUG0, 3NbMXD2ksMI, MfV8ypLlIU0, 60lZvOqwFtw, F4_DBK1lB50, awYmnuBzhrQ, kHT4ncQZNQ4, _9znalXgInI, G_xEqU97krk, dMcGHyKbeaA, tp7XFLAIkS0, rEiiPtGXz84, 5pSKNws_e-s, cjSc0D_gOaI, dOdQj9QyoBI, 7709510485921582358, 7709974444936006934, 7710939317861944598, 7710939621420535062, 7711528083202886934, 7711684201434582294, 7711684498743708931, 7711684803371765014, 7711685171556273430, 7711685505779338519, 7711881249794706710, 7711881802566208790, 7711882275591294230, 7712633311755128086, 7714029813891190038.

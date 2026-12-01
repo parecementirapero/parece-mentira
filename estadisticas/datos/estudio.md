@@ -1,10 +1,10 @@
-# Estudio de audiencia y rendimiento — 2026-11-30 10:32
+# Estudio de audiencia y rendimiento — 2026-12-01 10:38
 
 Generado por `python3 estadisticas/estudio todo`. Método: `estadisticas/estudio/README.md`. Niveles: **pista** (menos de 5 vídeos por grupo o indistinguible del azar: solo para decidir qué probar), **indicio** (5 o más por grupo, p < 0,10 y mismo sentido en YouTube y TikTok), **regla** (10 o más por grupo, intervalo que no cruza el cero, repetido en dos semanas y p corregido por el número de comparaciones; o un experimento con ficha previa cerrado a favor).
 
 ## 1. Con qué contamos
 
-- Vídeos públicos: **63** · con ficha de variables: **39** (codificadas antes de publicar: 29).
+- Vídeos públicos: **68** · con ficha de variables: **42** (codificadas antes de publicar: 32).
 - Con «se quedaron viendo» leído a edad comparable (24 h o más): **22** (de ellos, ya con la medición de 48 h: 9).
 - Con retención de TikTok Studio a edad comparable: **7**.
 
@@ -71,9 +71,13 @@ Valor a 48 h; si el vídeo aún no llega, la última lectura con 24 h o más (ma
 | DJWK7PCIAdY | ~52,8 (0,81) | ~15,8 (0,67) | — | — | 1.001 (0,66) | 195 (0,80) |
 | HWHIzTy66Jc | — | — | — | — | 1.251 (0,83) | 180 (0,73) |
 | olrobKKTa44 | — | — | — | — | 4 (0,00) | — |
-| Twgi7PB591o | — | — | — | — | ~1.113 (0,73) | — |
-| aSdDivCV7aE | — | — | — | — | ~1.574 (1,04) | — |
-| Tk51LhcT_UE | — | — | — | — | ~3.274 (2,16) | — |
+| Twgi7PB591o | — | — | — | — | 1.174 (0,78) | — |
+| aSdDivCV7aE | — | — | — | — | 1.742 (1,15) | — |
+| Tk51LhcT_UE | — | — | — | — | 4.898 (3,23) | — |
+| DLdtzPxbGBY | — | — | — | — | _1.098 a las 18 h_ | _802 a las 18 h_ |
+| pIY2c8HEgeA | — | — | — | — | _1.102 a las 17 h_ | _706 a las 17 h_ |
+| FleBcNdPf_I | — | — | — | — | _1.042 a las 16 h_ | _709 a las 16 h_ |
+| mqmFO_wK7HU | — | — | — | — | _4 a las 16 h_ | — |
 | 7709510485921582358 | — | — | — | — | — | 272 (1,11) |
 | 7709974444936006934 | — | — | — | — | — | 280 (1,14) |
 | 7710939317861944598 | — | — | — | — | — | 245 (1,00) |
@@ -88,6 +92,7 @@ Valor a 48 h; si el vídeo aún no llega, la última lectura con 24 h o más (ma
 | 7711881802566208790 | — | — | — | — | — | 10 (0,04) |
 | 7711882275591294230 | — | — | — | — | — | 10 (0,04) |
 | 7712633311755128086 | — | — | — | — | — | 220 (0,90) |
+| 7714029813891190038 | — | — | — | — | — | _1.115 a las 15 h_ |
 
 _En cursiva: lecturas con menos de 24 h. No entran en ningún cálculo._
 
@@ -163,32 +168,32 @@ _Una correlación no dice qué causa qué. Sin experimento, nunca pasa de «indi
 
 ## 5. Quién nos ve (YouTube, canal)
 
-Desde 2026-11-02. Solo usuarios con sesión iniciada; edad y género los estima YouTube.
+Desde 2026-11-03. Solo usuarios con sesión iniciada; edad y género los estima YouTube.
 
 | Edad | % | Mujeres | Hombres |
 |---|---|---|---|
 | 13–17 | 6,9 | 2,1 | 4,8 |
 | 18–24 | 12,6 | 3,2 | 9,4 |
-| 25–34 | 33,5 | 12,4 | 21,1 |
+| 25–34 | 33,6 | 12,4 | 21,2 |
 | 35–44 | 25,6 | 12,1 | 13,5 |
-| 45–54 | 13,2 | 5,7 | 7,5 |
+| 45–54 | 13,3 | 5,7 | 7,6 |
 | 55–64 | 4,6 | 1,8 | 2,8 |
 | 65+ | 3,4 | 1,5 | 1,9 |
 
-- Hombres 61,0 % · mujeres 38,8 %.
-- España 20,7 % · Latinoamérica 76,6 % de las 106.203 vistas con país.
-- Por país (% de vistas · segundos por vista): México 29,1 % · 26,6 s · España 20,7 % · 19,5 s · Argentina 13,0 % · 23,7 s · Colombia 9,6 % · 27,6 s · Perú 8,0 % · 25,8 s · Chile 6,3 % · 23,9 s · Venezuela 5,0 % · 35,6 s · Ecuador 2,9 % · 25,0 s.
+- Hombres 61,2 % · mujeres 38,8 %.
+- España 20,6 % · Latinoamérica 76,6 % de las 113.535 vistas con país.
+- Por país (% de vistas · segundos por vista): México 29,6 % · 26,9 s · España 20,6 % · 19,6 s · Argentina 12,8 % · 24,4 s · Colombia 9,5 % · 27,4 s · Perú 8,0 % · 26,1 s · Chile 6,3 % · 24,0 s · Venezuela 4,9 % · 35,1 s · Ecuador 2,9 % · 25,2 s.
 
 **Público objetivo (propuesta de Claude, sin confirmar por Nico y Jorge)**: edades 18–24, 25–34; países España, México, Argentina, Colombia.
-- Hoy el **46,1 %** de la audiencia está en esas edades y el **72,4 %** de las vistas viene de esos países.
+- Hoy el **46,2 %** de la audiencia está en esas edades y el **72,5 %** de las vistas viene de esos países.
 
 ### Público por tema
 
 | Tema | Vídeos | Vistas | 18–34 | 35+ | Hombres |
 |---|---|---|---|---|---|
 | Ciencia | 12 | 30.428 | 52,0 % | 42,8 % | 54,0 % |
-| Espacio | 9 | 27.663 | 57,9 % | 39,4 % | 68,6 % |
+| Espacio | 9 | 29.161 | 58,4 % | 39,0 % | 69,0 % |
 | Cotidiano | 6 | 15.252 | 47,1 % | 42,6 % | 52,4 % |
-| Histórico | 7 | 11.680 | 57,5 % | 40,0 % | 87,4 % |
+| Histórico | 7 | 12.217 | 55,8 % | 41,7 % | 87,9 % |
 | Misterio | 2 | 3.746 | 75,3 % | 24,7 % | 72,3 % |
 
