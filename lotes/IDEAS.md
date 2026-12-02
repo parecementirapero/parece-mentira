@@ -3,7 +3,6 @@
 Regla: no repetir temas de «Usados». Las continuaciones valen si aportan información nueva y se entienden solas.
 
 ## Candidatos
-- Cataratas del Iguazú: más saltos que el Niágara (tendencia AR 2026-11-27; sin verificar)
 - Por qué la goma de los neumáticos se endurece con el frío (tendencia ES 2026-11-27; sin verificar)
 - La canción que no se te va de la cabeza: por qué se pega y cómo quitarla (cotidiano)
 - ¿Flota un reloj de arena? (Studio · Investigación 2026-11-28; sin verificar)
@@ -22,6 +21,9 @@ _(el agente añade aquí ideas que no use en su lote; cualquiera puede proponer)
 - ~~La miel encontrada en tumbas egipcias seguía siendo comestible~~ — **descartado 2026-11-17 (Agente 08:00, Nico): es un mito sin fuente primaria** (ver `lotes/2026-11-17-manana/guiones.md`)
 
 ## Usados
+- La Luna sonó como una campana (Apolo 12, 20-11-1969: etapa de ascenso del LM estrellada a ≈6.000 km/h a ≈70 km del sismómetro; vibró casi una hora; Ewing y la campana de iglesia; Luna seca y corteza fracturada; S-IVB del Apolo 13, más de 3 h) — lote 2026-12-01-tarde 01
+- El hipo (Charles Osborne 1922–1990, cerdo, 20–40 por minuto, más de 400 millones, dos bodas y ocho hijos; diafragma y cierre de la glotis; hipo fetal desde la semana ≈10; hipótesis de las branquias y del «eructo» del lactante; sin remedio probado) — lote 2026-12-01-tarde 02
+- Las cataratas del Iguazú (≈275 saltos, ≈2,7 km, casi tres veces el ancho del Niágara; Garganta del Diablo 82 m frente a 57 m; «agua grande» en guaraní; crecida de junio de 2014 >45.000 m³/s; sequía de 2020 <1/5; vencejos de cascada) — lote 2026-12-01-tarde 03 (tendencia «cataratas del Iguazú», AR 27-11)
 - El segundo intercalar (23:59:60; la Tierra no gira igual y se frena; 27 desde 1972; fallos en ordenadores, Google lo reparte; CGPM 2022 cerca de París: sin más desde 2035; hasta 1 minuto en un siglo) — lote 2026-11-28-tarde 01
 - Por qué no hay estrellas en las fotos del Apolo (sin aire, cielo negro de día; sol como al mediodía; exposición corta para suelo y trajes; estrellas débiles; exposición larga = primer plano quemado; Estación Espacial igual) — lote 2026-11-28-tarde 02
 - La tostada cae del lado de la mantequilla (Matthews 1995; no es el peso; gira al resbalar del borde; mesa normal = media vuelta; 3 m para vuelta entera; Ig Nobel 1996; BBC 300 lanzamientos al aire 50/50; empujón rápido) — lote 2026-11-28-tarde 03

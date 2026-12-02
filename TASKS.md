@@ -4,14 +4,13 @@ Formato en curso: `- [ ] tarea — Nico|Jorge — AAAA-MM-DD HH:MM — nota`
 Regla: si una tarea está en curso por la otra persona, no se toca.
 
 ## En curso
-- [ ] Lote 2026-12-01-tarde — Agente 20:00 (Jorge) — 2026-12-02 13:01 — la tarea de las 20:00 del 01-12 se disparó el 02-12 a las 13:00; se nombra con la fecha programada
 - [ ] Lote 2026-11-26-tarde — Agente 20:00 (Jorge) — 2026-11-26 21:20 — **pendiente de voz**: guiones, metadatos, arte y generadores hechos (`lotes/2026-11-26-tarde/`). El Mac de Jorge se cayó del puente a las 20:10. Se retoma escribiendo «sigue» en https://claude.ai/code/session_019BG1dJQa777yvYo7vRNCi3 con el Mac encendido
 - [ ] Lote 2026-11-19-tarde — Agente 20:00 (Jorge) — 2026-11-20 12:55 — **pendiente de voz**: guiones, metadatos y generadores hechos (`lotes/2026-11-19-tarde/`); el Mac de Jorge se cayó del puente a las 12:55. Se retoma en https://claude.ai/code/session_019BG1dKjUgmMjL827TDKKHq (reintentos 14:21 y 15:21 sin Mac; se retoma escribiendo en ese chat). La tarea de las 20:00 del 19-11 se disparó el 20-11 a las 12:49
 - [ ] Lote 2026-11-19-manana — Agente 08:00 (Nico) — 2026-11-19 18:36 — **pendiente de voz**: guiones, metadatos y generadores hechos; voz de 01 y 02 en el Mac de Nico; falta la del 03, render, calidad, portadas y entrega. Se retoma en el chat https://claude.ai/code/session_019BG1dHnK2nwYYSBBZnUxmf cuando el Mac vuelva (se cayó a las 18:42). La tarea programada se disparó a las 18:35 en vez de a las 07:52
 - [ ] Voz nueva «Narrador PM - Curiosidades v2» con Voice Design (prompt de documental de misterio de Nico; motivo: la v1 suena robótica/plana, nasal y con mal ritmo) — Nico — 2026-11-16 09:58 — falta generarla en ElevenLabs y pasar el voice_id
 
 ## Pendiente
-- [ ] **ElevenLabs: quedan ≈4.926 caracteres (≈2 lotes) hasta el 15-12**. Decidir: ampliar plan o bajar a un lote al día — Nico/Jorge
+- [ ] **ElevenLabs: quedan ≈2.160 caracteres (menos de un lote) hasta el 15-12**: el próximo turno saldrá «pendiente de voz». Decidir: ampliar plan o esperar a la renovación — Nico/Jorge
 - [ ] Comentarios fijados del lote 2026-11-27-tarde (YouTube y TikTok; texto en `metadatos.json` → `comentario`) — Jorge
 - [ ] TikTok 7710939317861944598 («Tu sangre viene de estrellas», lote 2026-11-22-manana) publicado sin texto: sale el nombre del archivo. Ponerle el texto de `metadatos.json` → `tiktok.texto` (Editar en TikTok Studio) — Nico/Jorge
 - [ ] **Lote 2026-11-22-manana — rematar la publicación** (Mac de Nico desconectado desde ≈13:00): comprobar que los 3 Shorts programados (13:00/14:00/15:00) son públicos, fijar los 3 comentarios, subir el 02 a TikTok y comentarios de TikTok. Detalle en `lotes/2026-11-22-manana/estado.md` → «Publicación». Se retoma en https://claude.ai/code/session_019BG1dJXULpjXQekLYXshSe — Agente 08:00 (Nico) — 2026-11-22 15:06
@@ -66,6 +65,7 @@ Regla: si una tarea está en curso por la otra persona, no se toca.
 - [ ] Decidir si se limpian los títulos de los vídeos antiguos (ahora privados)
 
 ## Hecho
+- [x] Lote 2026-12-01-tarde — Agente 20:00 (Jorge) — 2026-12-02 14:05 — **en revisión** (v1: la Luna sonó como campana, el hipo de 68 años, las cataratas del Iguazú; experimento: gancho de pregunta en el 03). «ok» en https://claude.ai/code/session_019BG1dKPAZKX64NJH3cp3nf. MP4 sin copiar al Mac (se desconectó): copiar al dar el «ok». La tarea se disparó ≈17 h tarde
 - [x] Lote 2026-11-29-tarde — Agente 20:00 (Jorge) — 2026-11-30 17:35 — **en revisión** (v1: nadie sonreía en las fotos antiguas, el Olympus Mons, los fosfenos; experimento: duración corta en el 03). «ok» en https://claude.ai/code/session_019BG1dHvwhLiWDy2KBkMVz6. MP4 ya en el Mac. La tarea se disparó ≈21 h tarde
 - [x] Lote 2026-11-28-tarde (adelantado, pedido por Jorge) — Jorge (con el agente) — 2026-11-28 18:40 — **en revisión** (v1: el segundo intercalar, las estrellas en las fotos del Apolo, la tostada). «ok» en https://claude.ai/code/session_019BG1dK7GpyrYsYXE518JkF. MP4 ya en el Mac
 - [x] Lote 2026-11-28-manana — Agente 08:00 (Nico) — 2026-11-28 12:25 — **en revisión** (v1: en enero estamos más cerca del Sol, la nevada de Ciudad de México de 1967, el vidrio no se escurre; los tres de tendencias). «ok» en https://claude.ai/code/session_019BG1dKjnnRjJqNw5DCuPje. Falta copiar los MP4 al Mac (se desconectó) y oír los empalmes del 03

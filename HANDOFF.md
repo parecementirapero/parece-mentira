@@ -5,6 +5,17 @@ Lo más reciente arriba. Cada entrada: fecha, quién, rama, commit, qué se hizo
 ---
 
 
+## 2026-12-02 14:05 — Agente 20:00 (Jorge) — rama `main` — lote 2026-12-01-tarde en revisión
+**Qué pasó**: la tarea de las 20:00 del 01-12 se disparó el 02-12 a las 13:00 (≈17 h tarde); se nombra con la fecha programada.
+**Hecho**: reserva (1022183); créditos (4.463 → ≈2.160); sin archivo de tendencias del 01 ni del 02 (se usa Iguazú, tendencia AR pendiente en `IDEAS.md`); 3 temas verificados (subagentes de lectura, 2+ fuentes); guiones (`motor.guion` sin ❌); voz por API desde el Mac (2.303 caracteres); arte nuevo `ilus_1201t.py`; `gen_01..03.py` + ayudantes de ritmo `golpes` y `partir` en `comun_1201t.py`; render, `motor.calidad` sin ❌ (76/82/72), portadas, fichas; vídeos y portadas al chat; correo (id 1a236cd672c78e9c).
+**Bloqueos**: el Mac de Jorge salió del puente al copiar los MP4 (SRT, manifiestos y portadas sí están). Copiar los MP4 al dar el «ok» (file_uuid en `lotes/2026-12-01-tarde/estado.md`). Sin datos de Studio (§1.8) ni comentarios (§8b).
+**Decisión aplicada**: el prompt de la tarea pide «estilo v4» e Instagram; se siguió DECISIONS (estilo del vídeo largo; Instagram fuera). Avisado en el correo.
+**Pruebas**: `motor.guion` ×3, hojas de fotogramas con voz real y del MP4 final mirados, ffprobe ×3, `motor.calidad` ×3, `ficha comprobar`. No se tocó `motor/`.
+**Pendiente**: «ok» del lote; **ElevenLabs no llega para otro lote** (decidir Nico/Jorge); actualizar el texto de la tarea de las 20:00.
+**Siguiente paso**: «ok» (o cambios) en https://claude.ai/code/session_019BG1dKPAZKX64NJH3cp3nf → copiar MP4 al Mac → publicar según AGENTE §8 (YouTube por API con 1 h entre vídeos; TikTok en el navegador).
+
+---
+
 ## 2026-11-30 19:20 — Jorge (con el agente) — main
 - **«El que copiaba» v5 publicado** (estilo monigotes): YouTube largo mqmFO_wK7HU, TikTok corto 7714029813891190038. Borrados los antiguos (YouTube olrobKKTa44 definitivo; TikTok 7712633311755128086 a la papelera, 30 días).
 - Portadas nuevas en `lotes/largo-el-que-copiaba/portada-*-v5.jpg`. Jorge prefiere descripciones de TikTok cortas: título + gancho + pocos hashtags.

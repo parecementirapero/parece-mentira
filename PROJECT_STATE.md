@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-_Última actualización: 2026-11-30 17:35 — Agente 20:00 (Jorge) (lote 2026-11-29-tarde en revisión)_
+_Última actualización: 2026-12-02 14:05 — Agente 20:00 (Jorge) (lote 2026-12-01-tarde en revisión)_
 
 ## Resumen
 Arranque de cero con cuentas compartidas. Nada publicado ahora mismo. Infraestructura casi lista; falta la voz y el montaje automático.
@@ -13,7 +13,7 @@ Arranque de cero con cuentas compartidas. Nada publicado ahora mismo. Infraestru
 | GitHub (`parecementirapero/parece-mentira`) | ✅ conectado |
 | YouTube / Instagram / TikTok / ElevenLabs — ordenador de Jorge | ✅ sesión iniciada en el navegador integrado |
 | YouTube / Instagram / TikTok / ElevenLabs — ordenador de Nico | ✅ sesión iniciada en el navegador integrado (2026-11-15) |
-| ElevenLabs | ⚠ (quedan ≈4.926 caracteres el 30-11, ≈2 lotes; se renuevan el 15-12) voz «Archivo Oculto — Narración (clon)» (`op8soO9fvP07F3mjbJuB`, `eleven_v4`, 0.5/0.75), clave API en el Mac de Jorge («Parece Mentira») y en el de Nico («Parece Mentira - Nico»), prueba OK en los dos |
+| ElevenLabs | ⛔ (quedan ≈2.160 caracteres el 02-12: no llega para otro lote; se renuevan el 15-12) voz «Archivo Oculto — Narración (clon)» (`op8soO9fvP07F3mjbJuB`, `eleven_v4`, 0.5/0.75), clave API en el Mac de Jorge («Parece Mentira») y en el de Nico («Parece Mentira - Nico»), prueba OK en los dos |
 | Carpeta local de trabajo | ✅ Nico: `/Users/nico/Documents/Parece Mentira` (referencias en `Documents/Codex/Parece Mentira/referencias`) · ✅ Jorge: `/Users/jorgegomez/Documents/Parece Mentira` |
 | Web de estadísticas (`estadisticas/`) — YouTube, TikTok e Instagram | 🟢 YouTube y TikTok conectados: se actualiza solo cada mañana (GitHub Actions) y la página «Parece Mentira · Estadísticas» de Claude se republica a las 9:14. Navegación suave y audiencia de YouTube (edad, países, dispositivos, fuentes) con gráficas. Conclusiones automáticas diarias (`estadisticas/datos/aprendizajes.md`) que el agente de lotes usa para decidir. 🟡 Falta Instagram |
 | Estudio de audiencia y rendimiento (`estadisticas/estudio/`) | 🟢 en marcha desde 2026-11-17: cada mañana, tras las estadísticas, se generan `estadisticas/datos/estudio.md` (qué se sabe y con qué nivel: pista / indicio / regla), `autopsias.md` y `mediciones.json` (24 h, 48 h, 7 d, 28 d); los lunes, informe semanal. 10 vídeos con ficha (todas retrospectivas). 🟡 Hoy solo 3 vídeos tienen lectura con 24 h o más: **nada pasa de «pista»**. 🟡 Audiencia por vídeo y comentarios: código listo, sin probar contra la API real. Pendiente de Nico y Jorge: público objetivo, primer experimento, confirmar la ficha en AGENTE |
@@ -25,6 +25,7 @@ Arranque de cero con cuentas compartidas. Nada publicado ahora mismo. Infraestru
 | Tarea programada 20:00 (Mac de Jorge) | ✅ creada; primera ejecución 2026-11-15 a las 19:52 |
 
 ## Contenido
+- En revisión: lote **2026-12-01-tarde** v1 (la Luna sonó como campana, el hipo de 68 años, las cataratas del Iguazú; 50–54 s; experimento: gancho de pregunta en el 03; el 03 sale de una tendencia pendiente de Argentina). La tarea de las 20:00 del 01-12 se disparó el 02-12 a las 13:00. Vídeos en el chat https://claude.ai/code/session_019BG1dKPAZKX64NJH3cp3nf; MP4 sin copiar al Mac (se desconectó). ElevenLabs: quedan ≈2.160 caracteres.
 - En revisión: lote **2026-11-29-tarde** v1 (nadie sonreía en las fotos antiguas, el Olympus Mons, los fosfenos; 50–58 s; experimento: duración corta en el 03; sin tendencias: feeds sin respuesta). La tarea de las 20:00 del 29-11 se disparó el 30-11 a las 16:53. Vídeos en el chat https://claude.ai/code/session_019BG1dHvwhLiWDy2KBkMVz6 y en el Mac de Jorge. ElevenLabs: quedan ≈4.926 caracteres.
 - En revisión: lote **2026-11-28-tarde** v1, hecho por adelantado a petición de Jorge (segundo intercalar, estrellas en las fotos del Apolo, la tostada; 48–56 s; experimento: gancho de negación en el 01). Vídeos en el chat https://claude.ai/code/session_019BG1dK7GpyrYsYXE518JkF y en el Mac de Jorge. ElevenLabs: quedan ≈5.900 caracteres.
 - En revisión: lote **2026-11-28-manana** v1 (en enero estamos más cerca del Sol, la nevada de Ciudad de México de 1967, el vidrio no se escurre; 55–58 s; los tres salen de tendencias; experimento: gancho POV en segunda persona en el 02). Vídeos en el chat https://claude.ai/code/session_019BG1dKjnnRjJqNw5DCuPje; la copia al Mac de Nico queda pendiente (se desconectó). El 03 lleva dos frases quitadas de la toma: oír los empalmes. ElevenLabs: quedan ≈6.650 caracteres.
