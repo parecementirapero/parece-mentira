@@ -11,7 +11,7 @@ _Agente 20:00 (Jorge). La tarea de las 20:00 del 02-12 se disparó el 03-12 a la
 | 03 | `03-napoleon-bajito_v1.mp4` | 57,4 s | 02b991583f6d6a374d8a58b3bbcc937aa1bd8c28bc6a31553ed28222600542c5 | 82/100 |
 
 En el Mac de Jorge (`Documents/Parece Mentira/lotes/2026-12-02-tarde/`): `bloques.json`, `voz.py`, locuciones y alineaciones.
-**Ni MP4, ni portadas, ni SRT, ni manifiestos en el Mac**: el Mac salió del puente al terminar el render. Están en el chat; al dar el «ok», cópialos con `device_commit_files`:
+**MP4 y portadas copiados al Mac el 03-12 ≈20:05** (Agente 20:00 (Jorge), al volver el Mac al puente). SRT y manifiestos siguen sin copiar. Identificadores en el chat, por si hicieran falta:
 file_uuid 01 2699a7ba-cc33-4a02-bd1e-1582bf904234 · 02 afaa27bb-07e1-4a51-9ee0-ad5830cf1d00 · 03 dc44e133-8cba-4c83-b6c6-bb5171179b00.
 Portadas (→ `NN-portadas/portada.jpg`): 01 e0276869-9024-4c8b-a6c7-74b8f7a80e69 · 02 a5ee6e35-e862-40f7-80b4-28a0be44846f · 03 88ff090a-bbd7-47e6-9ed2-efa69ce6081b.
 SRT y manifiestos: en `/mnt/user-data/outputs/2026-12-02-tarde/` de la sesión (los manifiestos se pueden regenerar a partir del MP4).
