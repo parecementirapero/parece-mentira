@@ -1,4 +1,4 @@
-# Estudio de audiencia y rendimiento — 2026-12-02 11:35
+# Estudio de audiencia y rendimiento — 2026-12-03 10:44
 
 Generado por `python3 estadisticas/estudio todo`. Método: `estadisticas/estudio/README.md`. Niveles: **pista** (menos de 5 vídeos por grupo o indistinguible del azar: solo para decidir qué probar), **indicio** (5 o más por grupo, p < 0,10 y mismo sentido en YouTube y TikTok), **regla** (10 o más por grupo, intervalo que no cruza el cero, repetido en dos semanas y p corregido por el número de comparaciones; o un experimento con ficha previa cerrado a favor).
 
@@ -74,10 +74,10 @@ Valor a 48 h; si el vídeo aún no llega, la última lectura con 24 h o más (ma
 | Twgi7PB591o | — | — | — | — | 1.174 (0,83) | — |
 | aSdDivCV7aE | — | — | — | — | 1.742 (1,23) | — |
 | Tk51LhcT_UE | — | — | — | — | 4.898 (3,45) | — |
-| DLdtzPxbGBY | — | — | — | — | ~1.109 (0,78) | ~817 (3,25) |
-| pIY2c8HEgeA | — | — | — | — | ~1.110 (0,78) | ~715 (2,85) |
-| FleBcNdPf_I | — | — | — | — | ~1.048 (0,74) | ~728 (2,90) |
-| mqmFO_wK7HU | — | — | — | — | ~4 (0,00) | — |
+| DLdtzPxbGBY | — | — | — | — | 1.139 (0,80) | 854 (3,40) |
+| pIY2c8HEgeA | — | — | — | — | 1.129 (0,79) | 739 (2,94) |
+| FleBcNdPf_I | — | — | — | — | 1.060 (0,75) | 762 (3,04) |
+| mqmFO_wK7HU | — | — | — | — | 5 (0,00) | — |
 | 7709510485921582358 | — | — | — | — | — | 272 (1,08) |
 | 7709974444936006934 | — | — | — | — | — | 280 (1,12) |
 | 7710939317861944598 | — | — | — | — | — | 245 (0,98) |
@@ -92,7 +92,7 @@ Valor a 48 h; si el vídeo aún no llega, la última lectura con 24 h o más (ma
 | 7711881802566208790 | — | — | — | — | — | 10 (0,04) |
 | 7711882275591294230 | — | — | — | — | — | 10 (0,04) |
 | 7712633311755128086 | — | — | — | — | — | 220 (0,88) |
-| 7714029813891190038 | — | — | — | — | — | ~1.187 (4,73) |
+| 7714029813891190038 | — | — | — | — | — | 1.317 (5,25) |
 
 _En cursiva: lecturas con menos de 24 h. No entran en ningún cálculo._
 
@@ -168,32 +168,32 @@ _Una correlación no dice qué causa qué. Sin experimento, nunca pasa de «indi
 
 ## 5. Quién nos ve (YouTube, canal)
 
-Desde 2026-11-04. Solo usuarios con sesión iniciada; edad y género los estima YouTube.
+Desde 2026-11-05. Solo usuarios con sesión iniciada; edad y género los estima YouTube.
 
 | Edad | % | Mujeres | Hombres |
 |---|---|---|---|
-| 13–17 | 6,8 | 2,1 | 4,7 |
+| 13–17 | 6,9 | 2,1 | 4,8 |
 | 18–24 | 12,7 | 3,2 | 9,5 |
 | 25–34 | 33,6 | 12,3 | 21,3 |
-| 35–44 | 25,6 | 12,0 | 13,6 |
+| 35–44 | 25,5 | 12,0 | 13,5 |
 | 45–54 | 13,3 | 5,6 | 7,7 |
-| 55–64 | 4,7 | 1,8 | 2,9 |
+| 55–64 | 4,6 | 1,7 | 2,9 |
 | 65+ | 3,4 | 1,5 | 1,9 |
 
-- Hombres 61,6 % · mujeres 38,5 %.
-- España 20,7 % · Latinoamérica 76,5 % de las 115.729 vistas con país.
-- Por país (% de vistas · segundos por vista): México 29,7 % · 26,9 s · España 20,7 % · 20,0 s · Argentina 12,7 % · 26,1 s · Colombia 9,4 % · 27,6 s · Perú 8,0 % · 26,1 s · Chile 6,3 % · 24,2 s · Venezuela 4,9 % · 35,9 s · Ecuador 2,9 % · 25,2 s.
+- Hombres 61,6 % · mujeres 38,4 %.
+- España 21,5 % · Latinoamérica 75,8 % de las 119.182 vistas con país.
+- Por país (% de vistas · segundos por vista): México 29,3 % · 26,9 s · España 21,5 % · 19,9 s · Argentina 12,6 % · 26,1 s · Colombia 9,4 % · 27,5 s · Perú 7,9 % · 26,1 s · Chile 6,2 % · 24,2 s · Venezuela 4,8 % · 35,7 s · Ecuador 2,9 % · 25,1 s.
 
 **Público objetivo (propuesta de Claude, sin confirmar por Nico y Jorge)**: edades 18–24, 25–34; países España, México, Argentina, Colombia.
-- Hoy el **46,3 %** de la audiencia está en esas edades y el **72,5 %** de las vistas viene de esos países.
+- Hoy el **46,3 %** de la audiencia está en esas edades y el **72,8 %** de las vistas viene de esos países.
 
 ### Público por tema
 
 | Tema | Vídeos | Vistas | 18–34 | 35+ | Hombres |
 |---|---|---|---|---|---|
-| Ciencia | 12 | 30.428 | 52,0 % | 42,8 % | 54,0 % |
+| Ciencia | 14 | 32.285 | 50,5 % | 44,6 % | 54,6 % |
 | Espacio | 9 | 29.186 | 58,4 % | 39,0 % | 69,0 % |
-| Cotidiano | 6 | 15.252 | 47,1 % | 42,6 % | 52,4 % |
-| Histórico | 7 | 12.467 | 55,7 % | 41,9 % | 88,0 % |
+| Cotidiano | 7 | 16.168 | 46,3 % | 43,0 % | 52,1 % |
+| Histórico | 7 | 12.629 | 55,5 % | 42,1 % | 88,1 % |
 | Misterio | 2 | 3.746 | 75,3 % | 24,7 % | 72,3 % |
 

@@ -52,10 +52,10 @@ _Las frases se sitúan por estimación (±2 s)._
 
 **Diagnóstico: Dentro de lo normal del canal.**
 
-Curva de YouTube: se va el **-28 %** en los 3 primeros segundos; en el segundo 10 queda el 102 %.
-- Escalón en 54–54 s (69 → 66 %): «Aceite de un árbol que plantó un romano.»
-- Escalón en 7–8 s (113 → 110 %): «Lo plantaron en el año trescientos catorce, cuando mandaba el emperador Constantino.»
-- Escalón en 5–6 s (122 → 120 %): «Es un olivo y está en Ulldecona, en España.»
+Curva de YouTube: se va el **-27 %** en los 3 primeros segundos; en el segundo 10 queda el 101 %.
+- Escalón en 54–54 s (67 → 64 %): «Aceite de un árbol que plantó un romano.»
+- Escalón en 7–8 s (112 → 108 %): «Lo plantaron en el año trescientos catorce, cuando mandaba el emperador Constantino.»
+- Escalón en 5–6 s (121 → 118 %): «Es un olivo y está en Ulldecona, en España.»
 _Las frases se sitúan por estimación (±2 s)._
 
 **Acción:** Ninguna.
@@ -91,7 +91,7 @@ _Las frases se sitúan por estimación (±2 s)._
 Curva de YouTube: se va el **-28 %** en los 3 primeros segundos; en el segundo 10 queda el 106 %.
 - Escalón en 54–54 s (74 → 62 %): «Entonces ya tienes algo en común con él.»
 - Escalón en 54–55 s (62 → 54 %): «Entonces ya tienes algo en común con él.»
-- Escalón en 53–54 s (79 → 74 %): «¿Tú también llevas gafas?»
+- Escalón en 53–54 s (78 → 74 %): «¿Tú también llevas gafas?»
 _Las frases se sitúan por estimación (±2 s)._
 
 **Acción:** Ninguna.
