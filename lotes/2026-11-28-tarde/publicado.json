@@ -1,0 +1,50 @@
+{
+ "01": {
+  "youtube": {
+   "id": "tjbU6gttFOc",
+   "url": "https://youtube.com/shorts/tjbU6gttFOc",
+   "estado": "public",
+   "publicaEn": "2026-12-03T19:50+01:00",
+   "portada": "puesta"
+  },
+  "tiktok": {
+   "id": "7715153384927497494",
+   "url": "https://www.tiktok.com/@parece.mentira85/video/7715153384927497494",
+   "publicaEn": "2026-12-03T19:55+01:00",
+   "portada": "subida (portada.jpg)",
+   "texto": "metadatos tiktok.texto"
+  }
+ },
+ "02": {
+  "youtube": {
+   "id": "bnbY97wZboc",
+   "url": "https://youtube.com/shorts/bnbY97wZboc",
+   "estado": "programado",
+   "publicaEn": "2026-12-03T20:55:00+01:00",
+   "portada": "puesta"
+  },
+  "tiktok": {
+   "id": "7715153970418699542",
+   "url": "https://www.tiktok.com/@parece.mentira85/video/7715153970418699542",
+   "publicaEn": "2026-12-03T20:55+01:00",
+   "portada": "subida (portada.jpg)",
+   "texto": "metadatos tiktok.texto"
+  }
+ },
+ "03": {
+  "youtube": {
+   "id": "Gemu6Fj6Mmg",
+   "url": "https://youtube.com/shorts/Gemu6Fj6Mmg",
+   "estado": "programado",
+   "publicaEn": "2026-12-03T21:55:00+01:00",
+   "portada": "puesta"
+  },
+  "tiktok": {
+   "id": "7715154719332764950",
+   "url": "https://www.tiktok.com/@parece.mentira85/video/7715154719332764950",
+   "publicaEn": "2026-12-03T21:55+01:00",
+   "portada": "subida (portada.jpg)",
+   "texto": "metadatos tiktok.texto"
+  }
+ }
+}

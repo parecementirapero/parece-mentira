@@ -2,7 +2,13 @@
 
 _Hecho por adelantado (≈17:45–18:40) a petición de Jorge en el chat del lote 2026-11-27-tarde: «hazme el lote de hoy adelantado». Firma: Jorge (con el agente). Chat: https://claude.ai/code/session_019BG1dK7GpyrYsYXE518JkF_
 
-## Estado: **en revisión** (v1) — esperando «ok» en el chat
+## Estado: **publicado** (2026-12-03, Jorge en el chat del lote 2026-12-02-tarde: «súbelos con 1 hora de diferencia») — Agente 20:00 (Jorge)
+
+## Publicación
+- YouTube (API desde el Mac, portada «puesta» en los tres): 01 https://youtube.com/shorts/tjbU6gttFOc (público ≈19:50) · 02 https://youtube.com/shorts/bnbY97wZboc (programado 20:55) · 03 https://youtube.com/shorts/Gemu6Fj6Mmg (programado 21:55).
+- TikTok (navegador integrado; Jorge eligió los archivos de `PARA PUBLICAR/2811t-*`; texto de `metadatos.json` y portada subida): 01 https://www.tiktok.com/@parece.mentira85/video/7715153384927497494 (≈19:55) · 02 …/7715153970418699542 (programado 20:55) · 03 …/7715154719332764950 (programado 21:55). En el 03, `#tostada` quedó al final de los hashtags.
+- Antes se comprobó que no estaban subidos (datos del canal del 03-12 10:44 y TikTok Studio).
+- Pendiente: comentarios fijados (`metadatos.json` → `comentario`).
 
 | # | Archivo | Duración | SHA-256 |
 |---|---|---|---|

@@ -5,6 +5,19 @@ Lo más reciente arriba. Cada entrada: fecha, quién, rama, commit, qué se hizo
 ---
 
 
+## 2026-12-03 20:10 — Jorge (con el agente) — rama `main` — lote 2026-11-28-tarde publicado
+**Qué pasó**: en el chat del lote 2026-12-02-tarde, Jorge preguntó qué faltaba por subir, pidió ver los del 28-11, preguntó si seguro que no estaban subidos (comprobado: no) y dijo «súbelos con 1 hora de diferencia».
+**Hecho**:
+- YouTube por API con portada: 01 público, 02 a las 20:55, 03 a las 21:55.
+- TikTok desde el navegador integrado: Jorge eligió los archivos de `PARA PUBLICAR/2811t-*`; texto y portada subida; 01 ya, 02 a las 20:55, 03 a las 21:55.
+- `publicado.json`, `etiquetas.json` y fichas con ids.
+- MP4 y portadas del lote 2026-12-02-tarde copiados al Mac.
+
+**Truco de TikTok Studio**: el texto del nombre de archivo no se borra con cmd+A; hay que poner el cursor al final con un clic y borrar con Backspace. Tras cada hashtag, esperar 1 s y pulsar Escape, o se pierde.
+**Pendiente**: comentarios fijados del 28-tarde. Siguen en revisión los lotes 2026-11-29-tarde, 2026-12-01-tarde y 2026-12-02-tarde.
+
+---
+
 ## 2026-12-03 01:15 — Agente 20:00 (Jorge) — rama `main` — lote 2026-12-02-tarde en revisión
 **Qué pasó**: la tarea de las 20:00 del 02-12 se disparó el 03-12 a las 00:20; el lote se nombra con la fecha programada.
 **Hecho**:
