@@ -48,6 +48,9 @@ _(el agente añade aquí ideas que no use en su lote; cualquiera puede proponer)
 - El dólar: origen de la palabra (táleros de Bohemia, real de a ocho) y del símbolo $ (abreviatura de pesos) — vídeo extra 2026-11-19 02 (Nico, chat)
 - El Turco: el autómata ajedrecista de 1770 que ganó a Napoleón y Franklin con una persona dentro — vídeo extra 2026-11-19 03 (Nico, chat)
 - El Niño: por qué se llama así y qué es (viento que se frena, La Niña, El Niño 2026) — vídeo extra 2026-11-19 (Nico, chat), tema sacado de las tendencias
+- El hielo no debería flotar (casi todo se hunde al congelarse; el agua ocupa un 9 % más; puentes de hidrógeno y red hexagonal con huecos; iceberg ≈9/10 bajo el mar; máxima densidad a ≈4 °C; lagos profundos se hielan por arriba y los peces pasan el invierno a 4 °C; botellas reventadas) — lote 2026-12-02-tarde 01
+- Neptuno solo cumplió un año (≈165 años por vuelta; Le Verrier calculó dónde estaba por las perturbaciones de Urano; carta a Berlín y Galle lo encontró esa noche de 1846 a menos de 1°; Galileo lo anotó como estrella en 1612; primera vuelta completa en 2011; luz ≈4 h; vientos de más de 2.000 km/h) — lote 2026-12-02-tarde 02
+- Napoleón no era bajito (5 pies 2 pulgadas francesas ≈ 1,68 m medido en Santa Elena; pulgada francesa 2,71 cm; media francesa ≈1,64 m; caricaturas de Gillray y «Little Boney»; «le petit caporal» de cariño; Guardia Imperial de soldados altos) — lote 2026-12-02-tarde 03
 Sistema antiguo (retirado de las redes el 2026-11-15, pero cuentan como usados):
 - Venus: el día dura más que el año (piloto)
 - Cleopatra vivió más cerca de la Luna que de las pirámides

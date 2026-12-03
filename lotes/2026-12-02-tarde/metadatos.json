@@ -1,0 +1,180 @@
+{
+ "01": {
+  "archivo": "01-hielo-flota_v1.mp4",
+  "titulo": "El hielo NO debería flotar 🧊",
+  "youtube": {
+   "titulo": "El hielo NO debería flotar 🧊 #Shorts",
+   "descripcion": "Casi todo se hunde en su propio líquido al congelarse. El agua no: al congelarse ocupa un 9 % más, porque sus moléculas forman una red de hexágonos llena de huecos. Por eso flota el hielo, por eso un iceberg esconde casi nueve décimas partes bajo el mar y por eso los peces pasan el invierno bajo el hielo de los lagos.\n\n#Shorts #ciencia #hielo #agua #fisica #parecementira #curiosidades #sabiasque",
+   "publico": true,
+   "para_ninos": false
+  },
+  "tiktok": {
+   "texto": "El hielo NO debería flotar 🧊 Casi todo se hunde al congelarse… menos el agua. #ciencia #hielo #parecementira #curiosidades #fyp"
+  },
+  "fuentes": [
+   {
+    "titulo": "USGS Water Science School — Water density (el agua se expande ≈9 % al congelarse; máxima densidad a unos 4 °C)",
+    "url": "https://www.usgs.gov/water-science-school/science/water-density"
+   },
+   {
+    "titulo": "LSBU (Martin Chaplin) — Water density anomalies (máxima densidad a 3,98 °C; pocos sólidos menos densos que su líquido)",
+    "url": "https://water.lsbu.ac.uk/water/density_anomalies.html"
+   },
+   {
+    "titulo": "LibreTexts — Structure of Ice (0,917 frente a 1,000 g/cm³; puentes de hidrógeno; red hexagonal con espacios abiertos)",
+    "url": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(CK-12)/15:_Water/15.02:_Structure_of_Ice"
+   },
+   {
+    "titulo": "Illinois Physics Van — Which solids are less dense than their liquids (agua, silicio, galio, germanio, bismuto…)",
+    "url": "https://van.physics.illinois.edu/ask/listing/1588"
+   },
+   {
+    "titulo": "USGS — Ninety percent of an iceberg is below the waterline",
+    "url": "https://usgs.gov/media/images/ninety-percent-iceberg-below-waterline"
+   },
+   {
+    "titulo": "Britannica — Lake: vertical mixing and overturn (el hielo se forma arriba; agua líquida debajo en lagos profundos)",
+    "url": "https://www.britannica.com/science/lake/Vertical-mixing-and-overturn"
+   },
+   {
+    "titulo": "Maine DEP — Seasonal magic (en invierno los peces se quedan cerca del fondo a ≈4 °C)",
+    "url": "https://www1.maine.gov/dep/water/lakes/lessons/seasonalmagic.pdf"
+   },
+   {
+    "titulo": "Live Science — Why do freezing pipes burst? (la expansión del hielo revienta tuberías y recipientes)",
+    "url": "https://www.livescience.com/43408-why-do-freezing-pipes-burst.html"
+   }
+  ],
+  "comentario": "¿Lo habías pensado alguna vez? 🧊 Te leo 👇",
+  "etiquetas": {
+   "tema": "Ciencia",
+   "gancho": "paradoja",
+   "estructura": "experimento",
+   "experimento": "no",
+   "alcance": "universal",
+   "tendencia": "no",
+   "portada": "dato"
+  },
+  "locucion": "El hielo no debería flotar. Casi todo se hunde al congelarse. Se aprieta y se va al fondo de su propio líquido. El agua hace lo contrario: al congelarse ocupa un nueve por ciento más. ¿Por qué? Sus moléculas se agarran unas a otras con puentes de hidrógeno y, al enfriarse, forman una red de hexágonos llena de huecos. Más huecos, menos peso en el mismo espacio, y el hielo sube. Por eso un iceberg esconde casi nueve décimas partes bajo el mar. Y esa rareza salva vidas. El agua líquida pesa más a unos cuatro grados. Así, en un lago profundo, el agua más fría se queda arriba y se congela primero. El hielo hace de tapa, y debajo los peces pasan el invierno a cuatro grados. ¿Y si el hielo se hundiera? Muchos lagos se helarían de abajo arriba. Ojo: esa misma fuerza revienta botellas en el congelador. ¿Lo habías pensado alguna vez?",
+  "portada": {
+   "texto": "EL HIELO NO DEBERÍA FLOTAR",
+   "clave": "FLOTAR",
+   "archivo": "01-portadas/portada.jpg",
+   "t": 23.75,
+   "diseno": "dato",
+   "motivo": "La comparación agua/hielo con huecos es la imagen más clara de la promesa; el texto arriba no tapa las cajas y se lee en 3:4"
+  }
+ },
+ "02": {
+  "archivo": "02-neptuno-un-ano_v1.mp4",
+  "titulo": "Neptuno solo ha cumplido UN año 🪐",
+  "youtube": {
+   "titulo": "Neptuno solo ha cumplido UN año 🪐 #Shorts",
+   "descripcion": "Neptuno tarda unos 165 años en dar la vuelta al Sol. Lo descubrieron en 1846 calculando, no mirando: Le Verrier predijo dónde estaba y Johann Galle lo encontró esa misma noche. En 2011 completó su primera vuelta desde entonces.\n\n#Shorts #espacio #neptuno #astronomia #planetas #parecementira #curiosidades #sabiasque",
+   "publico": true,
+   "para_ninos": false
+  },
+  "tiktok": {
+   "texto": "Neptuno solo ha cumplido UN año 🪐 Lo descubrimos en 1846… y tarda 165 años en dar la vuelta al Sol. #espacio #neptuno #parecementira #curiosidades #fyp"
+  },
+  "fuentes": [
+   {
+    "titulo": "NASA Science — Neptune facts (≈165 años por vuelta; 4.500 millones de km; luz ≈4 h; vientos de más de 2.000 km/h; Galileo; Voyager 2)",
+    "url": "https://science.nasa.gov/neptune/facts"
+   },
+   {
+    "titulo": "Britannica — Neptune: basic astronomical data (164,79 años; vientos de hasta ≈2.500 km/h)",
+    "url": "https://www.britannica.com/place/Neptune-planet/Basic-astronomical-data"
+   },
+   {
+    "titulo": "Britannica — Neptune's discovery (Le Verrier, carta a Galle, encontrado la misma noche; Galileo lo anotó como estrella en 1612–1613)",
+    "url": "https://www.britannica.com/place/Neptune-planet/Neptunes-discovery"
+   },
+   {
+    "titulo": "NASA History — 175 years ago, astronomers discover Neptune (23-9-1846, a menos de un grado de la predicción)",
+    "url": "https://www.nasa.gov/history/175-years-ago-astronomers-discover-neptune-the-eighth-planet"
+   },
+   {
+    "titulo": "Space.com — Neptune completes first orbit since its discovery (12-7-2011)",
+    "url": "https://www.space.com/12254-neptune-photos-hubble-telescope-discovery-anniversary.html"
+   }
+  ],
+  "comentario": "¿Cuántos años tendrías tú en Neptuno? 🪐 Te leo 👇",
+  "etiquetas": {
+   "tema": "Espacio",
+   "gancho": "dato",
+   "estructura": "reconstrucción",
+   "experimento": "duración corta (≈49 s)",
+   "alcance": "universal",
+   "tendencia": "no",
+   "portada": "centro"
+  },
+  "locucion": "Neptuno solo cumplió un año. Uno solo desde que lo descubrimos. Tarda unos ciento sesenta y cinco años en dar una vuelta al Sol. ¿Y cómo lo encontraron? No mirando, sino calculando. Urano se movía raro, como si algo tirara de él. Un matemático francés, Le Verrier, calculó dónde tenía que estar ese algo y mandó una carta a Berlín. Esa misma noche, en mil ochocientos cuarenta y seis, Johann Galle apuntó el telescopio y allí estaba, a menos de un grado. Galileo ya lo había visto dos siglos antes, y lo apuntó como una estrella. En dos mil once, Neptuno volvió por fin al mismo punto de su órbita. Allí la luz del Sol tarda cuatro horas en llegar, y el viento pasa de dos mil kilómetros por hora. ¿Cuántos años tendrías tú en Neptuno?",
+  "portada": {
+   "texto": "UN SOLO AÑO",
+   "clave": "AÑO",
+   "archivo": "02-portadas/portada.jpg",
+   "t": 48.25,
+   "diseno": "centro",
+   "motivo": "Neptuno enorme llena el encuadre y es reconocible al instante; el texto en el centro se lee sobre el azul oscuro y repite el gancho"
+  }
+ },
+ "03": {
+  "archivo": "03-napoleon-bajito_v1.mp4",
+  "titulo": "Napoleón NO era bajito 🎩",
+  "youtube": {
+   "titulo": "Napoleón NO era bajito 🎩 #Shorts",
+   "descripcion": "Lo midieron en Santa Elena: cinco pies y dos pulgadas… francesas, más largas que las inglesas. Unos 1,68 m, en la media o algo por encima de un francés de su época. El mito salió de las caricaturas inglesas, de su apodo cariñoso («el pequeño cabo») y de su escolta de granaderos altísimos.\n\n#Shorts #historia #napoleon #mitos #parecementira #curiosidades #sabiasque",
+   "publico": true,
+   "para_ninos": false
+  },
+  "tiktok": {
+   "texto": "Napoleón NO era bajito 🎩 Medía unos 1,68 m: el mito vino de una confusión de pulgadas. #historia #napoleon #parecementira #curiosidades #fyp"
+  },
+  "fuentes": [
+   {
+    "titulo": "Fondation Napoléon — La taille de Napoléon (5 pieds 2 pouces 4 lignes ≈ 1,686 m, medido en Santa Elena)",
+    "url": "https://www.napoleon.org/histoire-des-2-empires/articles/la-taille-de-napoleon"
+   },
+   {
+    "titulo": "Britannica — Was Napoleon short? (pulgada francesa ≈2,71 cm; petit caporal cariñoso; Guardia alta)",
+    "url": "https://www.britannica.com/story/was-napoleon-short"
+   },
+   {
+    "titulo": "History.com — Napoleon complex (≈1,67 m, algo por encima de la media; Gillray y «Little Boney»)",
+    "url": "https://www.history.com/articles/napoleon-complex-short"
+   },
+   {
+    "titulo": "National Geographic — Napoleon complex and height (pulgada francesa = 1,06 inglesas; escolta de soldados altos)",
+    "url": "https://www.nationalgeographic.com/history/article/napoleon-complex-height-discrimination-men-history"
+   },
+   {
+    "titulo": "Komlos (Univ. de Múnich) — estatura de los franceses del siglo XVIII (reclutas ≈163,6 cm; cohortes de 1780 ≈164,6 cm)",
+    "url": "https://epub.ub.uni-muenchen.de/54/1/france.pdf"
+   },
+   {
+    "titulo": "Yale Library — James Gillray, «Maniac-raving's, or Little Boney in a strong fit» (1803)",
+    "url": "https://collections.library.yale.edu/catalog/15813655"
+   }
+  ],
+  "comentario": "¿Tú también creías que era bajito? 🎩 Te leo 👇",
+  "etiquetas": {
+   "tema": "Histórico",
+   "gancho": "negacion",
+   "estructura": "misterio por pistas",
+   "experimento": "no",
+   "alcance": "universal",
+   "tendencia": "no",
+   "portada": "arriba"
+  },
+  "locucion": "Napoleón no era bajito. Al morir, en Santa Elena, lo midieron: cinco pies y dos pulgadas. Pero eran pies y pulgadas franceses, más largos que los ingleses. En metros, alrededor de un metro sesenta y ocho. ¿Y un francés de su época? De media, un metro sesenta y cuatro. Estaba en la media o algo por encima. Entonces, ¿de dónde sale el mito? Primera pista: los ingleses. Las caricaturas de James Gillray lo dibujaban diminuto, con rabietas de niño, y lo llamaban «el pequeño Boney». Segunda pista: su apodo. Sus soldados le decían «el pequeño cabo», pero era de cariño, tras sus victorias en Italia. ¿Y la tercera? Su escolta. Iba rodeado de la Guardia Imperial, soldados escogidos por su gran estatura. A su lado, cualquiera parece bajito. Y la confusión de pulgadas hizo el resto. ¿Tú también creías que era bajito?",
+  "portada": {
+   "texto": "NO ERA BAJITO",
+   "clave": "BAJITO",
+   "archivo": "03-portadas/portada.jpg",
+   "t": 26.75,
+   "diseno": "arriba",
+   "motivo": "La caricatura de Napoleón con su bicornio enorme es el sujeto más grande y reconocible; el texto arriba no la tapa y se lee en la cuadrícula 3:4"
+  }
+ }
+}

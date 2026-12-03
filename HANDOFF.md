@@ -5,6 +5,30 @@ Lo más reciente arriba. Cada entrada: fecha, quién, rama, commit, qué se hizo
 ---
 
 
+## 2026-12-03 01:15 — Agente 20:00 (Jorge) — rama `main` — lote 2026-12-02-tarde en revisión
+**Qué pasó**: la tarea de las 20:00 del 02-12 se disparó el 03-12 a las 00:20; el lote se nombra con la fecha programada.
+**Hecho**:
+- Reserva (4dc735d).
+- Créditos de ElevenLabs: había 3.541; el lote gastó 2.386, así que quedan ≈1.150.
+- Tendencias: no había archivo del día.
+- 3 temas verificados con subagentes de lectura (2 o más fuentes).
+- Guiones (`motor.guion` sin ❌) y voz por API desde el Mac.
+- Arte nuevo `ilus_1202t.py` y generadores `gen_01..03.py`.
+- Render y `motor.calidad` sin ❌ (69/83/82); el 02 se volvió a montar con un primer segundo con más movimiento.
+- Portadas, fichas, vídeos y portadas al chat, correo (id 1a23935645ba19a0).
+
+**Bloqueos**:
+- El Mac de Jorge salió del puente antes de copiar los MP4, las portadas, los SRT y los manifiestos. Hay que copiarlos al dar el «ok» (file_uuid en `lotes/2026-12-02-tarde/estado.md`).
+- Sin datos de Studio (§1.8) ni comentarios (§8b).
+- Un render en paralelo de 3 vídeos a la vez falló un tramo; se repitió con `--procesos 1`.
+
+**Decisión aplicada**: el prompt de la tarea pide «estilo v4»; se siguió DECISIONS (estilo del vídeo largo).
+**Pruebas**: `motor.guion` ×3, hojas de fotogramas con voz real y del MP4 final miradas, ffprobe ×3, `motor.calidad` ×3, `ficha comprobar`. No se tocó `motor/`.
+**Pendiente**: «ok» del lote. **ElevenLabs no llega para otro lote** hasta el 15-12 (decidir Nico/Jorge).
+**Siguiente paso**: «ok» (o cambios) en https://claude.ai/code/session_019BG1dKo4j5z5dFcQW2MJKm → copiar los MP4 al Mac → publicar según AGENTE §8.
+
+---
+
 ## 2026-12-02 14:05 — Agente 20:00 (Jorge) — rama `main` — lote 2026-12-01-tarde en revisión
 **Qué pasó**: la tarea de las 20:00 del 01-12 se disparó el 02-12 a las 13:00 (≈17 h tarde); se nombra con la fecha programada.
 **Hecho**: reserva (1022183); créditos (4.463 → ≈2.160); sin archivo de tendencias del 01 ni del 02 (se usa Iguazú, tendencia AR pendiente en `IDEAS.md`); 3 temas verificados (subagentes de lectura, 2+ fuentes); guiones (`motor.guion` sin ❌); voz por API desde el Mac (2.303 caracteres); arte nuevo `ilus_1201t.py`; `gen_01..03.py` + ayudantes de ritmo `golpes` y `partir` en `comun_1201t.py`; render, `motor.calidad` sin ❌ (76/82/72), portadas, fichas; vídeos y portadas al chat; correo (id 1a236cd672c78e9c).
