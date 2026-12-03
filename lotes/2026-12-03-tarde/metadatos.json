@@ -28,9 +28,18 @@
    "estructura": "comparación",
    "experimento": "no",
    "alcance": "universal",
-   "tendencia": "no"
+   "tendencia": "no",
+   "portada": "arriba"
   },
-  "locucion": "Aquí llueve vidrio de lado. Y es azul, como la Tierra. Está a sesenta y tres años luz, pero no te fíes. Es un gigante de gas del tamaño de Júpiter, y da la vuelta a su estrella en poco más de dos días. Está tan cerca que siempre le enseña la misma cara: un lado de día eterno y otro de noche eterna. En el lado de día pasa de mil grados. ¿Y ese azul? No es agua. Son nubes con granitos de silicato, lo mismo de lo que está hecho el vidrio. Con ese calor se forman gotitas de vidrio que desvían sobre todo la luz azul. Y el viento sopla a más de siete mil kilómetros por hora, así que esa lluvia no cae: sale disparada de lado. Su color se descubrió en dos mil trece con el telescopio Hubble. ¿Te irías de vacaciones allí?"
+  "locucion": "Aquí llueve vidrio de lado. Y es azul, como la Tierra. Está a sesenta y tres años luz, pero no te fíes. Es un gigante de gas del tamaño de Júpiter, y da la vuelta a su estrella en poco más de dos días. Está tan cerca que siempre le enseña la misma cara: un lado de día eterno y otro de noche eterna. En el lado de día pasa de mil grados. ¿Y ese azul? No es agua. Son nubes con granitos de silicato, lo mismo de lo que está hecho el vidrio. Con ese calor se forman gotitas de vidrio que desvían sobre todo la luz azul. Y el viento sopla a más de siete mil kilómetros por hora, así que esa lluvia no cae: sale disparada de lado. Su color se descubrió en dos mil trece con el telescopio Hubble. ¿Te irías de vacaciones allí?",
+  "portada": {
+   "texto": "Llueve vidrio de lado",
+   "clave": "vidrio",
+   "archivo": "01-portadas/portada.jpg",
+   "t": 1.3,
+   "diseno": "arriba",
+   "motivo": "Planeta azul enorme con las gotas de vidrio cruzando de lado: el sujeto y la promesa se ven en la cuadrícula y es el primer segundo del vídeo"
+  }
  },
  "02": {
   "archivo": "02-fresa-no-es-baya_v1.mp4",
@@ -65,9 +74,18 @@
    "estructura": "misterio por pistas",
    "experimento": "no",
    "alcance": "universal",
-   "tendencia": "no"
+   "tendencia": "no",
+   "portada": "arriba"
   },
-  "locucion": "Esto no es una baya. La fresa, o frutilla, no. El plátano, sí. Y la uva, el tomate, el kiwi y la berenjena también. ¿Por qué? Una baya nace de una sola flor con un solo ovario, y por dentro es carne que envuelve las semillas. El plátano cumple: los que comemos tienen semillas diminutas, esos puntitos negros, pero los plátanos salvajes están llenos de semillas duras. ¿Y la fresa? Mira esos granitos de fuera. No son semillas: cada uno es un fruto de verdad, con su semilla dentro. La parte roja que te comes es la base de la flor, que se hincha. Con la frambuesa pasa algo parecido: es un montón de frutitos pegados. Y la sandía, para la botánica, también es una baya. ¿Cuál te ha sorprendido más?"
+  "locucion": "Esto no es una baya. La fresa, o frutilla, no. El plátano, sí. Y la uva, el tomate, el kiwi y la berenjena también. ¿Por qué? Una baya nace de una sola flor con un solo ovario, y por dentro es carne que envuelve las semillas. El plátano cumple: los que comemos tienen semillas diminutas, esos puntitos negros, pero los plátanos salvajes están llenos de semillas duras. ¿Y la fresa? Mira esos granitos de fuera. No son semillas: cada uno es un fruto de verdad, con su semilla dentro. La parte roja que te comes es la base de la flor, que se hincha. Con la frambuesa pasa algo parecido: es un montón de frutitos pegados. Y la sandía, para la botánica, también es una baya. ¿Cuál te ha sorprendido más?",
+  "portada": {
+   "texto": "La fresa NO es baya",
+   "clave": "NO",
+   "archivo": "02-portadas/portada.jpg",
+   "t": 29.3,
+   "diseno": "arriba",
+   "motivo": "Fresa enorme y reconocible con los granitos a la vista; el texto no la tapa y coincide con el primer segundo"
+  }
  },
  "03": {
   "archivo": "03-dinero-no-huele_v1.mp4",
@@ -102,8 +120,17 @@
    "estructura": "reconstrucción",
    "experimento": "gancho de orden (imperativo) en Histórico",
    "alcance": "universal",
-   "tendencia": "no"
+   "tendencia": "no",
+   "portada": "abajo"
   },
-  "locucion": "Huele esta moneda. ¿A qué huele? A nada. Pues salió de la orina. Hace casi dos mil años, el emperador romano Vespasiano heredó un imperio sin dinero, después de una guerra civil. Y puso un impuesto sobre el pis. En Roma la orina valía dinero: se recogía en los urinarios públicos y en vasijas, y se vendía. ¿Para qué querían pis? Los lavanderos la usaban para limpiar y blanquear las togas de lana, porque al reposar suelta amoníaco. Los curtidores, para trabajar el cuero. Su hijo Tito le dijo que aquello era un asco. Vespasiano le acercó una moneda de lo recaudado y le preguntó si le molestaba el olor. Tito dijo que no. «Pues viene de la orina». De ahí la frase «el dinero no huele». Y en Italia y en Francia, los urinarios públicos todavía llevan su nombre. ¿Pagarías tú ese impuesto?"
+  "locucion": "Huele esta moneda. ¿A qué huele? A nada. Pues salió de la orina. Hace casi dos mil años, el emperador romano Vespasiano heredó un imperio sin dinero, después de una guerra civil. Y puso un impuesto sobre el pis. En Roma la orina valía dinero: se recogía en los urinarios públicos y en vasijas, y se vendía. ¿Para qué querían pis? Los lavanderos la usaban para limpiar y blanquear las togas de lana, porque al reposar suelta amoníaco. Los curtidores, para trabajar el cuero. Su hijo Tito le dijo que aquello era un asco. Vespasiano le acercó una moneda de lo recaudado y le preguntó si le molestaba el olor. Tito dijo que no. «Pues viene de la orina». De ahí la frase «el dinero no huele». Y en Italia y en Francia, los urinarios públicos todavía llevan su nombre. ¿Pagarías tú ese impuesto?",
+  "portada": {
+   "texto": "Huele esta moneda",
+   "clave": "moneda",
+   "archivo": "03-portadas/portada.jpg",
+   "t": 47.3,
+   "diseno": "abajo",
+   "motivo": "La moneda romana enorme es el único sujeto y es lo que promete el texto; diseño «abajo», el mejor en YouTube [firme]"
+  }
  }
 }

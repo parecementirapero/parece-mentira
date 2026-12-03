@@ -18,6 +18,28 @@ Lo más reciente arriba. Cada entrada: fecha, quién, rama, commit, qué se hizo
 
 ---
 
+## 2026-12-03 21:35 — Agente 20:00 (Jorge) — rama `main` — lote 2026-12-03-tarde en revisión
+**Hecho**:
+- Reserva (f670d7b). La tarea se disparó a su hora.
+- Créditos de ElevenLabs: la API dio 2.587 (no ≈1.150). Guiones ajustados para caber: el lote gastó 2.210 y quedan ≈377.
+- Sin archivo de tendencias del día.
+- 3 temas verificados con subagentes de lectura (2 o más fuentes por dato).
+- Guiones (`motor.guion` sin ❌) y voz por API desde el Mac.
+- Arte nuevo `ilus_1203t.py` y generadores `gen_01..03.py` (01b308a).
+- Render y `motor.calidad` sin ❌ (92/75/80).
+- Portadas, fichas, vídeos y portadas al chat, y correo (id 1a23d5b86dfadac3).
+
+**Bloqueos**:
+- El Mac de Jorge salió del puente durante el montaje. MP4, portadas, SRT y manifiestos sin copiar (file_uuid en `lotes/2026-12-03-tarde/estado.md`).
+- Sin datos de Studio (§1.8) ni comentarios (§8b).
+
+**Decisión aplicada**: el prompt de la tarea pide «estilo v4»; se siguió DECISIONS (estilo del vídeo largo).
+**Pruebas**: `motor.guion` ×3; hojas de fotogramas con voz real y tira del MP4 final miradas; ffprobe ×3; `motor.calidad` ×3; `ficha comprobar`. No se tocó `motor/`.
+**Pendiente**: «ok» del lote. **ElevenLabs no llega para otro lote** hasta el 15-12 (decidir Nico/Jorge).
+**Siguiente paso**: «ok» (o cambios) en https://claude.ai/code/session_019BG1dJsqSUXUn9kWnxFn2L → copiar los MP4 al Mac → publicar según AGENTE §8.
+
+---
+
 ## 2026-12-03 01:15 — Agente 20:00 (Jorge) — rama `main` — lote 2026-12-02-tarde en revisión
 **Qué pasó**: la tarea de las 20:00 del 02-12 se disparó el 03-12 a las 00:20; el lote se nombra con la fecha programada.
 **Hecho**:
