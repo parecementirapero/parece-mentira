@@ -2,7 +2,7 @@
 
 Generado por `python3 estadisticas/estudio todo`. Una por vídeo con lecturas de 24 h o más, la más reciente arriba. El índice «frente al canal» es el valor dividido por la mediana del canal (1,00 = lo normal).
 
-Vídeos con autopsia: 22 de 68. 
+Vídeos con autopsia: 22 de 71. 
 
 ### DJWK7PCIAdY (`DJWK7PCIAdY`)
 
@@ -52,10 +52,10 @@ _Las frases se sitúan por estimación (±2 s)._
 
 **Diagnóstico: Dentro de lo normal del canal.**
 
-Curva de YouTube: se va el **-27 %** en los 3 primeros segundos; en el segundo 10 queda el 101 %.
-- Escalón en 54–54 s (67 → 64 %): «Aceite de un árbol que plantó un romano.»
-- Escalón en 7–8 s (112 → 108 %): «Lo plantaron en el año trescientos catorce, cuando mandaba el emperador Constantino.»
-- Escalón en 5–6 s (121 → 118 %): «Es un olivo y está en Ulldecona, en España.»
+Curva de YouTube: se va el **-26 %** en los 3 primeros segundos; en el segundo 10 queda el 101 %.
+- Escalón en 54–54 s (67 → 63 %): «Aceite de un árbol que plantó un romano.»
+- Escalón en 7–8 s (111 → 108 %): «Lo plantaron en el año trescientos catorce, cuando mandaba el emperador Constantino.»
+- Escalón en 5–6 s (120 → 118 %): «Es un olivo y está en Ulldecona, en España.»
 _Las frases se sitúan por estimación (±2 s)._
 
 **Acción:** Ninguna.
@@ -145,7 +145,7 @@ _Las frases se sitúan por estimación (±2 s)._
 Curva de YouTube: se va el **-20 %** en los 3 primeros segundos; en el segundo 10 queda el 91 %.
 - Escalón en 6–7 s (109 → 105 %): «Entre las vértebras de tu espalda hay unos discos blandos, como cojines llenos de agua.»
 - Escalón en 8–9 s (100 → 96 %): «Entre las vértebras de tu espalda hay unos discos blandos, como cojines llenos de agua.»
-- Escalón en 39–40 s (59 → 56 %): «Ya lo midió en mil setecientos veinticuatro un párroco inglés, Joseph Wasse.»
+- Escalón en 9–10 s (94 → 91 %): «Entre las vértebras de tu espalda hay unos discos blandos, como cojines llenos de agua.»
 _Las frases se sitúan por estimación (±2 s)._
 
 **Acción:** Ninguna.
@@ -438,4 +438,4 @@ _Las frases se sitúan por estimación (±2 s)._
 
 ## Aún sin lecturas de 24 h
 
-mqmFO_wK7HU, FleBcNdPf_I, pIY2c8HEgeA, DLdtzPxbGBY, Tk51LhcT_UE, aSdDivCV7aE, Twgi7PB591o, olrobKKTa44, HWHIzTy66Jc, WpmGRnjy2CE, _DU6gOVopOM, pzAwPba_UOc, CcqDZeF_IjA, cA3b0FdYA8A, VIZRXKQ8eHQ, NcDWZOO-cEw, _8lkYb4lUG0, 3NbMXD2ksMI, MfV8ypLlIU0, 60lZvOqwFtw, F4_DBK1lB50, awYmnuBzhrQ, kHT4ncQZNQ4, _9znalXgInI, G_xEqU97krk, dMcGHyKbeaA, tp7XFLAIkS0, rEiiPtGXz84, 5pSKNws_e-s, cjSc0D_gOaI, dOdQj9QyoBI, 7709510485921582358, 7709974444936006934, 7710939317861944598, 7710939621420535062, 7711528083202886934, 7711684201434582294, 7711684498743708931, 7711684803371765014, 7711685171556273430, 7711685505779338519, 7711881249794706710, 7711881802566208790, 7711882275591294230, 7712633311755128086, 7714029813891190038.
+Gemu6Fj6Mmg, bnbY97wZboc, tjbU6gttFOc, mqmFO_wK7HU, FleBcNdPf_I, pIY2c8HEgeA, DLdtzPxbGBY, Tk51LhcT_UE, aSdDivCV7aE, Twgi7PB591o, olrobKKTa44, HWHIzTy66Jc, WpmGRnjy2CE, _DU6gOVopOM, pzAwPba_UOc, CcqDZeF_IjA, cA3b0FdYA8A, VIZRXKQ8eHQ, NcDWZOO-cEw, _8lkYb4lUG0, 3NbMXD2ksMI, MfV8ypLlIU0, 60lZvOqwFtw, F4_DBK1lB50, awYmnuBzhrQ, kHT4ncQZNQ4, _9znalXgInI, G_xEqU97krk, dMcGHyKbeaA, tp7XFLAIkS0, rEiiPtGXz84, 5pSKNws_e-s, cjSc0D_gOaI, dOdQj9QyoBI, 7709510485921582358, 7709974444936006934, 7710939317861944598, 7710939621420535062, 7711528083202886934, 7711684201434582294, 7711684498743708931, 7711684803371765014, 7711685171556273430, 7711685505779338519, 7711881249794706710, 7711881802566208790, 7711882275591294230, 7712633311755128086, 7714029813891190038.
