@@ -4,6 +4,12 @@ Lo más reciente arriba. Cada entrada: fecha, quién, rama, commit, qué se hizo
 
 ---
 
+## 2026-12-05 18:05 — Jorge (con el agente) — rama `main` — respuestas a comentarios
+**Hecho**: respuestas a los comentarios sin responder (AGENTE §8b): YouTube 8, TikTok 32. Saltados (insultos, política, tema personal delicado, textos sin sentido): detalle en `lotes/2026-12-02-tarde/estado.md`.
+**Cómo**: YouTube Studio → Comunidad (filtro por defecto «sin interactuar»), botón Responder del hilo y textarea. TikTok Studio → /tiktokstudio/comment, «Reply» y textarea, máximo 150 caracteres, botón TUXButton junto a la caja.
+
+---
+
 ## 2026-12-05 17:25 — Jorge (con el agente) — rama `main` — lote 2026-11-29-tarde publicado + portadas de YouTube
 **Qué pasó**: en el chat del lote 2026-12-02-tarde, Jorge pidió comprobar las portadas de YouTube del 28-tarde (salían fotogramas), ver los del 29 y «subirlos con 1 hora de diferencia… con sus miniaturas».
 **Hecho**:
