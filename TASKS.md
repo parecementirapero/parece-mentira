@@ -11,6 +11,8 @@ Regla: si una tarea está en curso por la otra persona, no se toca.
 - [ ] Voz nueva «Narrador PM - Curiosidades v2» con Voice Design (prompt de documental de misterio de Nico; motivo: la v1 suena robótica/plana, nasal y con mal ritmo) — Nico — 2026-11-16 09:58 — falta generarla en ElevenLabs y pasar el voice_id
 
 ## Pendiente
+- [ ] Comentarios fijados del lote 2026-11-29-tarde (YouTube y TikTok) — Jorge
+- [ ] Revisar en Studio las portadas de YouTube de los lotes publicados antes del 03-12 (el script decía «puesta» pero pudo quedarse un fotograma) y reenviarlas con `--solo-portada` — Nico/Jorge
 - [ ] Comentarios fijados del lote 2026-11-28-tarde (YouTube y TikTok; texto en `metadatos.json` → `comentario`) — Jorge
 - [ ] **ElevenLabs: quedan 829 caracteres hasta el 15-12** (API, 05-12 16:55; antes se apuntaron ≈377): los próximos turnos saldrán «pendiente de voz». Decidir: ampliar plan o esperar a la renovación — Nico/Jorge
 - [ ] Copiar al Mac de Jorge los MP4, portadas, SRT y manifiestos del lote 2026-12-03-tarde (file_uuid en su `estado.md`; el Mac se desconectó) — al dar el «ok»

@@ -487,5 +487,38 @@
   "portada": "dato",
   "tiktok": "7715154719332764950",
   "lote": "2026-11-28-tarde"
+ },
+ "X2KvLcC-CW0": {
+  "tema": "Histórico",
+  "gancho": "negacion",
+  "estructura": "reconstrucción",
+  "experimento": "no",
+  "alcance": "universal",
+  "tendencia": "no",
+  "portada": "dato",
+  "tiktok": "7715848628996148502",
+  "lote": "2026-11-29-tarde"
+ },
+ "9buzGBkAzlA": {
+  "tema": "Espacio",
+  "gancho": "contraste",
+  "estructura": "comparación",
+  "experimento": "no",
+  "alcance": "universal",
+  "tendencia": "no",
+  "portada": "arriba",
+  "tiktok": "7715849296494546198",
+  "lote": "2026-11-29-tarde"
+ },
+ "aaFvxziCamc": {
+  "tema": "Ciencia",
+  "gancho": "orden",
+  "estructura": "experimento",
+  "experimento": "duración corta (≈50 s, 138 palabras)",
+  "alcance": "universal",
+  "tendencia": "no",
+  "portada": "centro",
+  "tiktok": "7715849919583571222",
+  "lote": "2026-11-29-tarde"
  }
 }

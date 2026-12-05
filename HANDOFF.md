@@ -4,6 +4,18 @@ Lo más reciente arriba. Cada entrada: fecha, quién, rama, commit, qué se hizo
 
 ---
 
+## 2026-12-05 17:25 — Jorge (con el agente) — rama `main` — lote 2026-11-29-tarde publicado + portadas de YouTube
+**Qué pasó**: en el chat del lote 2026-12-02-tarde, Jorge pidió comprobar las portadas de YouTube del 28-tarde (salían fotogramas), ver los del 29 y «subirlos con 1 hora de diferencia… con sus miniaturas».
+**Hecho**:
+- 29-tarde en YouTube por API: 01 público, 02 a las 17:55, 03 a las 18:55.
+- 29-tarde en TikTok desde el navegador, con texto y portada subida, a las mismas horas.
+- `publicado.json`, `etiquetas.json` y fichas con ids.
+
+**Hallazgo — portadas de YouTube**: `thumbnails.set` devuelve 200 («puesta») pero, si el vídeo aún se procesa, YouTube la sustituye por un fotograma. Reenviando con `--solo-portada` una vez procesado, se queda: comprobado en Studio en los 3 del 29 y los 3 del 28. Apuntado en AGENTE §8.3. Los lotes anteriores que se dieron por «puesta» pueden tener el mismo problema (por revisar).
+**Pendiente**: comentarios fijados del 28 y del 29; revisar portadas de YouTube de lotes anteriores; siguen en revisión 2026-12-01-tarde, 2026-12-02-tarde y 2026-12-03-tarde.
+
+---
+
 ## 2026-12-05 17:30 — Agente 20:00 (Jorge) — rama `main` — lote 2026-12-04-tarde pendiente de voz
 **Qué pasó**: la tarea de las 20:00 del 04-12 se disparó el 05-12 a las 16:51; el lote se nombra con la fecha programada.
 **Hecho**:

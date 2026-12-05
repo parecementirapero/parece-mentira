@@ -2,7 +2,13 @@
 
 _Agente 20:00 (Jorge). La tarea de las 20:00 del 29-11 se disparó el 30-11 a las 16:53 (≈21 h tarde); se nombra con la fecha programada, como el lote 2026-11-19-tarde. Chat: https://claude.ai/code/session_019BG1dHvwhLiWDy2KBkMVz6 · correo id 1a22d47e8dc86a07_
 
-## Estado: **en revisión** (v1) — esperando «ok» en el chat
+## Estado: **publicado** (2026-12-05, Jorge en el chat del lote 2026-12-02-tarde: «vamos a subirlos con 1 hora de diferencia», «súbelo con sus miniaturas») — Agente 20:00 (Jorge)
+
+## Publicación
+- YouTube (API desde el Mac): 01 https://youtube.com/shorts/X2KvLcC-CW0 (público ≈16:50) · 02 https://youtube.com/shorts/9buzGBkAzlA (programado 17:55) · 03 https://youtube.com/shorts/aaFvxziCamc (programado 18:55). Portada propia: la primera vez YouTube puso un fotograma; se reenvió con `--solo-portada` ya procesado y se comprobó en Studio en los tres.
+- TikTok (navegador integrado; Jorge eligió los archivos de `PARA PUBLICAR/2911t-*`; texto de `metadatos.json` y portada subida): 01 …/video/7715848628996148502 (≈17:05) · 02 …/7715849296494546198 (programado 17:55) · 03 …/7715849919583571222 (programado 18:55).
+- Antes se comprobó que no estaban subidos (datos del canal del 05-12 09:19 y TikTok Studio).
+- Pendiente: comentarios fijados.
 
 | # | Archivo | Duración | SHA-256 |
 |---|---|---|---|
