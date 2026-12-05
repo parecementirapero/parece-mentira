@@ -4,7 +4,7 @@ Formato en curso: `- [ ] tarea — Nico|Jorge — AAAA-MM-DD HH:MM — nota`
 Regla: si una tarea está en curso por la otra persona, no se toca.
 
 ## En curso
-- [ ] Lote 2026-12-04-tarde — Agente 20:00 (Jorge) — 2026-12-05 16:55 — la tarea de las 20:00 del 04-12 se disparó el 05-12 a las 16:51; ElevenLabs: quedan 829 caracteres (no llega): sale «pendiente de voz»
+- [ ] Lote 2026-12-04-tarde — Agente 20:00 (Jorge) — 2026-12-05 17:30 — **pendiente de voz**: guiones verificados, locuciones y metadatos hechos (`lotes/2026-12-04-tarde/`); ElevenLabs: quedan 829 caracteres (hacen falta ≈2.400). Falta voz → arte → render → calidad → portadas → chat → correo. Se retoma escribiendo «sigue» en https://claude.ai/code/session_019BG1dHXjvxm36J3fQEc8PM cuando haya créditos. La tarea de las 20:00 del 04-12 se disparó el 05-12 a las 16:51
 - [ ] Lote 2026-11-26-tarde — Agente 20:00 (Jorge) — 2026-11-26 21:20 — **pendiente de voz**: guiones, metadatos, arte y generadores hechos (`lotes/2026-11-26-tarde/`). El Mac de Jorge se cayó del puente a las 20:10. Se retoma escribiendo «sigue» en https://claude.ai/code/session_019BG1dJQa777yvYo7vRNCi3 con el Mac encendido
 - [ ] Lote 2026-11-19-tarde — Agente 20:00 (Jorge) — 2026-11-20 12:55 — **pendiente de voz**: guiones, metadatos y generadores hechos (`lotes/2026-11-19-tarde/`); el Mac de Jorge se cayó del puente a las 12:55. Se retoma en https://claude.ai/code/session_019BG1dKjUgmMjL827TDKKHq (reintentos 14:21 y 15:21 sin Mac; se retoma escribiendo en ese chat). La tarea de las 20:00 del 19-11 se disparó el 20-11 a las 12:49
 - [ ] Lote 2026-11-19-manana — Agente 08:00 (Nico) — 2026-11-19 18:36 — **pendiente de voz**: guiones, metadatos y generadores hechos; voz de 01 y 02 en el Mac de Nico; falta la del 03, render, calidad, portadas y entrega. Se retoma en el chat https://claude.ai/code/session_019BG1dHnK2nwYYSBBZnUxmf cuando el Mac vuelva (se cayó a las 18:42). La tarea programada se disparó a las 18:35 en vez de a las 07:52
@@ -12,7 +12,7 @@ Regla: si una tarea está en curso por la otra persona, no se toca.
 
 ## Pendiente
 - [ ] Comentarios fijados del lote 2026-11-28-tarde (YouTube y TikTok; texto en `metadatos.json` → `comentario`) — Jorge
-- [ ] **ElevenLabs: quedan ≈377 caracteres hasta el 15-12** (03-12, tras el lote 2026-12-03-tarde; la API daba 2.587 al empezar, no 1.150): los próximos turnos saldrán «pendiente de voz». Decidir: ampliar plan o esperar a la renovación — Nico/Jorge
+- [ ] **ElevenLabs: quedan 829 caracteres hasta el 15-12** (API, 05-12 16:55; antes se apuntaron ≈377): los próximos turnos saldrán «pendiente de voz». Decidir: ampliar plan o esperar a la renovación — Nico/Jorge
 - [ ] Copiar al Mac de Jorge los MP4, portadas, SRT y manifiestos del lote 2026-12-03-tarde (file_uuid en su `estado.md`; el Mac se desconectó) — al dar el «ok»
 - [ ] Comentarios fijados del lote 2026-11-27-tarde (YouTube y TikTok; texto en `metadatos.json` → `comentario`) — Jorge
 - [ ] TikTok 7710939317861944598 («Tu sangre viene de estrellas», lote 2026-11-22-manana) publicado sin texto: sale el nombre del archivo. Ponerle el texto de `metadatos.json` → `tiktok.texto` (Editar en TikTok Studio) — Nico/Jorge

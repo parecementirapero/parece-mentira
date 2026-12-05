@@ -54,6 +54,9 @@ _(el agente añade aquí ideas que no use en su lote; cualquiera puede proponer)
 - Aquí llueve vidrio de lado (HD 189733 b: 63 años luz, azul como la Tierra, gigante de gas del tamaño de Júpiter, vuelta en ≈2,2 días, cara fija, día a más de 1.000 °C, nubes con partículas de silicato que desvían el azul, vientos de más de 7.000 km/h, color medido con el Hubble en 2013) — lote 2026-12-03-tarde 01
 - La fresa no es una baya (baya = una flor con un ovario y carne que envuelve las semillas; plátano, uva, tomate, kiwi, berenjena y sandía sí; aquenios = frutos con su semilla; carne roja = receptáculo; plátanos salvajes con semillas duras; frambuesa = frutitos pegados) — lote 2026-12-03-tarde 02
 - Pecunia non olet (Vespasiano, imperio sin dinero tras la guerra civil; impuesto sobre la orina de urinarios y vasijas; lavanderos y togas por el amoníaco; curtidores; Tito y la moneda olida; «el dinero no huele»; vespasiano/vespasienne) — lote 2026-12-03-tarde 03
+- El tiranosaurio vivió más cerca de ti que del estegosaurio (estegosaurio ≈150 Ma, Jurásico; T. rex ≈67 Ma; ≈80 Ma entre los dos frente a ≈66 hasta hoy; primeras flores en medio) — lote 2026-12-04-tarde 01 (pendiente de voz)
+- Una nube pesa como cien elefantes (1 km³ × 0,5 g/m³ ≈ 500.000 kg; gotitas sostenidas por el aire caliente; aire húmedo menos denso que el seco; más que un 747; lluvia al juntarse) — lote 2026-12-04-tarde 02 (pendiente de voz)
+- El robo de la Gioconda (1911: armario del Louvre, bata de trabajador, más de un día sin notarlo, pared vacía con colas, Picasso interrogado, Peruggia, baúl con doble fondo dos años, Florencia 1913; antes no era ni la más famosa de su sala) — lote 2026-12-04-tarde 03 (pendiente de voz)
 Sistema antiguo (retirado de las redes el 2026-11-15, pero cuentan como usados):
 - Venus: el día dura más que el año (piloto)
 - Cleopatra vivió más cerca de la Luna que de las pirámides

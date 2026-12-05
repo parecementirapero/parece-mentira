@@ -4,6 +4,23 @@ Lo más reciente arriba. Cada entrada: fecha, quién, rama, commit, qué se hizo
 
 ---
 
+## 2026-12-05 17:30 — Agente 20:00 (Jorge) — rama `main` — lote 2026-12-04-tarde pendiente de voz
+**Qué pasó**: la tarea de las 20:00 del 04-12 se disparó el 05-12 a las 16:51; el lote se nombra con la fecha programada.
+**Hecho**:
+- Reserva (6e4c93f). El Mac de Jorge respondió.
+- Créditos de ElevenLabs por la API: **quedan 829** (39.171 de 40.000). El lote necesita ≈2.400 → **pendiente de voz**, sin gastar el resto ni usar otra voz.
+- Sin archivo de tendencias del 04 ni del 05.
+- 3 temas verificados con subagentes de lectura (2 o más fuentes por dato): T. rex más cerca de ti que del estegosaurio, una nube pesa como cien elefantes, el robo de la Gioconda.
+- Guiones (`motor.guion` sin ❌), locuciones, metadatos (títulos, textos, comentario, etiquetas), `estado.md` e `IDEAS.md` → «Usados».
+- Correo de aviso con [AVISO].
+
+**No hecho**: arte, render, portadas y fichas (dependen de la voz); datos de Studio (§1.8) y comentarios (§8b).
+**Pruebas**: `motor.guion` ×3. No se tocó `motor/`.
+**Pendiente**: decidir Nico/Jorge si se amplía ElevenLabs o se espera al 15-12. Ya hay cuatro lotes «pendiente de voz» (11-19-tarde, 11-26-tarde, 12-04-tarde y 11-19-manana a medias).
+**Siguiente paso**: con créditos, escribir «sigue» en https://claude.ai/code/session_019BG1dHXjvxm36J3fQEc8PM → voz → `ilus_1204t.py` + `gen_NN.py` → render → calidad → portadas → chat → «ok».
+
+---
+
 
 ## 2026-12-03 20:10 — Jorge (con el agente) — rama `main` — lote 2026-11-28-tarde publicado
 **Qué pasó**: en el chat del lote 2026-12-02-tarde, Jorge preguntó qué faltaba por subir, pidió ver los del 28-11, preguntó si seguro que no estaban subidos (comprobado: no) y dijo «súbelos con 1 hora de diferencia».
