@@ -4,6 +4,23 @@ Lo más reciente arriba. Cada entrada: fecha, quién, rama, commit, qué se hizo
 
 ---
 
+## 2026-12-06 14:25 — Agente 20:00 (Jorge) — rama `main` — lote 2026-12-05-tarde pendiente de voz
+**Qué pasó**: la tarea de las 20:00 del 05-12 se disparó el 06-12 a las 13:59; el lote se nombra con la fecha programada.
+**Hecho**:
+- Reserva (c53c2c6). El Mac de Jorge respondió.
+- Créditos de ElevenLabs por la API: **siguen quedando 829** (starter, 39.171 de 40.000). El lote necesita ≈2.500 → **pendiente de voz**, sin gastar nada ni usar otra voz.
+- Sin archivo de tendencias del 05 ni del 06.
+- 3 temas verificados (2 o más fuentes por dato): el agua de tu vaso es más antigua que el Sol, los cuervos recuerdan caras, el hormigón romano se cura solo. Experimento: gancho de historia en el 03.
+- Guiones (`motor.guion` sin ❌), locuciones, metadatos (títulos, textos, comentario, etiquetas), `estado.md` e `IDEAS.md` → «Usados».
+- Correo de aviso con [AVISO] (id 1a24b72d3183e151).
+
+**No hecho**: arte, render, portadas y fichas (dependen de la voz); datos de Studio (§1.8) y comentarios (§8b).
+**Pruebas**: `motor.guion` ×3. No se tocó `motor/`.
+**Pendiente**: decidir Nico/Jorge si se amplía ElevenLabs o se espera al 15-12. Ya hay cinco lotes «pendiente de voz».
+**Siguiente paso**: con créditos, escribir «sigue» en https://claude.ai/code/session_019BG1dGcjnNYZwTaJfR7WDA → voz → `ilus_1205t.py` + `gen_NN.py` → render → calidad → portadas → chat → «ok».
+
+---
+
 ## 2026-12-05 18:05 — Jorge (con el agente) — rama `main` — respuestas a comentarios
 **Hecho**: respuestas a los comentarios sin responder (AGENTE §8b): YouTube 8, TikTok 32. Saltados (insultos, política, tema personal delicado, textos sin sentido): detalle en `lotes/2026-12-02-tarde/estado.md`.
 **Cómo**: YouTube Studio → Comunidad (filtro por defecto «sin interactuar»), botón Responder del hilo y textarea. TikTok Studio → /tiktokstudio/comment, «Reply» y textarea, máximo 150 caracteres, botón TUXButton junto a la caja.

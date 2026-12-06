@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-_Última actualización: 2026-12-05 17:25 — Agente 20:00 (Jorge) (lote 2026-11-29-tarde publicado; portadas de YouTube arregladas)_
+_Última actualización: 2026-12-06 14:25 — Agente 20:00 (Jorge) (lote 2026-12-05-tarde pendiente de voz)_
 
 ## Resumen
 Arranque de cero con cuentas compartidas. Nada publicado ahora mismo. Infraestructura casi lista; falta la voz y el montaje automático.
@@ -25,6 +25,7 @@ Arranque de cero con cuentas compartidas. Nada publicado ahora mismo. Infraestru
 | Tarea programada 20:00 (Mac de Jorge) | ✅ creada; primera ejecución 2026-11-15 a las 19:52 |
 
 ## Contenido
+- Pendiente de voz: lote **2026-12-05-tarde** (el agua de tu vaso es más antigua que el Sol, los cuervos recuerdan caras, el hormigón romano se cura solo; experimento: gancho de historia en el 03). Guiones, locuciones y metadatos en `lotes/2026-12-05-tarde/`; sin arte ni render. La tarea de las 20:00 del 05-12 se disparó el 06-12 a las 13:59. Se retoma con «sigue» en https://claude.ai/code/session_019BG1dGcjnNYZwTaJfR7WDA cuando haya créditos (quedan 829).
 - Pendiente de voz: lote **2026-12-04-tarde** (el T. rex vivió más cerca de ti que del estegosaurio, una nube pesa como cien elefantes, el robo de la Gioconda; experimento: gancho de reto en el 02). Guiones, locuciones y metadatos en `lotes/2026-12-04-tarde/`; sin arte ni render. La tarea de las 20:00 del 04-12 se disparó el 05-12 a las 16:51. Se retoma con «sigue» en https://claude.ai/code/session_019BG1dHXjvxm36J3fQEc8PM cuando haya créditos.
 - En revisión: lote **2026-12-03-tarde** v1 (llueve vidrio de lado, la fresa no es una baya, el impuesto sobre el pis de Vespasiano; 48–54 s; experimento: gancho de orden en el 03; sin tendencias). Vídeos en el chat https://claude.ai/code/session_019BG1dJsqSUXUn9kWnxFn2L; MP4 sin copiar al Mac (se desconectó). ElevenLabs: quedan ≈377 caracteres.
 - En revisión: lote **2026-12-02-tarde** v1 (el hielo no debería flotar, Neptuno solo cumplió un año, Napoleón no era bajito; 49–57 s; experimento: duración corta en el 02; sin tendencias). La tarea de las 20:00 del 02-12 se disparó el 03-12 a las 00:20. Vídeos en el chat https://claude.ai/code/session_019BG1dKo4j5z5dFcQW2MJKm; MP4 sin copiar al Mac (se desconectó). ElevenLabs: quedan ≈1.150 caracteres.

@@ -57,6 +57,9 @@ _(el agente añade aquí ideas que no use en su lote; cualquiera puede proponer)
 - El tiranosaurio vivió más cerca de ti que del estegosaurio (estegosaurio ≈150 Ma, Jurásico; T. rex ≈67 Ma; ≈80 Ma entre los dos frente a ≈66 hasta hoy; primeras flores en medio) — lote 2026-12-04-tarde 01 (pendiente de voz)
 - Una nube pesa como cien elefantes (1 km³ × 0,5 g/m³ ≈ 500.000 kg; gotitas sostenidas por el aire caliente; aire húmedo menos denso que el seco; más que un 747; lluvia al juntarse) — lote 2026-12-04-tarde 02 (pendiente de voz)
 - El robo de la Gioconda (1911: armario del Louvre, bata de trabajador, más de un día sin notarlo, pared vacía con colas, Picasso interrogado, Peruggia, baúl con doble fondo dos años, Florencia 1913; antes no era ni la más famosa de su sala) — lote 2026-12-04-tarde 03 (pendiente de voz)
+- El agua de tu vaso es más antigua que el Sol (Cleeves y Bergin, Michigan, Science 2014: el disco protoplanetario no fabrica tanta agua pesada/deuterio; 30–50 % del agua de los océanos viene de la nube helada anterior al Sol; cálculo teórico) — lote 2026-12-05-tarde 01 (pendiente de voz)
+- Los cuervos recuerdan caras (Marzluff, Universidad de Washington, 2006: máscara de cavernícola al anillarlos; los regañan casi siete años después; cuervos no atrapados y crías aprenden; el doble se une; máscara del revés) — lote 2026-12-05-tarde 02 (pendiente de voz)
+- El hormigón romano se cura solo (clastos de cal; mezcla en caliente con cal viva; grietas selladas con carbonato cálcico en dos semanas en el laboratorio; MIT, Science Advances 2023; Panteón 128, acueductos) — lote 2026-12-05-tarde 03 (pendiente de voz)
 Sistema antiguo (retirado de las redes el 2026-11-15, pero cuentan como usados):
 - Venus: el día dura más que el año (piloto)
 - Cleopatra vivió más cerca de la Luna que de las pirámides
