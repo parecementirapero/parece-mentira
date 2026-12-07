@@ -63,3 +63,4 @@ Los MP4 se tomaron de la carpeta local del Mac (`lotes/2026-12-02-tarde/`). **Oj
 
 - Comentario fijado en YouTube del 01: hecho. Pendientes: TikTok 01 (estaba en revisión de TikTok) y los del 02 y 03 al publicarse (aviso programado en este chat a las 12:05 y 18:05).
 - `publicado.json`, `estadisticas/etiquetas.json` y fichas (`ficha publicar`) con ids. Copias para subir en `PARA PUBLICAR/1202t-*` del Mac.
+- 07-12 12:05 (aviso programado): **Mac de Jorge sin conexión** (el puente no responde, dos intentos). No se pudo comprobar el 02 ni fijar comentarios (TikTok 01, YouTube y TikTok 02). Se retoma escribiendo en el chat https://claude.ai/code/session_019BG1dGcjnNYZwTaJfR7WDA con el Mac encendido y la app de Claude abierta.
