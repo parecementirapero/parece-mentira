@@ -520,5 +520,38 @@
   "portada": "centro",
   "tiktok": "7715849919583571222",
   "lote": "2026-11-29-tarde"
+ },
+ "Biqw_-JFlUU": {
+  "tema": "Ciencia",
+  "gancho": "paradoja",
+  "estructura": "experimento",
+  "experimento": "no",
+  "alcance": "universal",
+  "tendencia": "no",
+  "portada": "dato",
+  "tiktok": "7716375447474343190",
+  "lote": "2026-12-02-tarde"
+ },
+ "GK-7-Y7xv20": {
+  "tema": "Espacio",
+  "gancho": "dato",
+  "estructura": "reconstrucción",
+  "experimento": "duración corta (≈49 s)",
+  "alcance": "universal",
+  "tendencia": "no",
+  "portada": "centro",
+  "tiktok": "7716376004167486742",
+  "lote": "2026-12-02-tarde"
+ },
+ "mw4CbUlYJSU": {
+  "tema": "Histórico",
+  "gancho": "negacion",
+  "estructura": "misterio por pistas",
+  "experimento": "no",
+  "alcance": "universal",
+  "tendencia": "no",
+  "portada": "arriba",
+  "tiktok": "7716376417717587222",
+  "lote": "2026-12-02-tarde"
  }
 }

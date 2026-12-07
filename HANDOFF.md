@@ -4,6 +4,19 @@ Lo más reciente arriba. Cada entrada: fecha, quién, rama, commit, qué se hizo
 
 ---
 
+## 2026-12-07 03:05 — Jorge (con el agente) — rama `main` — lote 2026-12-02-tarde publicado
+**Qué pasó**: en el chat del lote 2026-12-05-tarde, Jorge pidió subir otro lote ya hecho con vídeo y audio. El único entero en su Mac era el 2026-12-02-tarde; se mandaron los 3 MP4 al chat y Jorge dio «ok» (uno ya, otro a las 12:00 y otro a las 18:00 del lunes 7).
+**Hecho**:
+- YouTube por API con portada: 01 público (Biqw_-JFlUU), 02 a las 12:00 (GK-7-Y7xv20), 03 a las 18:00 (mw4CbUlYJSU). Portadas reenviadas con `--solo-portada` y comprobadas en Studio (las 3 son las nuestras).
+- TikTok desde el navegador integrado: Jorge eligió los archivos de `PARA PUBLICAR/1202t-*`; texto y portada subida; mismas horas.
+- Comentario fijado en YouTube del 01. `publicado.json`, `etiquetas.json` y fichas con ids.
+
+**Hallazgo**: el SHA-256 de los MP4 del Mac no coincide con el apuntado en `estado.md` el 03-12 (las duraciones sí). Se aprobaron los archivos tal cual estaban.
+**Notas de TikTok Studio**: `cmd+a` no selecciona en la descripción; se borra el nombre del archivo con End + Retroceso. El selector de hora se maneja con `scrollIntoView` en `.TimePicker__column` y un clic en la hora.
+**Pendiente**: comentarios fijados del TikTok 01 y de YouTube/TikTok del 02 y 03 (aviso programado en este chat a las 12:05 y 18:05).
+
+---
+
 ## 2026-12-06 14:25 — Agente 20:00 (Jorge) — rama `main` — lote 2026-12-05-tarde pendiente de voz
 **Qué pasó**: la tarea de las 20:00 del 05-12 se disparó el 06-12 a las 13:59; el lote se nombra con la fecha programada.
 **Hecho**:

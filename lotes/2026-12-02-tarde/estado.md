@@ -2,7 +2,7 @@
 
 _Agente 20:00 (Jorge). La tarea de las 20:00 del 02-12 se disparó el 03-12 a las 00:20 (≈4 h 30 min tarde); se nombra con la fecha programada, como los lotes 2026-11-29-tarde y 2026-12-01-tarde. Chat: https://claude.ai/code/session_019BG1dKo4j5z5dFcQW2MJKm · correo id 1a23935645ba19a0_
 
-## Estado: **en revisión** (v1) — esperando «ok» en el chat
+## Estado: **publicado** (v1) — «ok» de Jorge el 07-12 ≈02:45 en el chat https://claude.ai/code/session_019BG1dGcjnNYZwTaJfR7WDA
 
 | # | Archivo | Duración | SHA-256 | Calidad |
 |---|---|---|---|---|
@@ -51,3 +51,15 @@ SRT y manifiestos: en `/mnt/user-data/outputs/2026-12-02-tarde/` de la sesión (
 - Algún plano «pobre» en el 01: los peces bajo el hielo y el iceberg tienen el fondo como sujeto.
 - Movimiento del primer segundo de 3,3–3,5 (por debajo del mejor vídeo, 5,5): los objetos sí se mueven desde el fotograma 0.
 - Sin avisos de lectura ni rótulos tapados por la app.
+
+
+## Publicación (07-12, Agente 20:00 (Jorge), «ok jorge hoy lunes»: uno ya, otro a las 12:00 y otro a las 18:00)
+Los MP4 se tomaron de la carpeta local del Mac (`lotes/2026-12-02-tarde/`). **Ojo**: su SHA-256 no coincide con el de la tabla de arriba (01 0fbc7063…, 02 f690a7b5…, 03 36c14563…), aunque las duraciones sí. Se mandaron al chat antes del «ok» y Jorge aprobó esos archivos.
+| # | YouTube (API, portada reenviada y comprobada en Studio) | TikTok (navegador, texto y portada subida) | Hora |
+|---|---|---|---|
+| 01 | https://youtube.com/shorts/Biqw_-JFlUU (público) | https://www.tiktok.com/@parece.mentira85/video/7716375447474343190 | ≈02:55 |
+| 02 | https://youtube.com/shorts/GK-7-Y7xv20 (programado) | https://www.tiktok.com/@parece.mentira85/video/7716376004167486742 (programado) | 12:00 |
+| 03 | https://youtube.com/shorts/mw4CbUlYJSU (programado) | https://www.tiktok.com/@parece.mentira85/video/7716376417717587222 (programado) | 18:00 |
+
+- Comentario fijado en YouTube del 01: hecho. Pendientes: TikTok 01 (estaba en revisión de TikTok) y los del 02 y 03 al publicarse (aviso programado en este chat a las 12:05 y 18:05).
+- `publicado.json`, `estadisticas/etiquetas.json` y fichas (`ficha publicar`) con ids. Copias para subir en `PARA PUBLICAR/1202t-*` del Mac.
