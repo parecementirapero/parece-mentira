@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-_Última actualización: 2026-12-08 20:05 — Jorge (con el agente) (lote 2026-12-03-tarde publicado)_
+_Última actualización: 2026-12-08 20:25 — Agente 20:00 (Jorge) (lote 2026-12-08-tarde pendiente de voz)_
 
 ## Resumen
 Arranque de cero con cuentas compartidas. Nada publicado ahora mismo. Infraestructura casi lista; falta la voz y el montaje automático.
@@ -25,6 +25,7 @@ Arranque de cero con cuentas compartidas. Nada publicado ahora mismo. Infraestru
 | Tarea programada 20:00 (Mac de Jorge) | ✅ creada; primera ejecución 2026-11-15 a las 19:52 |
 
 ## Contenido
+- Pendiente de voz: lote **2026-12-08-tarde** (la Luna está encogiendo, los ositos de agua sobrevivieron al espacio, el mecanismo de Anticitera; experimento: gancho POV en el 03). Guiones, locuciones y metadatos en `lotes/2026-12-08-tarde/`; sin arte ni render. Se retoma con «sigue» en https://claude.ai/code/session_019BG1dKZygMuME9B6Dijoxk cuando haya créditos (quedan 829).
 - Pendiente de voz: lote **2026-12-07-tarde** (el Chimborazo está más lejos del centro de la Tierra que el Everest, el baile de las abejas, el despertador humano; experimento: gancho de pregunta en el 03). Guiones, locuciones y metadatos en `lotes/2026-12-07-tarde/`; sin arte ni render. La tarea de las 20:00 del 07-12 se disparó el 08-12 a las 19:32. Se retoma con «sigue» en https://claude.ai/code/session_019BG1dHZCzUiKU5T2QJQD59 cuando haya créditos (quedan 829).
 - Pendiente de voz: lote **2026-12-05-tarde** (el agua de tu vaso es más antigua que el Sol, los cuervos recuerdan caras, el hormigón romano se cura solo; experimento: gancho de historia en el 03). Guiones, locuciones y metadatos en `lotes/2026-12-05-tarde/`; sin arte ni render. La tarea de las 20:00 del 05-12 se disparó el 06-12 a las 13:59. Se retoma con «sigue» en https://claude.ai/code/session_019BG1dGcjnNYZwTaJfR7WDA cuando haya créditos (quedan 829).
 - Pendiente de voz: lote **2026-12-04-tarde** (el T. rex vivió más cerca de ti que del estegosaurio, una nube pesa como cien elefantes, el robo de la Gioconda; experimento: gancho de reto en el 02). Guiones, locuciones y metadatos en `lotes/2026-12-04-tarde/`; sin arte ni render. La tarea de las 20:00 del 04-12 se disparó el 05-12 a las 16:51. Se retoma con «sigue» en https://claude.ai/code/session_019BG1dHXjvxm36J3fQEc8PM cuando haya créditos.

@@ -123,6 +123,9 @@ _(formato: `- tema — lote AAAA-MM-DD-manana|tarde`)_
 - Nadie sonreía en las fotos antiguas (1839 hasta un cuarto de hora; siguieron serios con segundos; convención del retrato pintado; dientes; «prunes»; cámaras sencillas de 1888) — lote 2026-11-29-tarde 01
 - El Olympus Mons (≈22 km, 2,5 veces el Everest; ≈600 km; 6 calderas de hasta 3 km; pendiente ≈5 %: la cima más allá del horizonte; punto caliente fijo sin placas) — lote 2026-11-29-tarde 02
 - Los fosfenos (presión sobre la retina → el cerebro lo lee como luz; puntos, manchas y rejillas; griegos y el fuego del ojo; Newton y el anillo; estornudo, tos, levantarse; astronautas y partículas) — lote 2026-11-29-tarde 03
+- La Luna está encogiendo (se enfría por dentro; uva y pasa; corteza frágil que se rompe en escarpes; más de 3.500 fotografiados por LRO; Apolo 17 y el Lee-Lincoln ≈80 m; ≈50 m más estrecha; 28 terremotos poco profundos del Apolo hasta 1977, hasta magnitud 5; 8 cerca de escarpes) — lote 2026-12-08-tarde 01
+- Los ositos de agua sobrevivieron al espacio (tardígrados ≤1,5 mm; FOTON-M3, septiembre de 2007, ≈270 km; secos; vacío y radiación: la mayoría vive; ultravioleta: unos pocos; huevos viables; Jönsson, Kristianstad) — lote 2026-12-08-tarde 02
+- El mecanismo de Anticitera (buceadores de esponjas, 1901; caja de zapatos; naufragio ≈60 a. C.; ruedas como monedas en 1902; 82 fragmentos; decenas de engranajes; manivela, Sol, Luna, planetas, eclipses, Juegos Olímpicos; nada igual hasta los relojes astronómicos del siglo XIV) — lote 2026-12-08-tarde 03
 
 ## Continuaciones prometidas
 

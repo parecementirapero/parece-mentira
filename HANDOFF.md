@@ -4,6 +4,23 @@ Lo más reciente arriba. Cada entrada: fecha, quién, rama, commit, qué se hizo
 
 ---
 
+## 2026-12-08 20:25 — Agente 20:00 (Jorge) — rama `main` — lote 2026-12-08-tarde pendiente de voz
+**Qué pasó**: la tarea de las 20:00 del 08-12 arrancó a su hora (19:52).
+**Hecho**:
+- Reserva (7d5caf2). El Mac de Jorge respondió.
+- Créditos de ElevenLabs por la API: **siguen quedando 829** (starter, 39.171 de 40.000). El lote necesita ≈2.425 → **pendiente de voz**, sin gastar nada ni usar otra voz.
+- Sin archivo de tendencias del 08 (el último es del 28-11).
+- 3 temas verificados (2 o más fuentes por dato): la Luna está encogiendo, los ositos de agua sobrevivieron al espacio, el mecanismo de Anticitera. Experimento: gancho POV en el 03.
+- Guiones (`motor.guion` sin ❌), locuciones, metadatos (títulos, textos, comentario, etiquetas), `estado.md` e `IDEAS.md` → «Usados».
+- Correo de aviso con [AVISO] (id 1a25707e0b986378).
+
+**No hecho**: arte, render, portadas y fichas (dependen de la voz); datos de Studio (§1.8) y comentarios (§8b).
+**Pruebas**: `motor.guion` ×3. No se tocó `motor/`.
+**Pendiente**: decidir Nico/Jorge si se amplía ElevenLabs o se espera al 15-12. Ya hay siete lotes «pendiente de voz».
+**Siguiente paso**: con créditos, escribir «sigue» en https://claude.ai/code/session_019BG1dKZygMuME9B6Dijoxk → voz → `ilus_1208t.py` + `gen_NN.py` → render → calidad → portadas → chat → «ok».
+
+---
+
 ## 2026-12-08 20:05 — Jorge (con el agente) — rama `main` — lote 2026-12-03-tarde publicado
 **Qué pasó**: en el chat del lote 2026-12-07-tarde, Jorge pidió seguir con la subida que había empezado en otro chat («el del 12/3»). En YouTube ya estaban los tres; faltaba TikTok.
 **Hecho**:
