@@ -53,3 +53,8 @@ SRT y manifiestos: en `/mnt/user-data/outputs/2026-12-03-tarde/` de la sesión.
 - 02: planos «casi iguales» de 5,8 a 9 s: es la fila de frutas que se va llenando (uva, tomate, kiwi, berenjena), un plano por fruta nombrada.
 - 02/03: «mismo encuadre» en tramos donde cambia el objeto pero no la escala (plátano → rodaja → rodaja salvaje; taller).
 - Efectos que suenan como la voz en 5–7 momentos: el motor los atenúa bajo la voz al mezclar.
+
+## Publicación (2026-12-08, «ok» de Jorge)
+- YouTube (subido desde otro chat, comprobado en Studio desde https://claude.ai/code/session_019BG1dHZCzUiKU5T2QJQD59): 01 público `Hg4UnU3XHqw`; 02 programado a las 20:15 `elPWIuYfE4o`; 03 programado a las 21:15 `QSqn7IgnkH4`. Portadas de YouTube sin comprobar en Studio (AGENTE §8.3: reenviar con `--solo-portada` si sale un fotograma).
+- TikTok (navegador integrado del Mac de Jorge, Jorge eligió los archivos de `PARA PUBLICAR/1203t-*`; texto de `metadatos.json` y portada subida): 01 publicado a las 19:41 (7717005271880437014); 02 programado a las 20:15 (7717005613397593347); 03 programado a las 21:15 (7717006027303963926).
+- Pendiente: comentarios fijados (YouTube y TikTok) y portadas de YouTube en Studio.

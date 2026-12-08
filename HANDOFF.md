@@ -4,6 +4,18 @@ Lo más reciente arriba. Cada entrada: fecha, quién, rama, commit, qué se hizo
 
 ---
 
+## 2026-12-08 20:05 — Jorge (con el agente) — rama `main` — lote 2026-12-03-tarde publicado
+**Qué pasó**: en el chat del lote 2026-12-07-tarde, Jorge pidió seguir con la subida que había empezado en otro chat («el del 12/3»). En YouTube ya estaban los tres; faltaba TikTok.
+**Hecho**:
+- Comprobado en Studio: YouTube 01 público (Hg4UnU3XHqw), 02 a las 20:15 (elPWIuYfE4o), 03 a las 21:15 (QSqn7IgnkH4).
+- TikTok desde el navegador integrado del Mac de Jorge: Jorge eligió `PARA PUBLICAR/1203t-*` (vídeo y portada); texto de `metadatos.json`; 01 ya (7717005271880437014), 02 a las 20:15 (7717005613397593347), 03 a las 21:15 (7717006027303963926).
+- `publicado.json`, `etiquetas.json`, `estado.md`.
+
+**Notas de TikTok Studio**: con el panel estrecho el botón «Save» de la portada queda fuera de la vista: `resize_window` 1280×900. En el 03 los hashtags no entraron a la primera; se añadieron con cmd+End antes de programar (comprobar el texto con `innerText` antes de publicar).
+**Pendiente**: comentarios fijados (YouTube y TikTok) y comprobar portadas de YouTube en Studio.
+
+---
+
 ## 2026-12-08 19:55 — Agente 20:00 (Jorge) — rama `main` — lote 2026-12-07-tarde pendiente de voz
 **Qué pasó**: la tarea de las 20:00 del 07-12 se disparó el 08-12 a las 19:32; el lote se nombra con la fecha programada.
 **Hecho**:

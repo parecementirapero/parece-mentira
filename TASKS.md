@@ -13,12 +13,12 @@ Regla: si una tarea está en curso por la otra persona, no se toca.
 - [ ] Voz nueva «Narrador PM - Curiosidades v2» con Voice Design (prompt de documental de misterio de Nico; motivo: la v1 suena robótica/plana, nasal y con mal ritmo) — Nico — 2026-11-16 09:58 — falta generarla en ElevenLabs y pasar el voice_id
 
 ## Pendiente
+- [ ] Comentarios fijados del lote 2026-12-03-tarde (YouTube y TikTok; textos en `metadatos.json` → `comentario`) y comprobar en Studio las portadas de YouTube (`--solo-portada` si sale un fotograma) — Jorge
 - [ ] Comentarios fijados del lote 2026-12-02-tarde: TikTok 01, YouTube y TikTok 02 y 03 (YouTube 01 ya fijado). Textos en `metadatos.json` → `comentario`. A las 12:05 y a las 18:05 el Mac de Jorge estaba sin conexión; se retoma con «sigue» en https://claude.ai/code/session_019BG1dGcjnNYZwTaJfR7WDA — Jorge
 - [ ] Comentarios fijados del lote 2026-11-29-tarde (YouTube y TikTok) — Jorge
 - [ ] Revisar en Studio las portadas de YouTube de los lotes publicados antes del 03-12 (el script decía «puesta» pero pudo quedarse un fotograma) y reenviarlas con `--solo-portada` — Nico/Jorge
 - [ ] Comentarios fijados del lote 2026-11-28-tarde (YouTube y TikTok; texto en `metadatos.json` → `comentario`) — Jorge
 - [ ] **ElevenLabs: quedan 829 caracteres hasta el 15-12** (API, 05-12 16:55 y 06-12 14:00; ya hay seis lotes pendientes de voz; 08-12 19:35: siguen 829; antes se apuntaron ≈377): los próximos turnos saldrán «pendiente de voz». Decidir: ampliar plan o esperar a la renovación — Nico/Jorge
-- [ ] Copiar al Mac de Jorge los MP4, portadas, SRT y manifiestos del lote 2026-12-03-tarde (file_uuid en su `estado.md`; el Mac se desconectó) — al dar el «ok»
 - [ ] Comentarios fijados del lote 2026-11-27-tarde (YouTube y TikTok; texto en `metadatos.json` → `comentario`) — Jorge
 - [ ] TikTok 7710939317861944598 («Tu sangre viene de estrellas», lote 2026-11-22-manana) publicado sin texto: sale el nombre del archivo. Ponerle el texto de `metadatos.json` → `tiktok.texto` (Editar en TikTok Studio) — Nico/Jorge
 - [ ] **Lote 2026-11-22-manana — rematar la publicación** (Mac de Nico desconectado desde ≈13:00): comprobar que los 3 Shorts programados (13:00/14:00/15:00) son públicos, fijar los 3 comentarios, subir el 02 a TikTok y comentarios de TikTok. Detalle en `lotes/2026-11-22-manana/estado.md` → «Publicación». Se retoma en https://claude.ai/code/session_019BG1dJXULpjXQekLYXshSe — Agente 08:00 (Nico) — 2026-11-22 15:06
@@ -73,7 +73,7 @@ Regla: si una tarea está en curso por la otra persona, no se toca.
 - [ ] Decidir si se limpian los títulos de los vídeos antiguos (ahora privados)
 
 ## Hecho
-- [x] Lote 2026-12-03-tarde — Agente 20:00 (Jorge) — 2026-12-03 21:35 — **en revisión** (v1: llueve vidrio de lado, la fresa no es una baya, el impuesto sobre el pis; experimento: gancho de orden en el 03). Vídeos en el chat https://claude.ai/code/session_019BG1dJsqSUXUn9kWnxFn2L; MP4 sin copiar al Mac
+- [x] Lote 2026-12-03-tarde — Agente 20:00 (Jorge) — 2026-12-03 21:35 — **publicado 08-12** (YouTube y TikTok: 01 ≈19:40, 02 20:15, 03 21:15) — antes en revisión (v1: llueve vidrio de lado, la fresa no es una baya, el impuesto sobre el pis; experimento: gancho de orden en el 03). Vídeos en el chat https://claude.ai/code/session_019BG1dJsqSUXUn9kWnxFn2L; MP4 sin copiar al Mac
 - [x] Lote 2026-12-02-tarde — Agente 20:00 (Jorge) — 2026-12-03 01:15 — **en revisión** (v1: hielo, Neptuno, Napoleón). Vídeos en el chat https://claude.ai/code/session_019BG1dKo4j5z5dFcQW2MJKm; MP4 sin copiar al Mac (file_uuid en `lotes/2026-12-02-tarde/estado.md`)
 - [x] Lote 2026-12-01-tarde — Agente 20:00 (Jorge) — 2026-12-02 14:05 — **en revisión** (v1: la Luna sonó como campana, el hipo de 68 años, las cataratas del Iguazú; experimento: gancho de pregunta en el 03). «ok» en https://claude.ai/code/session_019BG1dKPAZKX64NJH3cp3nf. MP4 sin copiar al Mac (se desconectó): copiar al dar el «ok». La tarea se disparó ≈17 h tarde
 - [x] Lote 2026-11-29-tarde — Agente 20:00 (Jorge) — 2026-11-30 17:35 — **en revisión** (v1: nadie sonreía en las fotos antiguas, el Olympus Mons, los fosfenos; experimento: duración corta en el 03). «ok» en https://claude.ai/code/session_019BG1dHvwhLiWDy2KBkMVz6. MP4 ya en el Mac. La tarea se disparó ≈21 h tarde

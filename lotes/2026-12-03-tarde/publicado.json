@@ -1,0 +1,50 @@
+{
+ "01": {
+  "youtube": {
+   "id": "Hg4UnU3XHqw",
+   "url": "https://youtube.com/shorts/Hg4UnU3XHqw",
+   "estado": "public",
+   "publicaEn": "2026-12-08 ≈19:35 (Madrid; subido desde otro chat)",
+   "portada": "sin comprobar en este chat (subido desde otro chat)"
+  },
+  "tiktok": {
+   "id": "7717005271880437014",
+   "url": "https://www.tiktok.com/@parece.mentira85/video/7717005271880437014",
+   "publicaEn": "2026-12-08T19:41+01:00",
+   "portada": "subida (portada.jpg)",
+   "texto": "metadatos tiktok.texto"
+  }
+ },
+ "02": {
+  "youtube": {
+   "id": "elPWIuYfE4o",
+   "url": "https://youtube.com/shorts/elPWIuYfE4o",
+   "estado": "programado",
+   "publicaEn": "2026-12-08T20:15+01:00",
+   "portada": "sin comprobar en este chat (subido desde otro chat)"
+  },
+  "tiktok": {
+   "id": "7717005613397593347",
+   "url": "https://www.tiktok.com/@parece.mentira85/video/7717005613397593347",
+   "publicaEn": "2026-12-08T20:15+01:00",
+   "portada": "subida (portada.jpg)",
+   "texto": "metadatos tiktok.texto"
+  }
+ },
+ "03": {
+  "youtube": {
+   "id": "QSqn7IgnkH4",
+   "url": "https://youtube.com/shorts/QSqn7IgnkH4",
+   "estado": "programado",
+   "publicaEn": "2026-12-08T21:15+01:00",
+   "portada": "sin comprobar en este chat (subido desde otro chat)"
+  },
+  "tiktok": {
+   "id": "7717006027303963926",
+   "url": "https://www.tiktok.com/@parece.mentira85/video/7717006027303963926",
+   "publicaEn": "2026-12-08T21:15+01:00",
+   "portada": "subida (portada.jpg)",
+   "texto": "metadatos tiktok.texto"
+  }
+ }
+}
