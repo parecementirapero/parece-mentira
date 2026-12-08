@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-_Última actualización: 2026-12-07 03:05 — Agente 20:00 (Jorge) (lote 2026-12-02-tarde publicado)_
+_Última actualización: 2026-12-08 19:55 — Agente 20:00 (Jorge) (lote 2026-12-07-tarde pendiente de voz)_
 
 ## Resumen
 Arranque de cero con cuentas compartidas. Nada publicado ahora mismo. Infraestructura casi lista; falta la voz y el montaje automático.
@@ -13,7 +13,7 @@ Arranque de cero con cuentas compartidas. Nada publicado ahora mismo. Infraestru
 | GitHub (`parecementirapero/parece-mentira`) | ✅ conectado |
 | YouTube / Instagram / TikTok / ElevenLabs — ordenador de Jorge | ✅ sesión iniciada en el navegador integrado |
 | YouTube / Instagram / TikTok / ElevenLabs — ordenador de Nico | ✅ sesión iniciada en el navegador integrado (2026-11-15) |
-| ElevenLabs | ⛔ (quedan 829 caracteres el 05-12, según la API: no llega para otro lote, que necesita ≈2.400; se renuevan el 15-12) voz «Archivo Oculto — Narración (clon)» (`op8soO9fvP07F3mjbJuB`, `eleven_v4`, 0.5/0.75), clave API en el Mac de Jorge («Parece Mentira») y en el de Nico («Parece Mentira - Nico»), prueba OK en los dos |
+| ElevenLabs | ⛔ (quedan 829 caracteres el 05-12 y siguen el 08-12, según la API: no llega para otro lote, que necesita ≈2.400; se renuevan el 15-12) voz «Archivo Oculto — Narración (clon)» (`op8soO9fvP07F3mjbJuB`, `eleven_v4`, 0.5/0.75), clave API en el Mac de Jorge («Parece Mentira») y en el de Nico («Parece Mentira - Nico»), prueba OK en los dos |
 | Carpeta local de trabajo | ✅ Nico: `/Users/nico/Documents/Parece Mentira` (referencias en `Documents/Codex/Parece Mentira/referencias`) · ✅ Jorge: `/Users/jorgegomez/Documents/Parece Mentira` |
 | Web de estadísticas (`estadisticas/`) — YouTube, TikTok e Instagram | 🟢 YouTube y TikTok conectados: se actualiza solo cada mañana (GitHub Actions) y la página «Parece Mentira · Estadísticas» de Claude se republica a las 9:14. Navegación suave y audiencia de YouTube (edad, países, dispositivos, fuentes) con gráficas. Conclusiones automáticas diarias (`estadisticas/datos/aprendizajes.md`) que el agente de lotes usa para decidir. 🟡 Falta Instagram |
 | Estudio de audiencia y rendimiento (`estadisticas/estudio/`) | 🟢 en marcha desde 2026-11-17: cada mañana, tras las estadísticas, se generan `estadisticas/datos/estudio.md` (qué se sabe y con qué nivel: pista / indicio / regla), `autopsias.md` y `mediciones.json` (24 h, 48 h, 7 d, 28 d); los lunes, informe semanal. 10 vídeos con ficha (todas retrospectivas). 🟡 Hoy solo 3 vídeos tienen lectura con 24 h o más: **nada pasa de «pista»**. 🟡 Audiencia por vídeo y comentarios: código listo, sin probar contra la API real. Pendiente de Nico y Jorge: público objetivo, primer experimento, confirmar la ficha en AGENTE |
@@ -25,6 +25,7 @@ Arranque de cero con cuentas compartidas. Nada publicado ahora mismo. Infraestru
 | Tarea programada 20:00 (Mac de Jorge) | ✅ creada; primera ejecución 2026-11-15 a las 19:52 |
 
 ## Contenido
+- Pendiente de voz: lote **2026-12-07-tarde** (el Chimborazo está más lejos del centro de la Tierra que el Everest, el baile de las abejas, el despertador humano; experimento: gancho de pregunta en el 03). Guiones, locuciones y metadatos en `lotes/2026-12-07-tarde/`; sin arte ni render. La tarea de las 20:00 del 07-12 se disparó el 08-12 a las 19:32. Se retoma con «sigue» en https://claude.ai/code/session_019BG1dHZCzUiKU5T2QJQD59 cuando haya créditos (quedan 829).
 - Pendiente de voz: lote **2026-12-05-tarde** (el agua de tu vaso es más antigua que el Sol, los cuervos recuerdan caras, el hormigón romano se cura solo; experimento: gancho de historia en el 03). Guiones, locuciones y metadatos en `lotes/2026-12-05-tarde/`; sin arte ni render. La tarea de las 20:00 del 05-12 se disparó el 06-12 a las 13:59. Se retoma con «sigue» en https://claude.ai/code/session_019BG1dGcjnNYZwTaJfR7WDA cuando haya créditos (quedan 829).
 - Pendiente de voz: lote **2026-12-04-tarde** (el T. rex vivió más cerca de ti que del estegosaurio, una nube pesa como cien elefantes, el robo de la Gioconda; experimento: gancho de reto en el 02). Guiones, locuciones y metadatos en `lotes/2026-12-04-tarde/`; sin arte ni render. La tarea de las 20:00 del 04-12 se disparó el 05-12 a las 16:51. Se retoma con «sigue» en https://claude.ai/code/session_019BG1dHXjvxm36J3fQEc8PM cuando haya créditos.
 - En revisión: lote **2026-12-03-tarde** v1 (llueve vidrio de lado, la fresa no es una baya, el impuesto sobre el pis de Vespasiano; 48–54 s; experimento: gancho de orden en el 03; sin tendencias). Vídeos en el chat https://claude.ai/code/session_019BG1dJsqSUXUn9kWnxFn2L; MP4 sin copiar al Mac (se desconectó). ElevenLabs: quedan ≈377 caracteres.

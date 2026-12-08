@@ -4,6 +4,23 @@ Lo más reciente arriba. Cada entrada: fecha, quién, rama, commit, qué se hizo
 
 ---
 
+## 2026-12-08 19:55 — Agente 20:00 (Jorge) — rama `main` — lote 2026-12-07-tarde pendiente de voz
+**Qué pasó**: la tarea de las 20:00 del 07-12 se disparó el 08-12 a las 19:32; el lote se nombra con la fecha programada.
+**Hecho**:
+- Reserva (de658cf). El Mac de Jorge respondió.
+- Créditos de ElevenLabs por la API: **siguen quedando 829** (starter, 39.171 de 40.000). El lote necesita ≈2.400 → **pendiente de voz**, sin gastar nada ni usar otra voz.
+- Sin archivo de tendencias del 07 ni del 08.
+- 3 temas verificados (2 o más fuentes por dato): el Chimborazo más lejos del centro de la Tierra que el Everest, el baile de las abejas, el despertador humano (knocker-up). Experimento: gancho de pregunta en el 03.
+- Guiones (`motor.guion` sin ❌), locuciones, metadatos (títulos, textos, comentario, etiquetas), `estado.md` e `IDEAS.md` → «Usados».
+- Correo de aviso con [AVISO] (id 1a256f0e22dafe30).
+
+**No hecho**: arte, render, portadas y fichas (dependen de la voz); datos de Studio (§1.8) y comentarios (§8b).
+**Pruebas**: `motor.guion` ×3. No se tocó `motor/`.
+**Pendiente**: decidir Nico/Jorge si se amplía ElevenLabs o se espera al 15-12. Ya hay seis lotes «pendiente de voz».
+**Siguiente paso**: con créditos, escribir «sigue» en https://claude.ai/code/session_019BG1dHZCzUiKU5T2QJQD59 → voz → `ilus_1207t.py` + `gen_NN.py` → render → calidad → portadas → chat → «ok».
+
+---
+
 ## 2026-12-07 03:05 — Jorge (con el agente) — rama `main` — lote 2026-12-02-tarde publicado
 **Qué pasó**: en el chat del lote 2026-12-05-tarde, Jorge pidió subir otro lote ya hecho con vídeo y audio. El único entero en su Mac era el 2026-12-02-tarde; se mandaron los 3 MP4 al chat y Jorge dio «ok» (uno ya, otro a las 12:00 y otro a las 18:00 del lunes 7).
 **Hecho**:

@@ -60,6 +60,9 @@ _(el agente añade aquí ideas que no use en su lote; cualquiera puede proponer)
 - El agua de tu vaso es más antigua que el Sol (Cleeves y Bergin, Michigan, Science 2014: el disco protoplanetario no fabrica tanta agua pesada/deuterio; 30–50 % del agua de los océanos viene de la nube helada anterior al Sol; cálculo teórico) — lote 2026-12-05-tarde 01 (pendiente de voz)
 - Los cuervos recuerdan caras (Marzluff, Universidad de Washington, 2006: máscara de cavernícola al anillarlos; los regañan casi siete años después; cuervos no atrapados y crías aprenden; el doble se une; máscara del revés) — lote 2026-12-05-tarde 02 (pendiente de voz)
 - El hormigón romano se cura solo (clastos de cal; mezcla en caliente con cal viva; grietas selladas con carbonato cálcico en dos semanas en el laboratorio; MIT, Science Advances 2023; Panteón 128, acueductos) — lote 2026-12-05-tarde 03 (pendiente de voz)
+- El Chimborazo, la cumbre más lejana del centro de la Tierra (≈6.270 m frente a 8.848 m del Everest; la Tierra se ensancha por el ecuador al girar; un grado al sur del ecuador; ≈2 km más lejos del centro que el Everest) — lote 2026-12-07-tarde 01 (pendiente de voz)
+- El baile de las abejas (danza del meneo en el panal vertical; ángulo respecto a la vertical = ángulo respecto al Sol, ejemplo de 75°; duración ≈1 s por km; corrigen con el Sol; Karl von Frisch, Nobel 1973) — lote 2026-12-07-tarde 02 (pendiente de voz)
+- El despertador humano / knocker-up (Revolución Industrial en Gran Bretaña e Irlanda; despertadores caros y poco fiables; palo largo de bambú; unos peniques a la semana; Mary Smith, este de Londres, guisantes secos con un tubo, seis peniques; hasta los años 70 en algunos rincones) — lote 2026-12-07-tarde 03 (pendiente de voz)
 Sistema antiguo (retirado de las redes el 2026-11-15, pero cuentan como usados):
 - Venus: el día dura más que el año (piloto)
 - Cleopatra vivió más cerca de la Luna que de las pirámides
