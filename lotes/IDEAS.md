@@ -20,18 +20,6 @@ _(el agente añade aquí ideas que no use en su lote; cualquiera puede proponer)
 ### Candidatos nuevos con objeto claro para el fotograma 0 (AGENTE §2). **Sin verificar: cada dato necesita sus dos fuentes antes de usarse**
 - ~~La miel encontrada en tumbas egipcias seguía siendo comestible~~ — **descartado 2026-11-17 (Agente 08:00, Nico): es un mito sin fuente primaria** (ver `lotes/2026-11-17-manana/guiones.md`)
 
-## Reservados para los bancos 2026-12-09-d … m (30 vídeos listos para voz; pedido por Jorge el 09-12). NO usar en otros lotes
-- d: el hexágono de Saturno · el ajolote que regenera sus patas · el manuscrito Voynich
-- e: la Voyager 1, lo más lejano que hemos construido · las agujetas no son ácido láctico · la guerra de los emús (Australia, 1932)
-- f: el eclipse perfecto (el Sol 400 veces más grande y 400 veces más lejos) · el corazón del colibrí · el triángulo de las Bermudas no es más peligroso
-- g: Valles Marineris, el cañón de Marte · por qué algunos estornudan al mirar el sol · las líneas de Nazca
-- h: la basura que dejamos en la Luna · la tortuga que respira por la cola · la señal Wow! (1977)
-- i: polvo de estrellas que cae a la Tierra · ni los gemelos idénticos comparten huellas · Stonehenge y sus piedras de Gales
-- j: en Titán llueve metano · los miles de dientes del caracol · el sonido Bloop
-- k: el microondas nació de una chocolatina derretida · el ornitorrinco brilla con luz ultravioleta · el primer selfie (1839)
-- l: por qué explotan las palomitas · los elefantes no pueden saltar · el Mary Celeste
-- m: el kétchup se vendía como medicina · el chicle no se queda siete años en el estómago · la Sagrada Familia y sus obras
-
 ## Usados
 - La Luna sonó como una campana (Apolo 12, 20-11-1969: etapa de ascenso del LM estrellada a ≈6.000 km/h a ≈70 km del sismómetro; vibró casi una hora; Ewing y la campana de iglesia; Luna seca y corteza fracturada; S-IVB del Apolo 13, más de 3 h) — lote 2026-12-01-tarde 01
 - El hipo (Charles Osborne 1922–1990, cerdo, 20–40 por minuto, más de 400 millones, dos bodas y ocho hijos; diafragma y cierre de la glotis; hipo fetal desde la semana ≈10; hipótesis de las branquias y del «eructo» del lactante; sin remedio probado) — lote 2026-12-01-tarde 02
@@ -146,6 +134,36 @@ _(formato: `- tema — lote AAAA-MM-DD-manana|tarde`)_
 - El Sol adelgaza ≈4 millones de toneladas por segundo (≈600 millones de t de hidrógeno a helio, ≈0,7 %; E = mc²; ≈ lo que pesa Saturno en su vida; le quedan ≈5.000 millones de años) — lote 2026-12-09-banco-b 03
 - Tienes más o menos tantas bacterias como células (Sender, Fuchs y Milo 2016: ≈38 frente a ≈30 millones de millones; el «diez a uno» de 1972; casi todas en el colon; ≈200 g) — lote 2026-12-09-banco-c 01
 - Por qué se te duerme el pie (presión sobre el nervio y los vasos; parestesia; se pasa en unos minutos) — lote 2026-12-09-banco-c 02
+- El hexágono del polo norte de Saturno (lados ≈ la Tierra; Voyager 1980–81, Cassini; corriente de más de 300 km/h; tanque de Oxford 2010) — lote 2026-12-09-banco-d 01
+- El ajolote se regenera (patas, cola, partes del corazón, la médula y el cerebro; Xochimilco y Chalco) — lote 2026-12-09-banco-d 02
+- El manuscrito Voynich (más de 200 páginas; carbono 14 de 1404–1438; Voynich 1912; Yale) — lote 2026-12-09-banco-d 03
+- La Voyager 1 (1977; un día luz en noviembre de 2026; espacio interestelar en 2012; sin datos desde el 14-11-2026, revisar antes de publicar) — lote 2026-12-09-banco-e 01
+- El dolor muscular de días después no es ácido láctico (24–72 h; microrroturas e inflamación; agujetas) — lote 2026-12-09-banco-e 02
+- La guerra de los emús (Australia Occidental, 1932; ganaron los emús) — lote 2026-12-09-banco-e 03
+- El eclipse perfecto (400 veces más grande y 400 veces más lejos; anillo de fuego; la Luna se aleja) — lote 2026-12-09-banco-f 01
+- El corazón del colibrí (≈1.200 latidos por minuto; letargo nocturno; 3,26 °C) — lote 2026-12-09-banco-f 02
+- El triángulo de las Bermudas no es más peligroso (NOAA, guardacostas, aseguradoras; artículo de 1964) — lote 2026-12-09-banco-f 03
+- Valles Marineris (≈4.000 km, más de 7 km de hondo; Tharsis; Mariner 9) — lote 2026-12-09-banco-g 01
+- El reflejo fótico del estornudo (hasta 1 de cada 3; Aristóteles y Bacon; hereditario) — lote 2026-12-09-banco-g 02
+- Las líneas de Nazca (≈2.000 años; 2024: 303 figuras nuevas con IA) — lote 2026-12-09-banco-g 03
+- La basura que dejamos en la Luna (96 bolsas de residuos, 3 coches lunares, pelotas de golf, foto familiar; ≈180 t) — lote 2026-12-09-banco-h 01
+- La tortuga del río Fitzroy respira por la cloaca (hasta 70 % del oxígeno; más de 10 h sin subir) — lote 2026-12-09-banco-h 02
+- La señal Wow! (15-08-1977, Big Ear, 72 s, 1.420 MHz; nunca se repitió; hipótesis de 2024) — lote 2026-12-09-banco-h 03
+- Polvo del espacio que cae a la Tierra (≈5.200 t al año; Rojas et al. 2021; canalones de tejados) — lote 2026-12-09-banco-i 01
+- Ni los gemelos idénticos tienen las mismas huellas (semanas 13–19; Cell 2023) — lote 2026-12-09-banco-i 02
+- La piedra del altar de Stonehenge vino de Escocia (Nature 2024; más de 700 km; piedras azules de Gales) — lote 2026-12-09-banco-i 03
+- En Titán llueve metano (−180 °C; Huygens 2005; mares de más de 400.000 km²) — lote 2026-12-09-banco-j 01
+- El caracol tiene miles de dientes (rádula; dientes de lapa, el material biológico más resistente, Portsmouth 2015) — lote 2026-12-09-banco-j 02
+- El sonido Bloop (1997, NOAA; más de 5.000 km; icebergs rompiéndose) — lote 2026-12-09-banco-j 03
+- El microondas nació de una chocolatina derretida (Percy Spencer, magnetrón, 1945) — lote 2026-12-09-banco-k 01
+- El ornitorrinco brilla con luz ultravioleta (estudio de 2020; otros mamíferos en 2023) — lote 2026-12-09-banco-k 02
+- El primer selfie de la historia (Robert Cornelius, Filadelfia, octubre de 1839) — lote 2026-12-09-banco-k 03
+- Por qué explotan las palomitas (≈180 °C; estudio de 2015 a 2.900 imágenes/s; pochoclo, canchita) — lote 2026-12-09-banco-l 01
+- Los elefantes no pueden saltar (siempre una pata en el suelo; huesos en columna) — lote 2026-12-09-banco-l 02
+- El Mary Celeste (diciembre de 1872; faltaba el bote; ≈1.700 barriles) — lote 2026-12-09-banco-l 03
+- El kétchup se vendía como medicina (hacia 1834, John Cook Bennett, píldoras de tomate) — lote 2026-12-09-banco-m 01
+- El chicle no se queda siete años en el estómago (sale en días; caso de Pediatrics de 1998) — lote 2026-12-09-banco-m 02
+- La Sagrada Familia aún no está terminada (1882; torre de Jesucristo 172,5 m en 2026; faltan 4 torres y la fachada de la Gloria) — lote 2026-12-09-banco-m 03
 
 ## Continuaciones prometidas
 

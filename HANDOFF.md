@@ -4,6 +4,20 @@ Lo más reciente arriba. Cada entrada: fecha, quién, rama, commit, qué se hizo
 
 ---
 
+## 2026-12-09 20:45 — Jorge (con el agente) — rama `main` — banco de 50 vídeos listos para voz
+**Qué pasó**: Jorge pidió 20 vídeos preparados para cuando se renueve ElevenLabs («solo tengamos que poner la voz y subirlos») y luego lo amplió a 50.
+**Hecho**:
+- 12 vídeos de los lotes 2026-12-04/05/07/08-tarde (ya tenían guion): arte con el estilo del vídeo largo (`ilus_12NNt.py`), `comun_*.py`, `gen_NN.py`, `bloques.json` para `voz.py`, hojas provisionales en `hojas/`, `calidad-NN-provisional.md`, `estado.md` → «listo para voz».
+- 38 temas nuevos verificados (≥ 2 fuentes) en `lotes/2026-12-09-banco-a…m` con lo mismo más guiones, locuciones, metadatos (con `portada`) y matices. `IDEAS.md` → «Usados» actualizado.
+- Índice con los 50, caracteres y nota provisional: `lotes/BANCO.md`.
+
+**Pruebas**: `motor.guion` sin ❌ en todos; `motor.calidad` provisional sin ❌ (91–100); hojas de fotogramas miradas por lote. No se tocó `motor/`. No se renderizó ningún MP4 (sin voz).
+**Avisos**: Voyager 1 sin datos desde el 14-11-2026 (banco-e 01): revisar antes de la voz. Sagrada Familia (banco-m 03): revisar fecha de fin. banco-f, banco-j y banco-m cargan piezas de `ilus_1209a.py` por ruta. Los ⚠ de ritmo/fondos se recalculan con la voz real.
+**Pendiente**: decidir orden de publicación y si se amplía ElevenLabs (los 50 gastan ≈39.400 de los 40.000 caracteres del mes).
+**Siguiente paso**: el 15-12 (o con créditos), por lote: voz → gen con voz → mirar hoja → render → calidad → portadas → chat → «ok».
+
+---
+
 ## 2026-12-09 18:25 — Jorge (con el agente) — rama `main` — lote 2026-11-20-manana v2 rehecho y publicado
 **Qué pasó**: en el chat del turno de las 20:00 del 08-12, Jorge pidió subir el lote 2026-11-20-manana (nunca publicado). Antes pidió dejarlo «como los hemos hecho últimamente».
 **Hecho**:
