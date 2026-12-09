@@ -35,7 +35,12 @@
    "alcance": "universal",
    "tendencia": "no"
   },
-  "locucion": "Nunca se vieron. Les separan ochenta millones de años. Más que a ti del tiranosaurio. ¿Cómo puede ser? Salen juntos en las películas, pero no vivieron a la vez. El estegosaurio caminaba por Norteamérica hace unos ciento cincuenta millones de años, en el Jurásico. El tiranosaurio no apareció hasta hace unos sesenta y siete millones, casi al final del Cretácico. ¿Y entre el tiranosaurio y tú? Unos sesenta y seis. Cuando él nació, el estegosaurio llevaba muchísimo tiempo extinguido. La era de los dinosaurios duró tanto que, entre uno y otro, dio tiempo a que salieran las primeras flores. Así que, si ves una película con los dos peleando, piensa en esto. Es como juntar a un caballero medieval con un astronauta, pero mucho peor. ¿Con qué dinosaurio te quedas?"
+  "locucion": "Nunca se vieron. Les separan ochenta millones de años. Más que a ti del tiranosaurio. ¿Cómo puede ser? Salen juntos en las películas, pero no vivieron a la vez. El estegosaurio caminaba por Norteamérica hace unos ciento cincuenta millones de años, en el Jurásico. El tiranosaurio no apareció hasta hace unos sesenta y siete millones, casi al final del Cretácico. ¿Y entre el tiranosaurio y tú? Unos sesenta y seis. Cuando él nació, el estegosaurio llevaba muchísimo tiempo extinguido. La era de los dinosaurios duró tanto que, entre uno y otro, dio tiempo a que salieran las primeras flores. Así que, si ves una película con los dos peleando, piensa en esto. Es como juntar a un caballero medieval con un astronauta, pero mucho peor. ¿Con qué dinosaurio te quedas?",
+  "portada": {
+   "texto": "Nunca se vieron",
+   "clave": "vieron",
+   "estado": "propuesta (sin generar: falta la voz)"
+  }
  },
  "02": {
   "archivo": "02-nube-cien-elefantes_v1.mp4",
@@ -73,7 +78,12 @@
    "alcance": "universal",
    "tendencia": "no"
   },
-  "locucion": "Adivina cuánto pesa esto. Una nube pesa como cien elefantes. Una nube normal, de esas de algodón, pesa unos quinientos mil kilos. ¿Cómo se calcula? Una nube de un kilómetro de ancho, de alto y de fondo tiene mil millones de metros cúbicos. Y en cada metro cúbico hay solo medio gramo de agua, en gotitas diminutas. Medio gramo por mil millones da quinientas toneladas. Entonces, ¿por qué no se cae? Porque esas gotitas son tan pequeñas que el aire caliente que sube desde el suelo las sostiene. ¿Y qué más? El aire húmedo de la nube pesa menos que el aire seco que tiene debajo: flota sobre él, como el aceite sobre el agua. Pesa más que un avión gigante cargado, pero repartida en un kilómetro. Solo cuando las gotitas se juntan y engordan, caen: es la lluvia. ¿Lo habrías adivinado?"
+  "locucion": "Adivina cuánto pesa esto. Una nube pesa como cien elefantes. Una nube normal, de esas de algodón, pesa unos quinientos mil kilos. ¿Cómo se calcula? Una nube de un kilómetro de ancho, de alto y de fondo tiene mil millones de metros cúbicos. Y en cada metro cúbico hay solo medio gramo de agua, en gotitas diminutas. Medio gramo por mil millones da quinientas toneladas. Entonces, ¿por qué no se cae? Porque esas gotitas son tan pequeñas que el aire caliente que sube desde el suelo las sostiene. ¿Y qué más? El aire húmedo de la nube pesa menos que el aire seco que tiene debajo: flota sobre él, como el aceite sobre el agua. Pesa más que un avión gigante cargado, pero repartida en un kilómetro. Solo cuando las gotitas se juntan y engordan, caen: es la lluvia. ¿Lo habrías adivinado?",
+  "portada": {
+   "texto": "Pesa 100 elefantes",
+   "clave": "elefantes",
+   "estado": "propuesta (sin generar: falta la voz)"
+  }
  },
  "03": {
   "archivo": "03-gioconda-robada_v1.mp4",
@@ -111,6 +121,11 @@
    "alcance": "universal",
    "tendencia": "no"
   },
-  "locucion": "Nadie miraba este cuadro. Hasta que lo robaron. Antes de mil novecientos once, la Gioconda no era ni el cuadro más famoso de su sala. ¿Qué pasó? Un lunes de agosto, un hombre que había pasado la noche escondido en un armario del Louvre salió vestido de trabajador. La descolgó y se la llevó debajo de la bata. Pasó más de un día hasta que alguien preguntó dónde estaba. El museo cerró una semana. ¿Y al reabrir? Miles de personas fueron a ver la pared vacía. Hasta interrogaron a Picasso. El ladrón era Vincenzo Peruggia, un italiano que había trabajado en el museo. La tuvo dos años en un baúl con doble fondo, en su cuarto de París. Le pillaron al intentar venderla en Florencia. Y volvió al Louvre convertida en el cuadro más famoso del mundo. ¿La has visto en persona?"
+  "locucion": "Nadie miraba este cuadro. Hasta que lo robaron. Antes de mil novecientos once, la Gioconda no era ni el cuadro más famoso de su sala. ¿Qué pasó? Un lunes de agosto, un hombre que había pasado la noche escondido en un armario del Louvre salió vestido de trabajador. La descolgó y se la llevó debajo de la bata. Pasó más de un día hasta que alguien preguntó dónde estaba. El museo cerró una semana. ¿Y al reabrir? Miles de personas fueron a ver la pared vacía. Hasta interrogaron a Picasso. El ladrón era Vincenzo Peruggia, un italiano que había trabajado en el museo. La tuvo dos años en un baúl con doble fondo, en su cuarto de París. Le pillaron al intentar venderla en Florencia. Y volvió al Louvre convertida en el cuadro más famoso del mundo. ¿La has visto en persona?",
+  "portada": {
+   "texto": "Nadie la miraba",
+   "clave": "miraba",
+   "estado": "propuesta (sin generar: falta la voz)"
+  }
  }
 }

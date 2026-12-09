@@ -126,6 +126,14 @@ _(formato: `- tema — lote AAAA-MM-DD-manana|tarde`)_
 - La Luna está encogiendo (se enfría por dentro; uva y pasa; corteza frágil que se rompe en escarpes; más de 3.500 fotografiados por LRO; Apolo 17 y el Lee-Lincoln ≈80 m; ≈50 m más estrecha; 28 terremotos poco profundos del Apolo hasta 1977, hasta magnitud 5; 8 cerca de escarpes) — lote 2026-12-08-tarde 01
 - Los ositos de agua sobrevivieron al espacio (tardígrados ≤1,5 mm; FOTON-M3, septiembre de 2007, ≈270 km; secos; vacío y radiación: la mayoría vive; ultravioleta: unos pocos; huevos viables; Jönsson, Kristianstad) — lote 2026-12-08-tarde 02
 - El mecanismo de Anticitera (buceadores de esponjas, 1901; caja de zapatos; naufragio ≈60 a. C.; ruedas como monedas en 1902; 82 fragmentos; decenas de engranajes; manivela, Sol, Luna, planetas, eclipses, Juegos Olímpicos; nada igual hasta los relojes astronómicos del siglo XIV) — lote 2026-12-08-tarde 03
+- La Gran Mancha Roja de Júpiter cabe la Tierra y encoge (tormenta seguida desde 1831; vientos de más de 400 km/h; ≈40.000 km hacia 1879, ≈14.000 km hoy; cada vez más redonda) — lote 2026-12-09-banco-a 01
+- El corazón de la ballena azul (≈180 kg; Goldbogen, Stanford, PNAS 2019; sensor de ventosas; 4–8 lpm al bucear y a veces 2; hasta 37 al subir) — lote 2026-12-09-banco-a 02
+- La Gran Pirámide de Guiza era blanca (caliza pulida de Tura; ≈146 m; la más alta casi 4.000 años, hasta las catedrales medievales de Inglaterra; revestimiento arrancado; hoy ≈8 m más baja) — lote 2026-12-09-banco-a 03
+- Las piedras que se mueven solas (Racetrack Playa; GPS 2011; hielo de 3–5 mm, sol y brisa; diciembre de 2013; Norris et al., PLOS ONE 2014) — lote 2026-12-09-banco-b 01
+- Las naranjas maduras verdes de los trópicos (clorofila y carotenoides; noches de menos de ≈15 °C; regreening; desverdizado con etileno) — lote 2026-12-09-banco-b 02
+- El Sol adelgaza ≈4 millones de toneladas por segundo (≈600 millones de t de hidrógeno a helio, ≈0,7 %; E = mc²; ≈ lo que pesa Saturno en su vida; le quedan ≈5.000 millones de años) — lote 2026-12-09-banco-b 03
+- Tienes más o menos tantas bacterias como células (Sender, Fuchs y Milo 2016: ≈38 frente a ≈30 millones de millones; el «diez a uno» de 1972; casi todas en el colon; ≈200 g) — lote 2026-12-09-banco-c 01
+- Por qué se te duerme el pie (presión sobre el nervio y los vasos; parestesia; se pasa en unos minutos) — lote 2026-12-09-banco-c 02
 
 ## Continuaciones prometidas
 
