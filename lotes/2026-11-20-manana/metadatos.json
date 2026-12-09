@@ -55,11 +55,13 @@
   "portada": {
    "texto": "NO SABEN NADAR",
    "clave": "NADAR",
-   "archivo": "01-portadas/portada.jpg",
-   "t": 3.8,
-   "diseno": "arriba",
-   "motivo": "La cabeza del hipopótamo asomando del agua, grande y reconocible en la cuadrícula; el texto arriba no la tapa y es el gancho del vídeo"
-  }
+   "archivo": "2011m-01-portada_v2.jpg",
+   "t": 17.3,
+   "diseno": "dato",
+   "motivo": "La cabeza del hipopótamo asomando del agua, grande; texto arriba en cápsula, como la portada v1"
+  },
+  "version": 2,
+  "archivo_v2": "2011m-01-hipopotamos_v2.mp4"
  },
  "02": {
   "archivo": "02-formula-uno-por-el-techo_v1.mp4",
@@ -109,11 +111,13 @@
   "portada": {
    "texto": "BOCA ABAJO A 200",
    "clave": "200",
-   "archivo": "02-portadas/portada.jpg",
-   "t": 2.8,
-   "diseno": "dato",
-   "motivo": "El monoplaza enorme y nítido es el sujeto más grande de las ocho; la cifra 200 en amarillo es concreta y coherente con el vídeo; las de la curva tienen el coche diminuto"
-  }
+   "archivo": "2011m-02-portada_v2.jpg",
+   "t": 2.3,
+   "diseno": "arriba",
+   "motivo": "El monoplaza grande y nítido es el sujeto más reconocible; la de la curva lo deja diminuto"
+  },
+  "version": 2,
+  "archivo_v2": "2011m-02-formula-uno_v2.mp4"
  },
  "03": {
   "archivo": "03-bolido-electrico-1899_v1.mp4",
@@ -167,10 +171,12 @@
   "portada": {
    "texto": "ELÉCTRICO EN 1899",
    "clave": "1899",
-   "archivo": "03-portadas/portada.jpg",
+   "archivo": "2011m-03-portada_v2.jpg",
    "t": 0.8,
    "diseno": "arriba",
-   "motivo": "El bólido de torpedo con su piloto ocupa la mitad baja y se reconoce; es el plano del primer segundo; 1899 en amarillo da el contraste de época"
-  }
+   "motivo": "El bólido de torpedo con su conductor, plano del primer segundo; 1899 en amarillo da la época"
+  },
+  "version": 2,
+  "archivo_v2": "2011m-03-electrico-1899_v2.mp4"
  }
 }

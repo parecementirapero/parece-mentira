@@ -8,9 +8,9 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
 sys.path.insert(0, os.path.abspath(os.path.join(AQUI, "..", "..", "..")))
 from motor.denso import *  # noqa: E402,F401,F403
-import ilus_1120m  # noqa: E402
+import ilus_1120m2  # noqa: E402  (v2: estilo del vídeo largo, 2026-12-09)
 
-SVG = ilus_1120m.generar(os.path.join(sys.argv[1], "_svg_lote"))
+SVG = ilus_1120m2.generar(os.path.join(sys.argv[1], "_svg_lote"))
 VOZ = sys.argv[2:4]
 v = Video(sys.argv[1], os.path.join(AQUI, "03-guion.txt"), *(VOZ if len(VOZ) == 2 else ()), svg_extra=SVG, omitir=[(11, 19), (59, 64)])
 
@@ -141,13 +141,13 @@ def _(d):
 
 @v.plano(75, "de Estados Unidos eran eléctricos: el coche eléctrico avanza por la calle con chispa cian")
 def _(d):
-    return P(CIUDAD, [ciudad(), IMG("taxi_1900_b", ancho=700, y=1520, z=0.5, keys=[{"t": 0, "x": 1000}, {"t": d, "x": 300, "ease": "lineal"}]), brillo(500, 1450, 260, "#2ff3ff", 0.3, 0.45, pulso=[0.1, 0.6])],
+    return P(CIUDAD, [ciudad(), IMG("taxi_1900_b", ancho=700, y=1520, z=0.5, keys=[{"t": 0, "x": 80}, {"t": d, "x": 780, "ease": "lineal"}]), brillo(580, 1450, 260, "#2ff3ff", 0.3, 0.45, pulso=[0.1, 0.6])],
              cam(1.0, 1.08, (540, 1250)), "corte", hud=[amarillo(0.2, v.w(79) - v.w(75) - 0.03, "ELÉCTRICOS", y=560, tam=120, color="#ffd23f"), contexto(v.w(79) - v.w(75) + 0.05, d - 0.05, "NUEVA YORK · 1900")], sfx=[(0.1, "zap", -22)])
 
 
 @v.plano(84, "micro: «más de», un taxi frena de golpe")
 def _(d):
-    return P(CIUDAD, [ciudad(), IMG("taxi_1900_b", ancho=900, x=540, y=1450, z=0.5, keys=[{"t": 0, "x": 800}, {"t": d, "x": 560, "ease": "salida"}])], cam(1.2, 1.25, (540, 1400)), "corte", sfx=[(0.02, "roce", -20)])
+    return P(CIUDAD, [ciudad(), IMG("taxi_1900_b", ancho=900, x=540, y=1450, z=0.5, keys=[{"t": 0, "x": 280}, {"t": d, "x": 520, "ease": "salida"}])], cam(1.2, 1.25, (540, 1400)), "corte", sfx=[(0.02, "roce", -20)])
 
 
 @v.plano(85, "más de sesenta taxis eléctricos: una fila de taxis cruza y la cifra corre")

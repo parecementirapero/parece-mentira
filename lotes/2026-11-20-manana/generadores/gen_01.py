@@ -7,9 +7,9 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
 sys.path.insert(0, os.path.abspath(os.path.join(AQUI, "..", "..", "..")))
 from motor.denso import *  # noqa: E402,F401,F403
-import ilus_1120m  # noqa: E402
+import ilus_1120m2  # noqa: E402  (v2: estilo del vídeo largo, 2026-12-09)
 
-SVG = ilus_1120m.generar(os.path.join(sys.argv[1], "_svg_lote"))
+SVG = ilus_1120m2.generar(os.path.join(sys.argv[1], "_svg_lote"))
 VOZ = sys.argv[2:4]
 v = Video(sys.argv[1], os.path.join(AQUI, "01-guion.txt"), *(VOZ if len(VOZ) == 2 else ()), svg_extra=SVG, omitir=[(140, 145)])
 
@@ -108,7 +108,7 @@ def _(d):
 
 @v.plano(44, "como un astronauta en la Luna: el astronauta bota sobre la superficie gris")
 def _(d):
-    return P(ESPACIO, [BG("bg_superficie"), IMG("astronauta", ancho=420, x=540, z=0.5, keys=[{"t": 0, "y": 1350, "x": 420}, {"t": d * 0.5, "y": 1120, "ease": "salida"}, {"t": d, "y": 1350, "x": 660, "ease": "entrada"}]),
+    return P(ESPACIO, [BG("bg_luna_superficie"), IMG("astronauta", ancho=420, x=540, z=0.5, keys=[{"t": 0, "y": 1350, "x": 420}, {"t": d * 0.5, "y": 1120, "ease": "salida"}, {"t": d, "y": 1350, "x": 660, "ease": "entrada"}]),
                        tierra(860, 420, 220, 0.2)],
              cam(1.0, 1.06, (540, 1200)), "corte", sfx=[(d * 0.95, "golpe", -22)])
 

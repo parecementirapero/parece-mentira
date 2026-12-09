@@ -59,3 +59,20 @@ ffprobe: 1080×1920, 30 fps, H.264 + AAC 48 kHz en los tres. Hojas de fotogramas
 
 ## Siguiente paso
 «ok» (o «ok 1 y 3») en el chat del lote → AGENTE §8 desde el Mac de Nico (YouTube por API con `--portada`, TikTok desde el navegador integrado). Instagram ya no se usa.
+
+## v2 — estilo del vídeo largo (2026-12-09, Jorge con el agente, chat https://claude.ai/code/session_019BG1dKZygMuME9B6Dijoxk)
+Petición de Jorge: «cambialos a como los hemos hecho ultimamente» (antes de publicar el lote).
+- Voz y tiempos originales recuperados del chat del lote (zip `PARA PUBLICAR/2026-11-20-manana-voz-y-tiempos.zip` en el Mac de Jorge): sin gastar créditos ni cambiar la voz.
+- Dibujo rehecho con el estilo del vídeo largo, mismas piezas, nombres y lienzos: `generadores/ilus_1120m_v01.py` (hipopótamos, sabana, río…), `ilus_1120m_v02.py` (F1, túnel, pista…), `ilus_1120m_v03.py` (bólido de 1899, taxis y coche de 1912 con conductores del estilo del vídeo largo…). `ilus_1120m2.py` las junta encima de la biblioteca reciente (`ilus_1203t`). `gen_0N.py` usan `ilus_1120m2`; en el 01 la Luna es `bg_luna_superficie` y el astronauta, el del estilo nuevo; en el 03 los taxis ahora miran a la derecha y en los planos 75 y 84 avanzan hacia la derecha.
+- Mismo montaje, mismos planos y misma versión corta (omitir). Render en la nube.
+- Control: ffprobe 1080×1920, 30 fps, H.264 yuv420p, AAC 48 kHz estéreo; 57,7 / 56,1 / 55,7 s. `motor.calidad` sin ❌: **79 / 76 / 74** (v1: 75 / 69 / 74) → `calidad-0N-v2.md`. Hojas de fotogramas miradas.
+- Portadas nuevas (mismo texto, fotogramas sin subtítulo): 01 dato t=17,3 · 02 arriba t=2,3 · 03 arriba t=0,8.
+
+| # | Archivo en el Mac (`PARA PUBLICAR/`) | SHA-256 corto (Mac) | Portada |
+|---|---|---|---|
+| 01 | `2011m-01-hipopotamos_v2.mp4` | `6f6703e31a14` | `2011m-01-portada_v2.jpg` |
+| 02 | `2011m-02-formula-uno_v2.mp4` | `162e52215802` | `2011m-02-portada_v2.jpg` |
+| 03 | `2011m-03-electrico-1899_v2.mp4` | `62fe15ff880e` | `2011m-03-portada_v2.jpg` |
+
+Nota: al pasar por el chat el MP4 cambia de huella (≈6 KB más de cabecera, mismo vídeo y misma duración); vale la del Mac, que es la que se sube. Lo mismo explica la diferencia de huella de la v1 (y del lote 12-02).
+Estado: **en revisión (v2)**, esperando «ok» en el chat.
