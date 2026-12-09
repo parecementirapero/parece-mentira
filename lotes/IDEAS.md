@@ -20,6 +20,18 @@ _(el agente añade aquí ideas que no use en su lote; cualquiera puede proponer)
 ### Candidatos nuevos con objeto claro para el fotograma 0 (AGENTE §2). **Sin verificar: cada dato necesita sus dos fuentes antes de usarse**
 - ~~La miel encontrada en tumbas egipcias seguía siendo comestible~~ — **descartado 2026-11-17 (Agente 08:00, Nico): es un mito sin fuente primaria** (ver `lotes/2026-11-17-manana/guiones.md`)
 
+## Reservados para los bancos 2026-12-09-d … m (30 vídeos listos para voz; pedido por Jorge el 09-12). NO usar en otros lotes
+- d: el hexágono de Saturno · el ajolote que regenera sus patas · el manuscrito Voynich
+- e: la Voyager 1, lo más lejano que hemos construido · las agujetas no son ácido láctico · la guerra de los emús (Australia, 1932)
+- f: el eclipse perfecto (el Sol 400 veces más grande y 400 veces más lejos) · el corazón del colibrí · el triángulo de las Bermudas no es más peligroso
+- g: Valles Marineris, el cañón de Marte · por qué algunos estornudan al mirar el sol · las líneas de Nazca
+- h: la basura que dejamos en la Luna · la tortuga que respira por la cola · la señal Wow! (1977)
+- i: polvo de estrellas que cae a la Tierra · ni los gemelos idénticos comparten huellas · Stonehenge y sus piedras de Gales
+- j: en Titán llueve metano · los miles de dientes del caracol · el sonido Bloop
+- k: el microondas nació de una chocolatina derretida · el ornitorrinco brilla con luz ultravioleta · el primer selfie (1839)
+- l: por qué explotan las palomitas · los elefantes no pueden saltar · el Mary Celeste
+- m: el kétchup se vendía como medicina · el chicle no se queda siete años en el estómago · la Sagrada Familia y sus obras
+
 ## Usados
 - La Luna sonó como una campana (Apolo 12, 20-11-1969: etapa de ascenso del LM estrellada a ≈6.000 km/h a ≈70 km del sismómetro; vibró casi una hora; Ewing y la campana de iglesia; Luna seca y corteza fracturada; S-IVB del Apolo 13, más de 3 h) — lote 2026-12-01-tarde 01
 - El hipo (Charles Osborne 1922–1990, cerdo, 20–40 por minuto, más de 400 millones, dos bodas y ocho hijos; diafragma y cierre de la glotis; hipo fetal desde la semana ≈10; hipótesis de las branquias y del «eructo» del lactante; sin remedio probado) — lote 2026-12-01-tarde 02
