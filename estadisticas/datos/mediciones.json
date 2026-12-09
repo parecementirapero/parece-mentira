@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08T10:09+01:00",
+ "generado": "2026-12-09T10:05+01:00",
  "edades_h": [
   24,
   48,
@@ -58,16 +58,16 @@
     "ultima": {
      "vistas": 626,
      "edad_h": {
-      "vistas": 543.8,
+      "vistas": 568.3,
       "medio_s": 32.6,
       "completo_pct": 32.6,
       "sigue_3s": 32.6,
       "vistas_studio": 32.6,
       "curva": 32.6,
       "duracion": 32.6,
-      "likes": 543.8,
-      "comentarios": 543.8,
-      "compartidos": 543.8
+      "likes": 568.3,
+      "comentarios": 568.3,
+      "compartidos": 568.3
      },
      "medio_s": 19.75,
      "completo_pct": 21.7,
@@ -146,18 +146,18 @@
     "ultima": {
      "vistas": 13690,
      "edad_h": {
-      "vistas": 543.9,
+      "vistas": 568.5,
       "se_quedan": 77.0,
       "seg_por_vista": 77.0,
       "vistas_studio": 77.0,
-      "likes": 543.9,
-      "comentarios": 543.9,
-      "compartidos": 543.9,
-      "subs": 543.9,
-      "pct_visto": 543.9,
-      "seg_por_vista_api": 543.9,
-      "vistas_enganchadas": 543.9,
-      "retencion_3s": 543.9
+      "likes": 568.5,
+      "comentarios": 568.5,
+      "compartidos": 568.5,
+      "subs": 568.5,
+      "pct_visto": 568.5,
+      "seg_por_vista_api": 568.5,
+      "vistas_enganchadas": 568.5,
+      "retencion_3s": 568.5
      },
      "se_quedan": 81.4,
      "seg_por_vista": 28.9,
@@ -168,7 +168,7 @@
      "subs": 9,
      "pct_visto": 92.6,
      "seg_por_vista_api": 44,
-     "vistas_enganchadas": 6861,
+     "vistas_enganchadas": 6862,
      "retencion_3s": 132.3
     },
     "48": {
@@ -244,14 +244,14 @@
     "ultima": {
      "vistas": 444,
      "edad_h": {
-      "vistas": 537.5,
+      "vistas": 562.1,
       "medio_s": 26.3,
       "completo_pct": 26.3,
       "vistas_studio": 26.3,
       "duracion": 26.3,
-      "likes": 537.5,
-      "comentarios": 537.5,
-      "compartidos": 537.5
+      "likes": 562.1,
+      "comentarios": 562.1,
+      "compartidos": 562.1
      },
      "medio_s": 16.52,
      "completo_pct": 13.0,
@@ -308,18 +308,18 @@
     "ultima": {
      "vistas": 1434,
      "edad_h": {
-      "vistas": 537.8,
+      "vistas": 562.3,
       "se_quedan": 70.8,
       "seg_por_vista": 70.8,
       "vistas_studio": 70.8,
-      "likes": 537.8,
-      "comentarios": 537.8,
-      "compartidos": 537.8,
-      "subs": 537.8,
-      "pct_visto": 537.8,
-      "seg_por_vista_api": 537.8,
-      "vistas_enganchadas": 537.8,
-      "retencion_3s": 537.8
+      "likes": 562.3,
+      "comentarios": 562.3,
+      "compartidos": 562.3,
+      "subs": 562.3,
+      "pct_visto": 562.3,
+      "seg_por_vista_api": 562.3,
+      "vistas_enganchadas": 562.3,
+      "retencion_3s": 562.3
      },
      "se_quedan": 60.1,
      "seg_por_vista": 17.7,
@@ -426,18 +426,18 @@
      "compartidos": 0
     },
     "ultima": {
-     "vistas": 428,
+     "vistas": 433,
      "edad_h": {
-      "vistas": 537.5,
+      "vistas": 562.1,
       "medio_s": 26.3,
       "completo_pct": 26.3,
       "sigue_3s": 26.3,
       "vistas_studio": 26.3,
       "curva": 26.3,
       "duracion": 26.3,
-      "likes": 537.5,
-      "comentarios": 537.5,
-      "compartidos": 537.5
+      "likes": 562.1,
+      "comentarios": 562.1,
+      "compartidos": 562.1
      },
      "medio_s": 13.66,
      "completo_pct": 16.1,
@@ -508,18 +508,18 @@
     "ultima": {
      "vistas": 1292,
      "edad_h": {
-      "vistas": 537.7,
+      "vistas": 562.3,
       "se_quedan": 70.8,
       "seg_por_vista": 70.8,
       "vistas_studio": 70.8,
-      "likes": 537.7,
-      "comentarios": 537.7,
-      "compartidos": 537.7,
-      "subs": 537.7,
-      "pct_visto": 537.7,
-      "seg_por_vista_api": 537.7,
-      "vistas_enganchadas": 537.7,
-      "retencion_3s": 537.7
+      "likes": 562.3,
+      "comentarios": 562.3,
+      "compartidos": 562.3,
+      "subs": 562.3,
+      "pct_visto": 562.3,
+      "seg_por_vista_api": 562.3,
+      "vistas_enganchadas": 562.3,
+      "retencion_3s": 562.3
      },
      "se_quedan": 52.0,
      "seg_por_vista": 16.8,
@@ -596,10 +596,10 @@
       "vistas_studio": 49.7,
       "curva": 5.3,
       "duracion": 5.3,
-      "vistas": 516.5,
-      "likes": 516.5,
-      "comentarios": 516.5,
-      "compartidos": 516.5
+      "vistas": 541.1,
+      "likes": 541.1,
+      "comentarios": 541.1,
+      "compartidos": 541.1
      },
      "completo_pct": 21.6,
      "sigue_3s": 60,
@@ -688,15 +688,15 @@
       "se_quedan": 49.7,
       "seg_por_vista": 49.7,
       "vistas_studio": 49.7,
-      "vistas": 516.7,
-      "likes": 516.7,
-      "comentarios": 516.7,
-      "compartidos": 516.7,
-      "subs": 516.7,
-      "pct_visto": 516.7,
-      "seg_por_vista_api": 516.7,
-      "vistas_enganchadas": 516.7,
-      "retencion_3s": 516.7
+      "vistas": 541.2,
+      "likes": 541.2,
+      "comentarios": 541.2,
+      "compartidos": 541.2,
+      "subs": 541.2,
+      "pct_visto": 541.2,
+      "seg_por_vista_api": 541.2,
+      "vistas_enganchadas": 541.2,
+      "retencion_3s": 541.2
      },
      "seg_por_vista": 29.4,
      "vistas_studio": 6700,
@@ -783,15 +783,15 @@
       "completo_pct": 4.0,
       "vistas_studio": 4.0,
       "duracion": 4.0,
-      "vistas": 515.2,
-      "likes": 515.2,
-      "comentarios": 515.2,
-      "compartidos": 515.2
+      "vistas": 539.8,
+      "likes": 539.8,
+      "comentarios": 539.8,
+      "compartidos": 539.8
      },
      "completo_pct": 18.6,
      "vistas_studio": 263,
      "duracion": 58,
-     "vistas": 287,
+     "vistas": 289,
      "likes": 19,
      "comentarios": 1,
      "compartidos": 3
@@ -842,15 +842,15 @@
       "se_quedan": 48.4,
       "seg_por_vista": 48.4,
       "vistas_studio": 48.4,
-      "vistas": 515.3,
-      "likes": 515.3,
-      "comentarios": 515.3,
-      "compartidos": 515.3,
-      "subs": 515.3,
-      "pct_visto": 515.3,
-      "seg_por_vista_api": 515.3,
-      "vistas_enganchadas": 515.3,
-      "retencion_3s": 515.3
+      "vistas": 539.9,
+      "likes": 539.9,
+      "comentarios": 539.9,
+      "compartidos": 539.9,
+      "subs": 539.9,
+      "pct_visto": 539.9,
+      "seg_por_vista_api": 539.9,
+      "vistas_enganchadas": 539.9,
+      "retencion_3s": 539.9
      },
      "seg_por_vista": 23.6,
      "vistas_studio": 2200,
@@ -938,10 +938,10 @@
       "vistas_studio": 4.0,
       "curva": 4.0,
       "duracion": 4.0,
-      "vistas": 515.2,
-      "likes": 515.2,
-      "comentarios": 515.2,
-      "compartidos": 515.2
+      "vistas": 539.8,
+      "likes": 539.8,
+      "comentarios": 539.8,
+      "compartidos": 539.8
      },
      "completo_pct": 6.1,
      "vistas_studio": 229,
@@ -1000,15 +1000,15 @@
       "se_quedan": 47.3,
       "seg_por_vista": 47.3,
       "vistas_studio": 47.3,
-      "vistas": 514.3,
-      "likes": 514.3,
-      "comentarios": 514.3,
-      "compartidos": 514.3,
-      "subs": 514.3,
-      "pct_visto": 514.3,
-      "seg_por_vista_api": 514.3,
-      "vistas_enganchadas": 514.3,
-      "retencion_3s": 514.3
+      "vistas": 538.8,
+      "likes": 538.8,
+      "comentarios": 538.8,
+      "compartidos": 538.8,
+      "subs": 538.8,
+      "pct_visto": 538.8,
+      "seg_por_vista_api": 538.8,
+      "vistas_enganchadas": 538.8,
+      "retencion_3s": 538.8
      },
      "seg_por_vista": 19.8,
      "vistas_studio": 1400,
@@ -1091,10 +1091,10 @@
     "ultima": {
      "vistas": 7,
      "edad_h": {
-      "vistas": 515.2,
-      "likes": 515.2,
-      "comentarios": 515.2,
-      "compartidos": 515.2
+      "vistas": 539.7,
+      "likes": 539.7,
+      "comentarios": 539.7,
+      "compartidos": 539.7
      },
      "likes": 0,
      "comentarios": 0,
@@ -1146,15 +1146,15 @@
       "se_quedan": 46.3,
       "seg_por_vista": 46.3,
       "vistas_studio": 46.3,
-      "vistas": 513.3,
-      "likes": 513.3,
-      "comentarios": 513.3,
-      "compartidos": 513.3,
-      "subs": 513.3,
-      "pct_visto": 513.3,
-      "seg_por_vista_api": 513.3,
-      "vistas_enganchadas": 513.3,
-      "retencion_3s": 513.3
+      "vistas": 537.8,
+      "likes": 537.8,
+      "comentarios": 537.8,
+      "compartidos": 537.8,
+      "subs": 537.8,
+      "pct_visto": 537.8,
+      "seg_por_vista_api": 537.8,
+      "vistas_enganchadas": 537.8,
+      "retencion_3s": 537.8
      },
      "seg_por_vista": 11.5,
      "vistas_studio": 1100,
@@ -1237,18 +1237,18 @@
     "ultima": {
      "vistas": 1588,
      "edad_h": {
-      "vistas": 504.5,
+      "vistas": 529.0,
       "se_quedan": 37.5,
       "seg_por_vista": 37.5,
       "vistas_studio": 37.5,
-      "likes": 504.5,
-      "comentarios": 504.5,
-      "compartidos": 504.5,
-      "subs": 504.5,
-      "pct_visto": 504.5,
-      "seg_por_vista_api": 504.5,
-      "vistas_enganchadas": 504.5,
-      "retencion_3s": 504.5
+      "likes": 529.0,
+      "comentarios": 529.0,
+      "compartidos": 529.0,
+      "subs": 529.0,
+      "pct_visto": 529.0,
+      "seg_por_vista_api": 529.0,
+      "vistas_enganchadas": 529.0,
+      "retencion_3s": 529.0
      },
      "se_quedan": 64.8,
      "seg_por_vista": 23.9,
@@ -1317,13 +1317,13 @@
     "ultima": {
      "vistas": 252,
      "edad_h": {
-      "vistas": 502.2,
+      "vistas": 526.7,
       "medio_s": 35.3,
       "completo_pct": 35.3,
       "vistas_studio": 35.3,
-      "likes": 502.2,
-      "comentarios": 502.2,
-      "compartidos": 502.2
+      "likes": 526.7,
+      "comentarios": 526.7,
+      "compartidos": 526.7
      },
      "medio_s": 12.25,
      "completo_pct": 5.4,
@@ -1383,13 +1383,13 @@
     "ultima": {
      "vistas": 239,
      "edad_h": {
-      "vistas": 502.1,
+      "vistas": 526.7,
       "medio_s": 35.3,
       "completo_pct": 35.3,
       "vistas_studio": 35.3,
-      "likes": 502.1,
-      "comentarios": 502.1,
-      "compartidos": 502.1
+      "likes": 526.7,
+      "comentarios": 526.7,
+      "compartidos": 526.7
      },
      "medio_s": 14.37,
      "completo_pct": 8.5,
@@ -1447,18 +1447,18 @@
     "ultima": {
      "vistas": 2306,
      "edad_h": {
-      "vistas": 503.4,
+      "vistas": 528.0,
       "se_quedan": 36.5,
       "seg_por_vista": 36.5,
       "vistas_studio": 36.5,
-      "likes": 503.4,
-      "comentarios": 503.4,
-      "compartidos": 503.4,
-      "subs": 503.4,
-      "pct_visto": 503.4,
-      "seg_por_vista_api": 503.4,
-      "vistas_enganchadas": 503.4,
-      "retencion_3s": 503.4
+      "likes": 528.0,
+      "comentarios": 528.0,
+      "compartidos": 528.0,
+      "subs": 528.0,
+      "pct_visto": 528.0,
+      "seg_por_vista_api": 528.0,
+      "vistas_enganchadas": 528.0,
+      "retencion_3s": 528.0
      },
      "se_quedan": 67.4,
      "seg_por_vista": 26.7,
@@ -1541,13 +1541,13 @@
     "ultima": {
      "vistas": 59,
      "edad_h": {
-      "vistas": 502.1,
+      "vistas": 526.7,
       "medio_s": 35.2,
       "completo_pct": 35.2,
       "vistas_studio": 35.2,
-      "likes": 502.1,
-      "comentarios": 502.1,
-      "compartidos": 502.1
+      "likes": 526.7,
+      "comentarios": 526.7,
+      "compartidos": 526.7
      },
      "medio_s": 6.41,
      "completo_pct": 1.5,
@@ -1605,18 +1605,18 @@
     "ultima": {
      "vistas": 3362,
      "edad_h": {
-      "vistas": 502.4,
+      "vistas": 527.0,
       "se_quedan": 35.5,
       "seg_por_vista": 35.5,
       "vistas_studio": 35.5,
-      "likes": 502.4,
-      "comentarios": 502.4,
-      "compartidos": 502.4,
-      "subs": 502.4,
-      "pct_visto": 502.4,
-      "seg_por_vista_api": 502.4,
-      "vistas_enganchadas": 502.4,
-      "retencion_3s": 502.4
+      "likes": 527.0,
+      "comentarios": 527.0,
+      "compartidos": 527.0,
+      "subs": 527.0,
+      "pct_visto": 527.0,
+      "seg_por_vista_api": 527.0,
+      "vistas_enganchadas": 527.0,
+      "retencion_3s": 527.0
      },
      "se_quedan": 71.3,
      "seg_por_vista": 24.9,
@@ -1699,18 +1699,18 @@
     "ultima": {
      "vistas": 999,
      "edad_h": {
-      "vistas": 480.8,
+      "vistas": 505.4,
       "se_quedan": 13.9,
       "seg_por_vista": 13.9,
       "vistas_studio": 13.9,
-      "likes": 480.8,
-      "comentarios": 480.8,
-      "compartidos": 480.8,
-      "subs": 480.8,
-      "pct_visto": 480.8,
-      "seg_por_vista_api": 480.8,
-      "vistas_enganchadas": 480.8,
-      "retencion_3s": 480.8
+      "likes": 505.4,
+      "comentarios": 505.4,
+      "compartidos": 505.4,
+      "subs": 505.4,
+      "pct_visto": 505.4,
+      "seg_por_vista_api": 505.4,
+      "vistas_enganchadas": 505.4,
+      "retencion_3s": 505.4
      },
      "se_quedan": 64.3,
      "seg_por_vista": 21.6,
@@ -1785,10 +1785,10 @@
     "ultima": {
      "vistas": 248,
      "edad_h": {
-      "vistas": 472.3,
-      "likes": 472.3,
-      "comentarios": 472.3,
-      "compartidos": 472.3
+      "vistas": 496.8,
+      "likes": 496.8,
+      "comentarios": 496.8,
+      "compartidos": 496.8
      },
      "likes": 7,
      "comentarios": 1,
@@ -1855,18 +1855,18 @@
     "ultima": {
      "vistas": 1907,
      "edad_h": {
-      "vistas": 490.5,
+      "vistas": 515.1,
       "se_quedan": 23.6,
       "seg_por_vista": 23.6,
       "vistas_studio": 23.6,
-      "likes": 490.5,
-      "comentarios": 490.5,
-      "compartidos": 490.5,
-      "subs": 490.5,
-      "pct_visto": 490.5,
-      "seg_por_vista_api": 490.5,
-      "vistas_enganchadas": 490.5,
-      "retencion_3s": 490.5
+      "likes": 515.1,
+      "comentarios": 515.1,
+      "compartidos": 515.1,
+      "subs": 515.1,
+      "pct_visto": 515.1,
+      "seg_por_vista_api": 515.1,
+      "vistas_enganchadas": 515.1,
+      "retencion_3s": 515.1
      },
      "se_quedan": 56.9,
      "seg_por_vista": 18.0,
@@ -1941,10 +1941,10 @@
     "ultima": {
      "vistas": 460,
      "edad_h": {
-      "vistas": 474.6,
-      "likes": 474.6,
-      "comentarios": 474.6,
-      "compartidos": 474.6
+      "vistas": 499.2,
+      "likes": 499.2,
+      "comentarios": 499.2,
+      "compartidos": 499.2
      },
      "likes": 30,
      "comentarios": 0,
@@ -1995,10 +1995,10 @@
     "ultima": {
      "vistas": 278,
      "edad_h": {
-      "vistas": 474.6,
-      "likes": 474.6,
-      "comentarios": 474.6,
-      "compartidos": 474.6
+      "vistas": 499.1,
+      "likes": 499.1,
+      "comentarios": 499.1,
+      "compartidos": 499.1
      },
      "likes": 7,
      "comentarios": 0,
@@ -2047,12 +2047,12 @@
     "id": "7709510869801209111",
     "publicado": "2026-11-18T14:59+01:00",
     "ultima": {
-     "vistas": 540,
+     "vistas": 541,
      "edad_h": {
-      "vistas": 474.5,
-      "likes": 474.5,
-      "comentarios": 474.5,
-      "compartidos": 474.5
+      "vistas": 499.1,
+      "likes": 499.1,
+      "comentarios": 499.1,
+      "compartidos": 499.1
      },
      "likes": 46,
      "comentarios": 0,
@@ -2104,15 +2104,15 @@
       "se_quedan": 7.8,
       "seg_por_vista": 7.8,
       "vistas_studio": 7.8,
-      "vistas": 474.7,
-      "likes": 474.7,
-      "comentarios": 474.7,
-      "compartidos": 474.7,
-      "subs": 474.7,
-      "pct_visto": 474.7,
-      "seg_por_vista_api": 474.7,
-      "vistas_enganchadas": 474.7,
-      "retencion_3s": 474.7
+      "vistas": 499.3,
+      "likes": 499.3,
+      "comentarios": 499.3,
+      "compartidos": 499.3,
+      "subs": 499.3,
+      "pct_visto": 499.3,
+      "seg_por_vista_api": 499.3,
+      "vistas_enganchadas": 499.3,
+      "retencion_3s": 499.3
      },
      "seg_por_vista": 17.0,
      "vistas_studio": 1100,
@@ -2189,10 +2189,10 @@
     "ultima": {
      "vistas": 247,
      "edad_h": {
-      "vistas": 472.2,
-      "likes": 472.2,
-      "comentarios": 472.2,
-      "compartidos": 472.2
+      "vistas": 496.8,
+      "likes": 496.8,
+      "comentarios": 496.8,
+      "compartidos": 496.8
      },
      "likes": 12,
      "comentarios": 1,
@@ -2243,14 +2243,14 @@
      "edad_h": {
       "se_quedan": 12.8,
       "vistas_studio": 12.8,
-      "vistas": 479.7,
-      "likes": 479.7,
-      "comentarios": 479.7,
-      "compartidos": 479.7,
-      "subs": 479.7,
-      "pct_visto": 479.7,
-      "seg_por_vista_api": 479.7,
-      "vistas_enganchadas": 479.7
+      "vistas": 504.3,
+      "likes": 504.3,
+      "comentarios": 504.3,
+      "compartidos": 504.3,
+      "subs": 504.3,
+      "pct_visto": 504.3,
+      "seg_por_vista_api": 504.3,
+      "vistas_enganchadas": 504.3
      },
      "vistas_studio": 7,
      "vistas": 11,
@@ -2321,10 +2321,10 @@
     "ultima": {
      "vistas": 230,
      "edad_h": {
-      "vistas": 472.2,
-      "likes": 472.2,
-      "comentarios": 472.2,
-      "compartidos": 472.2
+      "vistas": 496.7,
+      "likes": 496.7,
+      "comentarios": 496.7,
+      "compartidos": 496.7
      },
      "likes": 10,
      "comentarios": 1,
@@ -2375,15 +2375,15 @@
      "edad_h": {
       "se_quedan": 11.8,
       "vistas_studio": 11.8,
-      "vistas": 478.7,
-      "likes": 478.7,
-      "comentarios": 478.7,
-      "compartidos": 478.7,
-      "subs": 478.7,
-      "pct_visto": 478.7,
-      "seg_por_vista_api": 478.7,
-      "vistas_enganchadas": 478.7,
-      "retencion_3s": 478.7
+      "vistas": 503.3,
+      "likes": 503.3,
+      "comentarios": 503.3,
+      "compartidos": 503.3,
+      "subs": 503.3,
+      "pct_visto": 503.3,
+      "seg_por_vista_api": 503.3,
+      "vistas_enganchadas": 503.3,
+      "retencion_3s": 503.3
      },
      "vistas_studio": 8,
      "vistas": 25,
@@ -2457,10 +2457,10 @@
     "ultima": {
      "vistas": 6,
      "edad_h": {
-      "vistas": 464.8,
-      "likes": 464.8,
-      "comentarios": 464.8,
-      "compartidos": 464.8
+      "vistas": 489.4,
+      "likes": 489.4,
+      "comentarios": 489.4,
+      "compartidos": 489.4
      },
      "likes": 1,
      "comentarios": 0,
@@ -2507,17 +2507,17 @@
     "id": "_9znalXgInI",
     "publicado": "2026-11-19T00:26+01:00",
     "ultima": {
-     "vistas": 1287,
+     "vistas": 1288,
      "edad_h": {
-      "vistas": 465.1,
-      "likes": 465.1,
-      "comentarios": 465.1,
-      "compartidos": 465.1,
-      "subs": 465.1,
-      "pct_visto": 465.1,
-      "seg_por_vista_api": 465.1,
-      "vistas_enganchadas": 465.1,
-      "retencion_3s": 465.1
+      "vistas": 489.7,
+      "likes": 489.7,
+      "comentarios": 489.7,
+      "compartidos": 489.7,
+      "subs": 489.7,
+      "pct_visto": 489.7,
+      "seg_por_vista_api": 489.7,
+      "vistas_enganchadas": 489.7,
+      "retencion_3s": 489.7
      },
      "likes": 31,
      "comentarios": 7,
@@ -2594,15 +2594,15 @@
       "se_quedan": 6.8,
       "seg_por_vista": 6.8,
       "vistas_studio": 6.8,
-      "vistas": 473.7,
-      "likes": 473.7,
-      "comentarios": 473.7,
-      "compartidos": 473.7,
-      "subs": 473.7,
-      "pct_visto": 473.7,
-      "seg_por_vista_api": 473.7,
-      "vistas_enganchadas": 473.7,
-      "retencion_3s": 473.7
+      "vistas": 498.3,
+      "likes": 498.3,
+      "comentarios": 498.3,
+      "compartidos": 498.3,
+      "subs": 498.3,
+      "pct_visto": 498.3,
+      "seg_por_vista_api": 498.3,
+      "vistas_enganchadas": 498.3,
+      "retencion_3s": 498.3
      },
      "seg_por_vista": 21.2,
      "vistas_studio": 373,
@@ -2679,10 +2679,10 @@
     "ultima": {
      "vistas": 279,
      "edad_h": {
-      "vistas": 444.6,
-      "likes": 444.6,
-      "comentarios": 444.6,
-      "compartidos": 444.6
+      "vistas": 469.2,
+      "likes": 469.2,
+      "comentarios": 469.2,
+      "compartidos": 469.2
      },
      "likes": 8,
      "comentarios": 0,
@@ -2731,18 +2731,18 @@
     "ultima": {
      "vistas": 2022,
      "edad_h": {
-      "vistas": 445.2,
+      "vistas": 469.7,
       "se_quedan": 62.8,
       "seg_por_vista": 62.8,
       "vistas_studio": 62.8,
-      "likes": 445.2,
-      "comentarios": 445.2,
-      "compartidos": 445.2,
-      "subs": 445.2,
-      "pct_visto": 445.2,
-      "seg_por_vista_api": 445.2,
-      "vistas_enganchadas": 445.2,
-      "retencion_3s": 445.2
+      "likes": 469.7,
+      "comentarios": 469.7,
+      "compartidos": 469.7,
+      "subs": 469.7,
+      "pct_visto": 469.7,
+      "seg_por_vista_api": 469.7,
+      "vistas_enganchadas": 469.7,
+      "retencion_3s": 469.7
      },
      "se_quedan": 65.9,
      "seg_por_vista": 24.2,
@@ -2825,10 +2825,10 @@
     "ultima": {
      "vistas": 254,
      "edad_h": {
-      "vistas": 444.6,
-      "likes": 444.6,
-      "comentarios": 444.6,
-      "compartidos": 444.6
+      "vistas": 469.1,
+      "likes": 469.1,
+      "comentarios": 469.1,
+      "compartidos": 469.1
      },
      "likes": 9,
      "comentarios": 0,
@@ -2877,18 +2877,18 @@
     "ultima": {
      "vistas": 27,
      "edad_h": {
-      "vistas": 444.1,
+      "vistas": 468.7,
       "se_quedan": 61.7,
       "seg_por_vista": 61.7,
       "vistas_studio": 61.7,
-      "likes": 444.1,
-      "comentarios": 444.1,
-      "compartidos": 444.1,
-      "subs": 444.1,
-      "pct_visto": 444.1,
-      "seg_por_vista_api": 444.1,
-      "vistas_enganchadas": 444.1,
-      "retencion_3s": 444.1
+      "likes": 468.7,
+      "comentarios": 468.7,
+      "compartidos": 468.7,
+      "subs": 468.7,
+      "pct_visto": 468.7,
+      "seg_por_vista_api": 468.7,
+      "vistas_enganchadas": 468.7,
+      "retencion_3s": 468.7
      },
      "se_quedan": 59.1,
      "seg_por_vista": 15.0,
@@ -2969,10 +2969,10 @@
     "ultima": {
      "vistas": 283,
      "edad_h": {
-      "vistas": 444.6,
-      "likes": 444.6,
-      "comentarios": 444.6,
-      "compartidos": 444.6
+      "vistas": 469.1,
+      "likes": 469.1,
+      "comentarios": 469.1,
+      "compartidos": 469.1
      },
      "likes": 16,
      "comentarios": 0,
@@ -3023,18 +3023,18 @@
     "ultima": {
      "vistas": 4126,
      "edad_h": {
-      "vistas": 443.1,
+      "vistas": 467.7,
       "se_quedan": 60.7,
       "seg_por_vista": 60.7,
       "vistas_studio": 60.7,
-      "likes": 443.1,
-      "comentarios": 443.1,
-      "compartidos": 443.1,
-      "subs": 443.1,
-      "pct_visto": 443.1,
-      "seg_por_vista_api": 443.1,
-      "vistas_enganchadas": 443.1,
-      "retencion_3s": 443.1
+      "likes": 467.7,
+      "comentarios": 467.7,
+      "compartidos": 467.7,
+      "subs": 467.7,
+      "pct_visto": 467.7,
+      "seg_por_vista_api": 467.7,
+      "vistas_enganchadas": 467.7,
+      "retencion_3s": 467.7
      },
      "se_quedan": 69.7,
      "seg_por_vista": 29.5,
@@ -3117,10 +3117,10 @@
     "ultima": {
      "vistas": 264,
      "edad_h": {
-      "vistas": 428.7,
-      "likes": 428.7,
-      "comentarios": 428.7,
-      "compartidos": 428.7
+      "vistas": 453.3,
+      "likes": 453.3,
+      "comentarios": 453.3,
+      "compartidos": 453.3
      },
      "likes": 24,
      "comentarios": 2,
@@ -3169,18 +3169,18 @@
     "ultima": {
      "vistas": 2946,
      "edad_h": {
-      "vistas": 428.8,
+      "vistas": 453.4,
       "se_quedan": 46.4,
       "seg_por_vista": 46.4,
       "vistas_studio": 46.4,
-      "likes": 428.8,
-      "comentarios": 428.8,
-      "compartidos": 428.8,
-      "subs": 428.8,
-      "pct_visto": 428.8,
-      "seg_por_vista_api": 428.8,
-      "vistas_enganchadas": 428.8,
-      "retencion_3s": 428.8
+      "likes": 453.4,
+      "comentarios": 453.4,
+      "compartidos": 453.4,
+      "subs": 453.4,
+      "pct_visto": 453.4,
+      "seg_por_vista_api": 453.4,
+      "vistas_enganchadas": 453.4,
+      "retencion_3s": 453.4
      },
      "se_quedan": 71.5,
      "seg_por_vista": 26.2,
@@ -3261,12 +3261,12 @@
     "id": "7710220007434898710",
     "publicado": "2026-11-20T12:51+01:00",
     "ultima": {
-     "vistas": 265,
+     "vistas": 266,
      "edad_h": {
-      "vistas": 428.7,
-      "likes": 428.7,
-      "comentarios": 428.7,
-      "compartidos": 428.7
+      "vistas": 453.2,
+      "likes": 453.2,
+      "comentarios": 453.2,
+      "compartidos": 453.2
      },
      "likes": 17,
      "comentarios": 0,
@@ -3313,19 +3313,19 @@
     "id": "ng543OmyPag",
     "publicado": "2026-11-20T13:50+01:00",
     "ultima": {
-     "vistas": 10323,
+     "vistas": 10324,
      "edad_h": {
-      "vistas": 427.7,
+      "vistas": 452.3,
       "se_quedan": 45.3,
       "vistas_studio": 45.3,
-      "likes": 427.7,
-      "comentarios": 427.7,
-      "compartidos": 427.7,
-      "subs": 427.7,
-      "pct_visto": 427.7,
-      "seg_por_vista_api": 427.7,
-      "vistas_enganchadas": 427.7,
-      "retencion_3s": 427.7
+      "likes": 452.3,
+      "comentarios": 452.3,
+      "compartidos": 452.3,
+      "subs": 452.3,
+      "pct_visto": 452.3,
+      "seg_por_vista_api": 452.3,
+      "vistas_enganchadas": 452.3,
+      "retencion_3s": 452.3
      },
      "se_quedan": 79.7,
      "vistas_studio": 10100,
@@ -3405,18 +3405,18 @@
     "ultima": {
      "vistas": 907,
      "edad_h": {
-      "vistas": 415.9,
+      "vistas": 440.5,
       "se_quedan": 179.2,
       "seg_por_vista": 179.2,
       "vistas_studio": 179.2,
-      "likes": 415.9,
-      "comentarios": 415.9,
-      "compartidos": 415.9,
-      "subs": 415.9,
-      "pct_visto": 415.9,
-      "seg_por_vista_api": 415.9,
-      "vistas_enganchadas": 415.9,
-      "retencion_3s": 415.9
+      "likes": 440.5,
+      "comentarios": 440.5,
+      "compartidos": 440.5,
+      "subs": 440.5,
+      "pct_visto": 440.5,
+      "seg_por_vista_api": 440.5,
+      "vistas_enganchadas": 440.5,
+      "retencion_3s": 440.5
      },
      "se_quedan": 47.0,
      "seg_por_vista": 19.8,
@@ -3503,20 +3503,20 @@
     "id": "LvYkPN5jc6A",
     "publicado": "2026-11-21T10:00+01:00",
     "ultima": {
-     "vistas": 467,
+     "vistas": 468,
      "edad_h": {
-      "vistas": 407.5,
+      "vistas": 432.1,
       "se_quedan": 170.8,
       "seg_por_vista": 170.8,
       "vistas_studio": 170.8,
-      "likes": 407.5,
-      "comentarios": 407.5,
-      "compartidos": 407.5,
-      "subs": 407.5,
-      "pct_visto": 407.5,
-      "seg_por_vista_api": 407.5,
-      "vistas_enganchadas": 407.5,
-      "retencion_3s": 407.5
+      "likes": 432.1,
+      "comentarios": 432.1,
+      "compartidos": 432.1,
+      "subs": 432.1,
+      "pct_visto": 432.1,
+      "seg_por_vista_api": 432.1,
+      "vistas_enganchadas": 432.1,
+      "retencion_3s": 432.1
      },
      "se_quedan": 63.0,
      "seg_por_vista": 20.9,
@@ -3615,18 +3615,18 @@
     "ultima": {
      "vistas": 6147,
      "edad_h": {
-      "vistas": 405.5,
+      "vistas": 430.1,
       "se_quedan": 168.8,
       "seg_por_vista": 168.8,
       "vistas_studio": 168.8,
-      "likes": 405.5,
-      "comentarios": 405.5,
-      "compartidos": 405.5,
-      "subs": 405.5,
-      "pct_visto": 405.5,
-      "seg_por_vista_api": 405.5,
-      "vistas_enganchadas": 405.5,
-      "retencion_3s": 405.5
+      "likes": 430.1,
+      "comentarios": 430.1,
+      "compartidos": 430.1,
+      "subs": 430.1,
+      "pct_visto": 430.1,
+      "seg_por_vista_api": 430.1,
+      "vistas_enganchadas": 430.1,
+      "retencion_3s": 430.1
      },
      "se_quedan": 78.5,
      "seg_por_vista": 28.1,
@@ -3717,12 +3717,12 @@
     "id": "7710938560630754582",
     "publicado": "2026-11-22T13:00+01:00",
     "ultima": {
-     "vistas": 1126,
+     "vistas": 1132,
      "edad_h": {
-      "vistas": 380.5,
-      "likes": 380.5,
-      "comentarios": 380.5,
-      "compartidos": 380.5
+      "vistas": 405.1,
+      "likes": 405.1,
+      "comentarios": 405.1,
+      "compartidos": 405.1
      },
      "likes": 49,
      "comentarios": 3,
@@ -3771,18 +3771,18 @@
     "ultima": {
      "vistas": 2304,
      "edad_h": {
-      "vistas": 380.5,
+      "vistas": 405.1,
       "se_quedan": 143.8,
       "seg_por_vista": 143.8,
       "vistas_studio": 143.8,
-      "likes": 380.5,
-      "comentarios": 380.5,
-      "compartidos": 380.5,
-      "subs": 380.5,
-      "pct_visto": 380.5,
-      "seg_por_vista_api": 380.5,
-      "vistas_enganchadas": 380.5,
-      "retencion_3s": 380.5
+      "likes": 405.1,
+      "comentarios": 405.1,
+      "compartidos": 405.1,
+      "subs": 405.1,
+      "pct_visto": 405.1,
+      "seg_por_vista_api": 405.1,
+      "vistas_enganchadas": 405.1,
+      "retencion_3s": 405.1
      },
      "se_quedan": 64.9,
      "seg_por_vista": 19.5,
@@ -3859,10 +3859,10 @@
     "ultima": {
      "vistas": 245,
      "edad_h": {
-      "vistas": 379.5,
-      "likes": 379.5,
-      "comentarios": 379.5,
-      "compartidos": 379.5
+      "vistas": 404.1,
+      "likes": 404.1,
+      "comentarios": 404.1,
+      "compartidos": 404.1
      },
      "likes": 5,
      "comentarios": 0,
@@ -3911,14 +3911,14 @@
     "id": "7710939621420535062",
     "publicado": "2026-11-22T15:00+01:00",
     "ultima": {
-     "vistas": 4104,
+     "vistas": 4114,
      "edad_h": {
-      "vistas": 378.5,
-      "likes": 378.5,
-      "comentarios": 378.5,
-      "compartidos": 378.5
+      "vistas": 403.1,
+      "likes": 403.1,
+      "comentarios": 403.1,
+      "compartidos": 403.1
      },
-     "likes": 210,
+     "likes": 211,
      "comentarios": 15,
      "compartidos": 7
     },
@@ -3967,18 +3967,18 @@
     "ultima": {
      "vistas": 5008,
      "edad_h": {
-      "vistas": 378.5,
+      "vistas": 403.1,
       "se_quedan": 141.8,
       "seg_por_vista": 141.8,
       "vistas_studio": 141.8,
-      "likes": 378.5,
-      "comentarios": 378.5,
-      "compartidos": 378.5,
-      "subs": 378.5,
-      "pct_visto": 378.5,
-      "seg_por_vista_api": 378.5,
-      "vistas_enganchadas": 378.5,
-      "retencion_3s": 378.5
+      "likes": 403.1,
+      "comentarios": 403.1,
+      "compartidos": 403.1,
+      "subs": 403.1,
+      "pct_visto": 403.1,
+      "seg_por_vista_api": 403.1,
+      "vistas_enganchadas": 403.1,
+      "retencion_3s": 403.1
      },
      "se_quedan": 72.6,
      "seg_por_vista": 20.4,
@@ -4055,18 +4055,18 @@
     "ultima": {
      "vistas": 4208,
      "edad_h": {
-      "vistas": 379.5,
+      "vistas": 404.1,
       "se_quedan": 142.8,
       "seg_por_vista": 142.8,
       "vistas_studio": 142.8,
-      "likes": 379.5,
-      "comentarios": 379.5,
-      "compartidos": 379.5,
-      "subs": 379.5,
-      "pct_visto": 379.5,
-      "seg_por_vista_api": 379.5,
-      "vistas_enganchadas": 379.5,
-      "retencion_3s": 379.5
+      "likes": 404.1,
+      "comentarios": 404.1,
+      "compartidos": 404.1,
+      "subs": 404.1,
+      "pct_visto": 404.1,
+      "seg_por_vista_api": 404.1,
+      "vistas_enganchadas": 404.1,
+      "retencion_3s": 404.1
      },
      "se_quedan": 65.2,
      "seg_por_vista": 26.2,
@@ -4141,12 +4141,12 @@
     "id": "7711366247224462614",
     "publicado": "2026-11-23T15:25+01:00",
     "ultima": {
-     "vistas": 1023,
+     "vistas": 1026,
      "edad_h": {
-      "vistas": 354.1,
-      "likes": 354.1,
-      "comentarios": 354.1,
-      "compartidos": 354.1
+      "vistas": 378.7,
+      "likes": 378.7,
+      "comentarios": 378.7,
+      "compartidos": 378.7
      },
      "likes": 59,
      "comentarios": 0,
@@ -4195,18 +4195,18 @@
     "ultima": {
      "vistas": 5507,
      "edad_h": {
-      "vistas": 354.6,
+      "vistas": 379.2,
       "se_quedan": 117.8,
       "seg_por_vista": 117.8,
       "vistas_studio": 117.8,
-      "likes": 354.6,
-      "comentarios": 354.6,
-      "compartidos": 354.6,
-      "subs": 354.6,
-      "pct_visto": 354.6,
-      "seg_por_vista_api": 354.6,
-      "vistas_enganchadas": 354.6,
-      "retencion_3s": 354.6
+      "likes": 379.2,
+      "comentarios": 379.2,
+      "compartidos": 379.2,
+      "subs": 379.2,
+      "pct_visto": 379.2,
+      "seg_por_vista_api": 379.2,
+      "vistas_enganchadas": 379.2,
+      "retencion_3s": 379.2
      },
      "se_quedan": 75.8,
      "seg_por_vista": 26.3,
@@ -4283,10 +4283,10 @@
     "ultima": {
      "vistas": 874,
      "edad_h": {
-      "vistas": 353.6,
-      "likes": 353.6,
-      "comentarios": 353.6,
-      "compartidos": 353.6
+      "vistas": 378.2,
+      "likes": 378.2,
+      "comentarios": 378.2,
+      "compartidos": 378.2
      },
      "likes": 40,
      "comentarios": 1,
@@ -4335,18 +4335,18 @@
     "ultima": {
      "vistas": 2826,
      "edad_h": {
-      "vistas": 353.6,
+      "vistas": 378.2,
       "se_quedan": 116.8,
       "seg_por_vista": 116.8,
       "vistas_studio": 116.8,
-      "likes": 353.6,
-      "comentarios": 353.6,
-      "compartidos": 353.6,
-      "subs": 353.6,
-      "pct_visto": 353.6,
-      "seg_por_vista_api": 353.6,
-      "vistas_enganchadas": 353.6,
-      "retencion_3s": 353.6
+      "likes": 378.2,
+      "comentarios": 378.2,
+      "compartidos": 378.2,
+      "subs": 378.2,
+      "pct_visto": 378.2,
+      "seg_por_vista_api": 378.2,
+      "vistas_enganchadas": 378.2,
+      "retencion_3s": 378.2
      },
      "se_quedan": 60.0,
      "seg_por_vista": 23.1,
@@ -4421,14 +4421,14 @@
     "id": "7711367394031062294",
     "publicado": "2026-11-23T16:55+01:00",
     "ultima": {
-     "vistas": 1738,
+     "vistas": 1834,
      "edad_h": {
-      "vistas": 352.6,
-      "likes": 352.6,
-      "comentarios": 352.6,
-      "compartidos": 352.6
+      "vistas": 377.2,
+      "likes": 377.2,
+      "comentarios": 377.2,
+      "compartidos": 377.2
      },
-     "likes": 53,
+     "likes": 54,
      "comentarios": 27,
      "compartidos": 1
     },
@@ -4475,15 +4475,15 @@
     "ultima": {
      "vistas": 1759,
      "edad_h": {
-      "vistas": 352.6,
-      "likes": 352.6,
-      "comentarios": 352.6,
-      "compartidos": 352.6,
-      "subs": 352.6,
-      "pct_visto": 352.6,
-      "seg_por_vista_api": 352.6,
-      "vistas_enganchadas": 352.6,
-      "retencion_3s": 352.6
+      "vistas": 377.2,
+      "likes": 377.2,
+      "comentarios": 377.2,
+      "compartidos": 377.2,
+      "subs": 377.2,
+      "pct_visto": 377.2,
+      "seg_por_vista_api": 377.2,
+      "vistas_enganchadas": 377.2,
+      "retencion_3s": 377.2
      },
      "likes": 29,
      "comentarios": 41,
@@ -4557,10 +4557,10 @@
     "ultima": {
      "vistas": 238,
      "edad_h": {
-      "vistas": 344.1,
-      "likes": 344.1,
-      "comentarios": 344.1,
-      "compartidos": 344.1
+      "vistas": 368.7,
+      "likes": 368.7,
+      "comentarios": 368.7,
+      "compartidos": 368.7
      },
      "likes": 8,
      "comentarios": 0,
@@ -4609,18 +4609,18 @@
     "ultima": {
      "vistas": 1540,
      "edad_h": {
-      "vistas": 344.2,
+      "vistas": 368.8,
       "se_quedan": 107.4,
       "seg_por_vista": 107.4,
       "vistas_studio": 107.4,
-      "likes": 344.2,
-      "comentarios": 344.2,
-      "compartidos": 344.2,
-      "subs": 344.2,
-      "pct_visto": 344.2,
-      "seg_por_vista_api": 344.2,
-      "vistas_enganchadas": 344.2,
-      "retencion_3s": 344.2
+      "likes": 368.8,
+      "comentarios": 368.8,
+      "compartidos": 368.8,
+      "subs": 368.8,
+      "pct_visto": 368.8,
+      "seg_por_vista_api": 368.8,
+      "vistas_enganchadas": 368.8,
+      "retencion_3s": 368.8
      },
      "se_quedan": 53.5,
      "seg_por_vista": 19.7,
@@ -4695,12 +4695,12 @@
     "id": "7711528083202886934",
     "publicado": "2026-11-24T10:00+01:00",
     "ultima": {
-     "vistas": 261,
+     "vistas": 262,
      "edad_h": {
-      "vistas": 335.5,
-      "likes": 335.5,
-      "comentarios": 335.5,
-      "compartidos": 335.5
+      "vistas": 360.1,
+      "likes": 360.1,
+      "comentarios": 360.1,
+      "compartidos": 360.1
      },
      "likes": 11,
      "comentarios": 0,
@@ -4751,10 +4751,10 @@
     "ultima": {
      "vistas": 13,
      "edad_h": {
-      "vistas": 333.5,
-      "likes": 333.5,
-      "comentarios": 333.5,
-      "compartidos": 333.5
+      "vistas": 358.1,
+      "likes": 358.1,
+      "comentarios": 358.1,
+      "compartidos": 358.1
      },
      "likes": 0,
      "comentarios": 0,
@@ -4803,18 +4803,18 @@
     "ultima": {
      "vistas": 2148,
      "edad_h": {
-      "vistas": 333.5,
+      "vistas": 358.1,
       "se_quedan": 96.8,
       "seg_por_vista": 96.8,
       "vistas_studio": 96.8,
-      "likes": 333.5,
-      "comentarios": 333.5,
-      "compartidos": 333.5,
-      "subs": 333.5,
-      "pct_visto": 333.5,
-      "seg_por_vista_api": 333.5,
-      "vistas_enganchadas": 333.5,
-      "retencion_3s": 333.5
+      "likes": 358.1,
+      "comentarios": 358.1,
+      "compartidos": 358.1,
+      "subs": 358.1,
+      "pct_visto": 358.1,
+      "seg_por_vista_api": 358.1,
+      "vistas_enganchadas": 358.1,
+      "retencion_3s": 358.1
      },
      "se_quedan": 71.7,
      "seg_por_vista": 21.3,
@@ -4891,10 +4891,10 @@
     "ultima": {
      "vistas": 292,
      "edad_h": {
-      "vistas": 334.0,
-      "likes": 334.0,
-      "comentarios": 334.0,
-      "compartidos": 334.0
+      "vistas": 358.5,
+      "likes": 358.5,
+      "comentarios": 358.5,
+      "compartidos": 358.5
      },
      "likes": 13,
      "comentarios": 1,
@@ -4945,10 +4945,10 @@
     "ultima": {
      "vistas": 11,
      "edad_h": {
-      "vistas": 332.0,
-      "likes": 332.0,
-      "comentarios": 332.0,
-      "compartidos": 332.0
+      "vistas": 356.6,
+      "likes": 356.6,
+      "comentarios": 356.6,
+      "compartidos": 356.6
      },
      "likes": 2,
      "comentarios": 0,
@@ -4999,10 +4999,10 @@
     "ultima": {
      "vistas": 12,
      "edad_h": {
-      "vistas": 330.0,
-      "likes": 330.0,
-      "comentarios": 330.0,
-      "compartidos": 330.0
+      "vistas": 354.6,
+      "likes": 354.6,
+      "comentarios": 354.6,
+      "compartidos": 354.6
      },
      "likes": 1,
      "comentarios": 0,
@@ -5053,10 +5053,10 @@
     "ultima": {
      "vistas": 10,
      "edad_h": {
-      "vistas": 328.0,
-      "likes": 328.0,
-      "comentarios": 328.0,
-      "compartidos": 328.0
+      "vistas": 352.6,
+      "likes": 352.6,
+      "comentarios": 352.6,
+      "compartidos": 352.6
      },
      "likes": 1,
      "comentarios": 0,
@@ -5107,10 +5107,10 @@
     "ultima": {
      "vistas": 6,
      "edad_h": {
-      "vistas": 326.0,
-      "likes": 326.0,
-      "comentarios": 326.0,
-      "compartidos": 326.0
+      "vistas": 350.6,
+      "likes": 350.6,
+      "comentarios": 350.6,
+      "compartidos": 350.6
      },
      "likes": 1,
      "comentarios": 0,
@@ -5161,10 +5161,10 @@
     "ultima": {
      "vistas": 10,
      "edad_h": {
-      "vistas": 321.2,
-      "likes": 321.2,
-      "comentarios": 321.2,
-      "compartidos": 321.2
+      "vistas": 345.8,
+      "likes": 345.8,
+      "comentarios": 345.8,
+      "compartidos": 345.8
      },
      "likes": 1,
      "comentarios": 0,
@@ -5215,18 +5215,18 @@
     "ultima": {
      "vistas": 1160,
      "edad_h": {
-      "vistas": 335.5,
+      "vistas": 360.1,
       "se_quedan": 98.8,
       "seg_por_vista": 98.8,
       "vistas_studio": 98.8,
-      "likes": 335.5,
-      "comentarios": 335.5,
-      "compartidos": 335.5,
-      "subs": 335.5,
-      "pct_visto": 335.5,
-      "seg_por_vista_api": 335.5,
-      "vistas_enganchadas": 335.5,
-      "retencion_3s": 335.5
+      "likes": 360.1,
+      "comentarios": 360.1,
+      "compartidos": 360.1,
+      "subs": 360.1,
+      "pct_visto": 360.1,
+      "seg_por_vista_api": 360.1,
+      "vistas_enganchadas": 360.1,
+      "retencion_3s": 360.1
      },
      "se_quedan": 65.5,
      "seg_por_vista": 19.3,
@@ -5303,15 +5303,15 @@
     "ultima": {
      "vistas": 126,
      "edad_h": {
-      "vistas": 334.1,
-      "likes": 334.1,
-      "comentarios": 334.1,
-      "compartidos": 334.1,
-      "subs": 334.1,
-      "pct_visto": 334.1,
-      "seg_por_vista_api": 334.1,
-      "vistas_enganchadas": 334.1,
-      "retencion_3s": 334.1
+      "vistas": 358.7,
+      "likes": 358.7,
+      "comentarios": 358.7,
+      "compartidos": 358.7,
+      "subs": 358.7,
+      "pct_visto": 358.7,
+      "seg_por_vista_api": 358.7,
+      "vistas_enganchadas": 358.7,
+      "retencion_3s": 358.7
      },
      "likes": 2,
      "comentarios": 1,
@@ -5385,18 +5385,18 @@
     "ultima": {
      "vistas": 1546,
      "edad_h": {
-      "vistas": 321.3,
+      "vistas": 345.8,
       "se_quedan": 84.5,
       "seg_por_vista": 84.5,
       "vistas_studio": 84.5,
-      "likes": 321.3,
-      "comentarios": 321.3,
-      "compartidos": 321.3,
-      "subs": 321.3,
-      "pct_visto": 321.3,
-      "seg_por_vista_api": 321.3,
-      "vistas_enganchadas": 321.3,
-      "retencion_3s": 321.3
+      "likes": 345.8,
+      "comentarios": 345.8,
+      "compartidos": 345.8,
+      "subs": 345.8,
+      "pct_visto": 345.8,
+      "seg_por_vista_api": 345.8,
+      "vistas_enganchadas": 345.8,
+      "retencion_3s": 345.8
      },
      "se_quedan": 66.8,
      "seg_por_vista": 20.2,
@@ -5473,10 +5473,10 @@
     "ultima": {
      "vistas": 11,
      "edad_h": {
-      "vistas": 311.5,
-      "likes": 311.5,
-      "comentarios": 311.5,
-      "compartidos": 311.5
+      "vistas": 336.1,
+      "likes": 336.1,
+      "comentarios": 336.1,
+      "compartidos": 336.1
      },
      "likes": 0,
      "comentarios": 0,
@@ -5527,10 +5527,10 @@
     "ultima": {
      "vistas": 12,
      "edad_h": {
-      "vistas": 309.5,
-      "likes": 309.5,
-      "comentarios": 309.5,
-      "compartidos": 309.5
+      "vistas": 334.1,
+      "likes": 334.1,
+      "comentarios": 334.1,
+      "compartidos": 334.1
      },
      "likes": 1,
      "comentarios": 0,
@@ -5581,18 +5581,18 @@
     "ultima": {
      "vistas": 1772,
      "edad_h": {
-      "vistas": 309.5,
+      "vistas": 334.1,
       "se_quedan": 72.8,
       "seg_por_vista": 72.8,
       "vistas_studio": 72.8,
-      "likes": 309.5,
-      "comentarios": 309.5,
-      "compartidos": 309.5,
-      "subs": 309.5,
-      "pct_visto": 309.5,
-      "seg_por_vista_api": 309.5,
-      "vistas_enganchadas": 309.5,
-      "retencion_3s": 309.5
+      "likes": 334.1,
+      "comentarios": 334.1,
+      "compartidos": 334.1,
+      "subs": 334.1,
+      "pct_visto": 334.1,
+      "seg_por_vista_api": 334.1,
+      "vistas_enganchadas": 334.1,
+      "retencion_3s": 334.1
      },
      "se_quedan": 67.5,
      "seg_por_vista": 21.0,
@@ -5667,17 +5667,17 @@
     "id": "_DU6gOVopOM",
     "publicado": "2026-11-25T10:00+01:00",
     "ultima": {
-     "vistas": 1554,
+     "vistas": 1555,
      "edad_h": {
-      "vistas": 311.5,
-      "likes": 311.5,
-      "comentarios": 311.5,
-      "compartidos": 311.5,
-      "subs": 311.5,
-      "pct_visto": 311.5,
-      "seg_por_vista_api": 311.5,
-      "vistas_enganchadas": 311.5,
-      "retencion_3s": 311.5
+      "vistas": 336.1,
+      "likes": 336.1,
+      "comentarios": 336.1,
+      "compartidos": 336.1,
+      "subs": 336.1,
+      "pct_visto": 336.1,
+      "seg_por_vista_api": 336.1,
+      "vistas_enganchadas": 336.1,
+      "retencion_3s": 336.1
      },
      "likes": 30,
      "comentarios": 2,
@@ -5757,12 +5757,12 @@
     "id": "7712463082236431619",
     "publicado": "2026-11-26T13:55+01:00",
     "ultima": {
-     "vistas": 245,
+     "vistas": 247,
      "edad_h": {
-      "vistas": 283.6,
-      "likes": 283.6,
-      "comentarios": 283.6,
-      "compartidos": 283.6
+      "vistas": 308.2,
+      "likes": 308.2,
+      "comentarios": 308.2,
+      "compartidos": 308.2
      },
      "likes": 17,
      "comentarios": 1,
@@ -5811,18 +5811,18 @@
     "ultima": {
      "vistas": 1151,
      "edad_h": {
-      "vistas": 283.7,
+      "vistas": 308.2,
       "se_quedan": 46.9,
       "seg_por_vista": 46.9,
       "vistas_studio": 46.9,
-      "likes": 283.7,
-      "comentarios": 283.7,
-      "compartidos": 283.7,
-      "subs": 283.7,
-      "pct_visto": 283.7,
-      "seg_por_vista_api": 283.7,
-      "vistas_enganchadas": 283.7,
-      "retencion_3s": 283.7
+      "likes": 308.2,
+      "comentarios": 308.2,
+      "compartidos": 308.2,
+      "subs": 308.2,
+      "pct_visto": 308.2,
+      "seg_por_vista_api": 308.2,
+      "vistas_enganchadas": 308.2,
+      "retencion_3s": 308.2
      },
      "se_quedan": 58.6,
      "seg_por_vista": 19.3,
@@ -5905,10 +5905,10 @@
     "ultima": {
      "vistas": 198,
      "edad_h": {
-      "vistas": 281.5,
-      "likes": 281.5,
-      "comentarios": 281.5,
-      "compartidos": 281.5
+      "vistas": 306.1,
+      "likes": 306.1,
+      "comentarios": 306.1,
+      "compartidos": 306.1
      },
      "likes": 18,
      "comentarios": 1,
@@ -5957,18 +5957,18 @@
     "ultima": {
      "vistas": 1009,
      "edad_h": {
-      "vistas": 281.5,
+      "vistas": 306.1,
       "se_quedan": 44.8,
       "seg_por_vista": 44.8,
       "vistas_studio": 44.8,
-      "likes": 281.5,
-      "comentarios": 281.5,
-      "compartidos": 281.5,
-      "subs": 281.5,
-      "pct_visto": 281.5,
-      "seg_por_vista_api": 281.5,
-      "vistas_enganchadas": 281.5,
-      "retencion_3s": 281.5
+      "likes": 306.1,
+      "comentarios": 306.1,
+      "compartidos": 306.1,
+      "subs": 306.1,
+      "pct_visto": 306.1,
+      "seg_por_vista_api": 306.1,
+      "vistas_enganchadas": 306.1,
+      "retencion_3s": 306.1
      },
      "se_quedan": 52.8,
      "seg_por_vista": 15.8,
@@ -6051,10 +6051,10 @@
     "ultima": {
      "vistas": 183,
      "edad_h": {
-      "vistas": 279.5,
-      "likes": 279.5,
-      "comentarios": 279.5,
-      "compartidos": 279.5
+      "vistas": 304.1,
+      "likes": 304.1,
+      "comentarios": 304.1,
+      "compartidos": 304.1
      },
      "likes": 11,
      "comentarios": 1,
@@ -6103,15 +6103,15 @@
     "ultima": {
      "vistas": 1575,
      "edad_h": {
-      "vistas": 279.5,
-      "likes": 279.5,
-      "comentarios": 279.5,
-      "compartidos": 279.5,
-      "subs": 279.5,
-      "pct_visto": 279.5,
-      "seg_por_vista_api": 279.5,
-      "vistas_enganchadas": 279.5,
-      "retencion_3s": 279.5
+      "vistas": 304.1,
+      "likes": 304.1,
+      "comentarios": 304.1,
+      "compartidos": 304.1,
+      "subs": 304.1,
+      "pct_visto": 304.1,
+      "seg_por_vista_api": 304.1,
+      "vistas_enganchadas": 304.1,
+      "retencion_3s": 304.1
      },
      "likes": 31,
      "comentarios": 8,
@@ -6120,7 +6120,7 @@
      "pct_visto": 102.8,
      "seg_por_vista_api": 56,
      "vistas_enganchadas": 894,
-     "retencion_3s": 164.5
+     "retencion_3s": 164.6
     },
     "24": {
      "vistas": 248,
@@ -6227,18 +6227,18 @@
     "ultima": {
      "vistas": 1100,
      "edad_h": {
-      "vistas": 285.5,
+      "vistas": 310.1,
       "se_quedan": 48.8,
       "seg_por_vista": 48.8,
       "vistas_studio": 48.8,
-      "likes": 285.5,
-      "comentarios": 285.5,
-      "compartidos": 285.5,
-      "subs": 285.5,
-      "pct_visto": 285.5,
-      "seg_por_vista_api": 285.5,
-      "vistas_enganchadas": 285.5,
-      "retencion_3s": 285.5
+      "likes": 310.1,
+      "comentarios": 310.1,
+      "compartidos": 310.1,
+      "subs": 310.1,
+      "pct_visto": 310.1,
+      "seg_por_vista_api": 310.1,
+      "vistas_enganchadas": 310.1,
+      "retencion_3s": 310.1
      },
      "se_quedan": 64.9,
      "seg_por_vista": 21.3,
@@ -6321,18 +6321,18 @@
     "ultima": {
      "vistas": 6379,
      "edad_h": {
-      "vistas": 284.5,
+      "vistas": 309.1,
       "se_quedan": 47.8,
       "seg_por_vista": 47.8,
       "vistas_studio": 47.8,
-      "likes": 284.5,
-      "comentarios": 284.5,
-      "compartidos": 284.5,
-      "subs": 284.5,
-      "pct_visto": 284.5,
-      "seg_por_vista_api": 284.5,
-      "vistas_enganchadas": 284.5,
-      "retencion_3s": 284.5
+      "likes": 309.1,
+      "comentarios": 309.1,
+      "compartidos": 309.1,
+      "subs": 309.1,
+      "pct_visto": 309.1,
+      "seg_por_vista_api": 309.1,
+      "vistas_enganchadas": 309.1,
+      "retencion_3s": 309.1
      },
      "se_quedan": 67.3,
      "seg_por_vista": 28.2,
@@ -6343,7 +6343,7 @@
      "subs": 1,
      "pct_visto": 83.9,
      "seg_por_vista_api": 46,
-     "vistas_enganchadas": 3361,
+     "vistas_enganchadas": 3362,
      "retencion_3s": 127.5
     },
     "24": {
@@ -6415,18 +6415,18 @@
     "ultima": {
      "vistas": 7281,
      "edad_h": {
-      "vistas": 286.5,
+      "vistas": 311.1,
       "se_quedan": 49.8,
       "seg_por_vista": 49.8,
       "vistas_studio": 49.8,
-      "likes": 286.5,
-      "comentarios": 286.5,
-      "compartidos": 286.5,
-      "subs": 286.5,
-      "pct_visto": 286.5,
-      "seg_por_vista_api": 286.5,
-      "vistas_enganchadas": 286.5,
-      "retencion_3s": 286.5
+      "likes": 311.1,
+      "comentarios": 311.1,
+      "compartidos": 311.1,
+      "subs": 311.1,
+      "pct_visto": 311.1,
+      "seg_por_vista_api": 311.1,
+      "vistas_enganchadas": 311.1,
+      "retencion_3s": 311.1
      },
      "se_quedan": 72.3,
      "seg_por_vista": 38.6,
@@ -6565,18 +6565,18 @@
     "ultima": {
      "vistas": 5391,
      "edad_h": {
-      "vistas": 234.6,
-      "likes": 234.6,
-      "comentarios": 234.6,
-      "compartidos": 234.6,
-      "subs": 234.6,
-      "pct_visto": 234.6,
-      "seg_por_vista_api": 234.6,
-      "vistas_enganchadas": 234.6,
-      "retencion_3s": 234.6
+      "vistas": 259.2,
+      "likes": 259.2,
+      "comentarios": 259.2,
+      "compartidos": 259.2,
+      "subs": 259.2,
+      "pct_visto": 259.2,
+      "seg_por_vista_api": 259.2,
+      "vistas_enganchadas": 259.2,
+      "retencion_3s": 259.2
      },
-     "likes": 0,
-     "comentarios": 0,
+     "likes": 101,
+     "comentarios": 2,
      "compartidos": 0,
      "subs": 2,
      "pct_visto": 75.1,
@@ -6647,15 +6647,15 @@
     "ultima": {
      "vistas": 1228,
      "edad_h": {
-      "vistas": 236.6,
-      "likes": 236.6,
-      "comentarios": 236.6,
-      "compartidos": 236.6,
-      "subs": 236.6,
-      "pct_visto": 236.6,
-      "seg_por_vista_api": 236.6,
-      "vistas_enganchadas": 236.6,
-      "retencion_3s": 236.6
+      "vistas": 261.2,
+      "likes": 261.2,
+      "comentarios": 261.2,
+      "compartidos": 261.2,
+      "subs": 261.2,
+      "pct_visto": 261.2,
+      "seg_por_vista_api": 261.2,
+      "vistas_enganchadas": 261.2,
+      "retencion_3s": 261.2
      },
      "likes": 20,
      "comentarios": 0,
@@ -6729,15 +6729,15 @@
     "ultima": {
      "vistas": 1785,
      "edad_h": {
-      "vistas": 235.6,
-      "likes": 235.6,
-      "comentarios": 235.6,
-      "compartidos": 235.6,
-      "subs": 235.6,
-      "pct_visto": 235.6,
-      "seg_por_vista_api": 235.6,
-      "vistas_enganchadas": 235.6,
-      "retencion_3s": 235.6
+      "vistas": 260.2,
+      "likes": 260.2,
+      "comentarios": 260.2,
+      "compartidos": 260.2,
+      "subs": 260.2,
+      "pct_visto": 260.2,
+      "seg_por_vista_api": 260.2,
+      "vistas_enganchadas": 260.2,
+      "retencion_3s": 260.2
      },
      "likes": 29,
      "comentarios": 6,
@@ -6811,10 +6811,10 @@
     "ultima": {
      "vistas": 868,
      "edad_h": {
-      "vistas": 184.8,
-      "likes": 184.8,
-      "comentarios": 184.8,
-      "compartidos": 184.8
+      "vistas": 209.4,
+      "likes": 209.4,
+      "comentarios": 209.4,
+      "compartidos": 209.4
      },
      "likes": 42,
      "comentarios": 0,
@@ -6863,15 +6863,15 @@
     "ultima": {
      "vistas": 1153,
      "edad_h": {
-      "vistas": 184.9,
-      "likes": 184.9,
-      "comentarios": 184.9,
-      "compartidos": 184.9,
-      "subs": 184.9,
-      "pct_visto": 184.9,
-      "seg_por_vista_api": 184.9,
-      "vistas_enganchadas": 184.9,
-      "retencion_3s": 184.9
+      "vistas": 209.5,
+      "likes": 209.5,
+      "comentarios": 209.5,
+      "compartidos": 209.5,
+      "subs": 209.5,
+      "pct_visto": 209.5,
+      "seg_por_vista_api": 209.5,
+      "vistas_enganchadas": 209.5,
+      "retencion_3s": 209.5
      },
      "likes": 34,
      "comentarios": 0,
@@ -6943,12 +6943,12 @@
     "id": "7713991308267834646",
     "publicado": "2026-11-30T17:40+01:00",
     "ultima": {
-     "vistas": 785,
+     "vistas": 786,
      "edad_h": {
-      "vistas": 183.9,
-      "likes": 183.9,
-      "comentarios": 183.9,
-      "compartidos": 183.9
+      "vistas": 208.4,
+      "likes": 208.4,
+      "comentarios": 208.4,
+      "compartidos": 208.4
      },
      "likes": 35,
      "comentarios": 0,
@@ -6995,17 +6995,17 @@
     "id": "pIY2c8HEgeA",
     "publicado": "2026-11-30T17:40+01:00",
     "ultima": {
-     "vistas": 1174,
+     "vistas": 1175,
      "edad_h": {
-      "vistas": 183.9,
-      "likes": 183.9,
-      "comentarios": 183.9,
-      "compartidos": 183.9,
-      "subs": 183.9,
-      "pct_visto": 183.9,
-      "seg_por_vista_api": 183.9,
-      "vistas_enganchadas": 183.9,
-      "retencion_3s": 183.9
+      "vistas": 208.4,
+      "likes": 208.4,
+      "comentarios": 208.4,
+      "compartidos": 208.4,
+      "subs": 208.4,
+      "pct_visto": 208.4,
+      "seg_por_vista_api": 208.4,
+      "vistas_enganchadas": 208.4,
+      "retencion_3s": 208.4
      },
      "likes": 36,
      "comentarios": 0,
@@ -7077,12 +7077,12 @@
     "id": "7713991873085328662",
     "publicado": "2026-11-30T18:40+01:00",
     "ultima": {
-     "vistas": 769,
+     "vistas": 771,
      "edad_h": {
-      "vistas": 182.9,
-      "likes": 182.9,
-      "comentarios": 182.9,
-      "compartidos": 182.9
+      "vistas": 207.4,
+      "likes": 207.4,
+      "comentarios": 207.4,
+      "compartidos": 207.4
      },
      "likes": 32,
      "comentarios": 1,
@@ -7131,15 +7131,15 @@
     "ultima": {
      "vistas": 1077,
      "edad_h": {
-      "vistas": 182.9,
-      "likes": 182.9,
-      "comentarios": 182.9,
-      "compartidos": 182.9,
-      "subs": 182.9,
-      "pct_visto": 182.9,
-      "seg_por_vista_api": 182.9,
-      "vistas_enganchadas": 182.9,
-      "retencion_3s": 182.9
+      "vistas": 207.4,
+      "likes": 207.4,
+      "comentarios": 207.4,
+      "compartidos": 207.4,
+      "subs": 207.4,
+      "pct_visto": 207.4,
+      "seg_por_vista_api": 207.4,
+      "vistas_enganchadas": 207.4,
+      "retencion_3s": 207.4
      },
      "likes": 17,
      "comentarios": 0,
@@ -7211,12 +7211,12 @@
     "id": "7714029813891190038",
     "publicado": "2026-11-30T19:15+01:00",
     "ultima": {
-     "vistas": 1346,
+     "vistas": 1349,
      "edad_h": {
-      "vistas": 182.3,
-      "likes": 182.3,
-      "comentarios": 182.3,
-      "compartidos": 182.3
+      "vistas": 206.8,
+      "likes": 206.8,
+      "comentarios": 206.8,
+      "compartidos": 206.8
      },
      "likes": 68,
      "comentarios": 0,
@@ -7267,14 +7267,14 @@
     "ultima": {
      "vistas": 8,
      "edad_h": {
-      "vistas": 182.4,
-      "likes": 182.4,
-      "comentarios": 182.4,
-      "compartidos": 182.4,
-      "subs": 182.4,
-      "pct_visto": 182.4,
-      "seg_por_vista_api": 182.4,
-      "vistas_enganchadas": 182.4
+      "vistas": 207.0,
+      "likes": 207.0,
+      "comentarios": 207.0,
+      "compartidos": 207.0,
+      "subs": 207.0,
+      "pct_visto": 207.0,
+      "seg_por_vista_api": 207.0,
+      "vistas_enganchadas": 207.0
      },
      "likes": 0,
      "comentarios": 0,
@@ -7341,12 +7341,12 @@
     "id": "7715153384927497494",
     "publicado": "2026-12-03T19:55+01:00",
     "ultima": {
-     "vistas": 4750,
+     "vistas": 4755,
      "edad_h": {
-      "vistas": 109.6,
-      "likes": 109.6,
-      "comentarios": 109.6,
-      "compartidos": 109.6
+      "vistas": 134.2,
+      "likes": 134.2,
+      "comentarios": 134.2,
+      "compartidos": 134.2
      },
      "likes": 186,
      "comentarios": 3,
@@ -7383,24 +7383,24 @@
     "ultima": {
      "vistas": 1136,
      "edad_h": {
-      "vistas": 109.7,
-      "likes": 109.7,
-      "comentarios": 109.7,
-      "compartidos": 109.7,
-      "subs": 109.7,
-      "pct_visto": 109.7,
-      "seg_por_vista_api": 109.7,
-      "vistas_enganchadas": 109.7,
-      "retencion_3s": 109.7
+      "vistas": 134.3,
+      "likes": 134.3,
+      "comentarios": 134.3,
+      "compartidos": 134.3,
+      "subs": 134.3,
+      "pct_visto": 134.3,
+      "seg_por_vista_api": 134.3,
+      "vistas_enganchadas": 134.3,
+      "retencion_3s": 134.3
      },
      "likes": 27,
      "comentarios": 0,
      "compartidos": 0,
      "subs": 0,
-     "pct_visto": 55.7,
+     "pct_visto": 55.8,
      "seg_por_vista_api": 31,
      "vistas_enganchadas": 706,
-     "retencion_3s": 109.4
+     "retencion_3s": 109.3
     },
     "24": {
      "vistas": 1088,
@@ -7441,12 +7441,12 @@
     "id": "7715153970418699542",
     "publicado": "2026-12-03T20:55+01:00",
     "ultima": {
-     "vistas": 1279,
+     "vistas": 1281,
      "edad_h": {
-      "vistas": 108.6,
-      "likes": 108.6,
-      "comentarios": 108.6,
-      "compartidos": 108.6
+      "vistas": 133.2,
+      "likes": 133.2,
+      "comentarios": 133.2,
+      "compartidos": 133.2
      },
      "likes": 42,
      "comentarios": 1,
@@ -7481,26 +7481,26 @@
     "id": "bnbY97wZboc",
     "publicado": "2026-12-03T20:55+01:00",
     "ultima": {
-     "vistas": 2319,
+     "vistas": 2320,
      "edad_h": {
-      "vistas": 108.6,
-      "likes": 108.6,
-      "comentarios": 108.6,
-      "compartidos": 108.6,
-      "subs": 108.6,
-      "pct_visto": 108.6,
-      "seg_por_vista_api": 108.6,
-      "vistas_enganchadas": 108.6,
-      "retencion_3s": 108.6
+      "vistas": 133.2,
+      "likes": 133.2,
+      "comentarios": 133.2,
+      "compartidos": 133.2,
+      "subs": 133.2,
+      "pct_visto": 133.2,
+      "seg_por_vista_api": 133.2,
+      "vistas_enganchadas": 133.2,
+      "retencion_3s": 133.2
      },
      "likes": 45,
      "comentarios": 0,
      "compartidos": 0,
-     "subs": 0,
-     "pct_visto": 68.7,
+     "subs": 1,
+     "pct_visto": 68.6,
      "seg_por_vista_api": 33,
-     "vistas_enganchadas": 1271,
-     "retencion_3s": 115.4
+     "vistas_enganchadas": 1279,
+     "retencion_3s": 115.3
     },
     "24": {
      "vistas": 1397,
@@ -7543,10 +7543,10 @@
     "ultima": {
      "vistas": 2723,
      "edad_h": {
-      "vistas": 107.6,
-      "likes": 107.6,
-      "comentarios": 107.6,
-      "compartidos": 107.6
+      "vistas": 132.2,
+      "likes": 132.2,
+      "comentarios": 132.2,
+      "compartidos": 132.2
      },
      "likes": 99,
      "comentarios": 0,
@@ -7583,23 +7583,23 @@
     "ultima": {
      "vistas": 1447,
      "edad_h": {
-      "vistas": 107.6,
-      "likes": 107.6,
-      "comentarios": 107.6,
-      "compartidos": 107.6,
-      "subs": 107.6,
-      "pct_visto": 107.6,
-      "seg_por_vista_api": 107.6,
-      "vistas_enganchadas": 107.6,
-      "retencion_3s": 107.6
+      "vistas": 132.2,
+      "likes": 132.2,
+      "comentarios": 132.2,
+      "compartidos": 132.2,
+      "subs": 132.2,
+      "pct_visto": 132.2,
+      "seg_por_vista_api": 132.2,
+      "vistas_enganchadas": 132.2,
+      "retencion_3s": 132.2
      },
      "likes": 20,
      "comentarios": 0,
      "compartidos": 0,
      "subs": 1,
-     "pct_visto": 49.4,
+     "pct_visto": 49.5,
      "seg_por_vista_api": 24,
-     "vistas_enganchadas": 810,
+     "vistas_enganchadas": 822,
      "retencion_3s": 108.3
     },
     "24": {
@@ -7641,12 +7641,12 @@
     "id": "7715848628996148502",
     "publicado": "2026-12-05T16:53+01:00",
     "ultima": {
-     "vistas": 2772,
+     "vistas": 2774,
      "edad_h": {
-      "vistas": 64.6,
-      "likes": 64.6,
-      "comentarios": 64.6,
-      "compartidos": 64.6
+      "vistas": 89.2,
+      "likes": 89.2,
+      "comentarios": 89.2,
+      "compartidos": 89.2
      },
      "likes": 111,
      "comentarios": 0,
@@ -7681,26 +7681,26 @@
     "id": "X2KvLcC-CW0",
     "publicado": "2026-12-05T16:49+01:00",
     "ultima": {
-     "vistas": 4889,
+     "vistas": 4899,
      "edad_h": {
-      "vistas": 64.7,
-      "likes": 64.7,
-      "comentarios": 64.7,
-      "compartidos": 64.7,
-      "subs": 64.7,
-      "pct_visto": 64.7,
-      "seg_por_vista_api": 64.7,
-      "vistas_enganchadas": 64.7,
-      "retencion_3s": 64.7
+      "vistas": 89.3,
+      "likes": 89.3,
+      "comentarios": 89.3,
+      "compartidos": 89.3,
+      "subs": 89.3,
+      "pct_visto": 89.3,
+      "seg_por_vista_api": 89.3,
+      "vistas_enganchadas": 89.3,
+      "retencion_3s": 89.3
      },
-     "likes": 85,
+     "likes": 86,
      "comentarios": 0,
      "compartidos": 0,
      "subs": 5,
-     "pct_visto": 72.4,
-     "seg_por_vista_api": 41,
-     "vistas_enganchadas": 1847,
-     "retencion_3s": 112.2
+     "pct_visto": 76.2,
+     "seg_por_vista_api": 44,
+     "vistas_enganchadas": 2684,
+     "retencion_3s": 113.9
     },
     "24": {
      "vistas": 3271,
@@ -7741,12 +7741,12 @@
     "id": "7715849296494546198",
     "publicado": "2026-12-05T17:55+01:00",
     "ultima": {
-     "vistas": 2282,
+     "vistas": 2293,
      "edad_h": {
-      "vistas": 63.6,
-      "likes": 63.6,
-      "comentarios": 63.6,
-      "compartidos": 63.6
+      "vistas": 88.2,
+      "likes": 88.2,
+      "comentarios": 88.2,
+      "compartidos": 88.2
      },
      "likes": 57,
      "comentarios": 1,
@@ -7781,26 +7781,26 @@
     "id": "9buzGBkAzlA",
     "publicado": "2026-12-05T17:55+01:00",
     "ultima": {
-     "vistas": 2173,
+     "vistas": 2204,
      "edad_h": {
-      "vistas": 63.6,
-      "likes": 63.6,
-      "comentarios": 63.6,
-      "compartidos": 63.6,
-      "subs": 63.6,
-      "pct_visto": 63.6,
-      "seg_por_vista_api": 63.6,
-      "vistas_enganchadas": 63.6,
-      "retencion_3s": 63.6
+      "vistas": 88.2,
+      "likes": 88.2,
+      "comentarios": 88.2,
+      "compartidos": 88.2,
+      "subs": 88.2,
+      "pct_visto": 88.2,
+      "seg_por_vista_api": 88.2,
+      "vistas_enganchadas": 88.2,
+      "retencion_3s": 88.2
      },
-     "likes": 29,
+     "likes": 31,
      "comentarios": 0,
      "compartidos": 0,
      "subs": 1,
-     "pct_visto": 56.0,
-     "seg_por_vista_api": 30,
-     "vistas_enganchadas": 724,
-     "retencion_3s": 112.8
+     "pct_visto": 69.6,
+     "seg_por_vista_api": 38,
+     "vistas_enganchadas": 1226,
+     "retencion_3s": 126.1
     },
     "24": {
      "vistas": 1419,
@@ -7841,14 +7841,14 @@
     "id": "7715849919583571222",
     "publicado": "2026-12-05T18:55+01:00",
     "ultima": {
-     "vistas": 2934,
+     "vistas": 2960,
      "edad_h": {
-      "vistas": 62.6,
-      "likes": 62.6,
-      "comentarios": 62.6,
-      "compartidos": 62.6
+      "vistas": 87.2,
+      "likes": 87.2,
+      "comentarios": 87.2,
+      "compartidos": 87.2
      },
-     "likes": 108,
+     "likes": 109,
      "comentarios": 8,
      "compartidos": 2
     },
@@ -7881,26 +7881,26 @@
     "id": "aaFvxziCamc",
     "publicado": "2026-12-05T18:55+01:00",
     "ultima": {
-     "vistas": 1391,
+     "vistas": 1419,
      "edad_h": {
-      "vistas": 62.6,
-      "likes": 62.6,
-      "comentarios": 62.6,
-      "compartidos": 62.6,
-      "subs": 62.6,
-      "pct_visto": 62.6,
-      "seg_por_vista_api": 62.6,
-      "vistas_enganchadas": 62.6,
-      "retencion_3s": 62.6
+      "vistas": 87.2,
+      "likes": 87.2,
+      "comentarios": 87.2,
+      "compartidos": 87.2,
+      "subs": 87.2,
+      "pct_visto": 87.2,
+      "seg_por_vista_api": 87.2,
+      "vistas_enganchadas": 87.2,
+      "retencion_3s": 87.2
      },
      "likes": 26,
      "comentarios": 2,
      "compartidos": 0,
      "subs": 2,
-     "pct_visto": 57.4,
-     "seg_por_vista_api": 28,
-     "vistas_enganchadas": 702,
-     "retencion_3s": 110.7
+     "pct_visto": 58.1,
+     "seg_por_vista_api": 29,
+     "vistas_enganchadas": 774,
+     "retencion_3s": 111.2
     },
     "24": {
      "vistas": 1291,
@@ -7941,12 +7941,12 @@
     "id": "7716375447474343190",
     "publicado": "2026-12-07T02:58+01:00",
     "ultima": {
-     "vistas": 727,
+     "vistas": 731,
      "edad_h": {
-      "vistas": 30.6,
-      "likes": 30.6,
-      "comentarios": 30.6,
-      "compartidos": 30.6
+      "vistas": 55.1,
+      "likes": 55.1,
+      "comentarios": 55.1,
+      "compartidos": 55.1
      },
      "likes": 14,
      "comentarios": 0,
@@ -7963,20 +7963,44 @@
      },
      "comentarios": 0,
      "compartidos": 0
+    },
+    "48": {
+     "vistas": 730,
+     "vistas_modo": "interpolada",
+     "likes": 14,
+     "edad_h": {
+      "likes": 55.1,
+      "comentarios": 55.1,
+      "compartidos": 55.1
+     },
+     "comentarios": 0,
+     "compartidos": 0
     }
    },
    "youtube": {
     "id": "Biqw_-JFlUU",
     "publicado": "2026-12-07T02:53+01:00",
     "ultima": {
-     "vistas": 1085,
+     "vistas": 1114,
      "edad_h": {
-      "vistas": 30.6,
-      "likes": 30.6,
-      "comentarios": 30.6
+      "vistas": 55.2,
+      "likes": 55.2,
+      "comentarios": 55.2,
+      "compartidos": 55.2,
+      "subs": 55.2,
+      "pct_visto": 55.2,
+      "seg_por_vista_api": 55.2,
+      "vistas_enganchadas": 55.2,
+      "retencion_3s": 55.2
      },
-     "likes": 23,
-     "comentarios": 1
+     "likes": 27,
+     "comentarios": 1,
+     "compartidos": 0,
+     "subs": 1,
+     "pct_visto": 53.2,
+     "seg_por_vista_api": 30,
+     "vistas_enganchadas": 639,
+     "retencion_3s": 122.1
     },
     "24": {
      "vistas": 1070,
@@ -7987,6 +8011,28 @@
       "comentarios": 30.6
      },
      "comentarios": 1
+    },
+    "48": {
+     "vistas": 1105,
+     "vistas_modo": "interpolada",
+     "likes": 27,
+     "edad_h": {
+      "likes": 55.2,
+      "comentarios": 55.2,
+      "compartidos": 55.2,
+      "subs": 55.2,
+      "pct_visto": 55.2,
+      "seg_por_vista_api": 55.2,
+      "vistas_enganchadas": 55.2,
+      "retencion_3s": 55.2
+     },
+     "comentarios": 1,
+     "compartidos": 0,
+     "subs": 1,
+     "pct_visto": 53.2,
+     "seg_por_vista_api": 30,
+     "vistas_enganchadas": 639,
+     "retencion_3s": 122.1
     }
    }
   },
@@ -7995,14 +8041,26 @@
     "id": "7716376004167486742",
     "publicado": "2026-12-07T12:00+01:00",
     "ultima": {
-     "vistas": 2732,
+     "vistas": 2756,
      "edad_h": {
-      "vistas": 21.5,
-      "likes": 21.5,
-      "comentarios": 21.5,
-      "compartidos": 21.5
+      "vistas": 46.1,
+      "likes": 46.1,
+      "comentarios": 46.1,
+      "compartidos": 46.1
      },
-     "likes": 116,
+     "likes": 119,
+     "comentarios": 2,
+     "compartidos": 5
+    },
+    "24": {
+     "vistas": 2735,
+     "vistas_modo": "interpolada",
+     "likes": 119,
+     "edad_h": {
+      "likes": 46.1,
+      "comentarios": 46.1,
+      "compartidos": 46.1
+     },
      "comentarios": 2,
      "compartidos": 5
     }
@@ -8011,14 +8069,24 @@
     "id": "GK-7-Y7xv20",
     "publicado": "2026-12-07T12:00+01:00",
     "ultima": {
-     "vistas": 2114,
+     "vistas": 25228,
      "edad_h": {
-      "vistas": 21.5,
-      "likes": 21.5,
-      "comentarios": 21.5
+      "vistas": 46.1,
+      "likes": 46.1,
+      "comentarios": 46.1
      },
-     "likes": 55,
-     "comentarios": 0
+     "likes": 874,
+     "comentarios": 12
+    },
+    "24": {
+     "vistas": 2761,
+     "vistas_modo": "interpolada",
+     "likes": 874,
+     "edad_h": {
+      "likes": 46.1,
+      "comentarios": 46.1
+     },
+     "comentarios": 12
     }
    }
   },
@@ -8027,15 +8095,27 @@
     "id": "7716376417717587222",
     "publicado": "2026-12-07T18:00+01:00",
     "ultima": {
-     "vistas": 2452,
+     "vistas": 2479,
      "edad_h": {
-      "vistas": 15.5,
-      "likes": 15.5,
-      "comentarios": 15.5,
-      "compartidos": 15.5
+      "vistas": 40.1,
+      "likes": 40.1,
+      "comentarios": 40.1,
+      "compartidos": 40.1
      },
-     "likes": 92,
-     "comentarios": 2,
+     "likes": 93,
+     "comentarios": 3,
+     "compartidos": 2
+    },
+    "24": {
+     "vistas": 2461,
+     "vistas_modo": "interpolada",
+     "likes": 93,
+     "edad_h": {
+      "likes": 40.1,
+      "comentarios": 40.1,
+      "compartidos": 40.1
+     },
+     "comentarios": 3,
      "compartidos": 2
     }
    },
@@ -8043,13 +8123,119 @@
     "id": "mw4CbUlYJSU",
     "publicado": "2026-12-07T18:00+01:00",
     "ultima": {
-     "vistas": 1727,
+     "vistas": 5002,
      "edad_h": {
-      "vistas": 15.5,
-      "likes": 15.5,
-      "comentarios": 15.5
+      "vistas": 40.1,
+      "likes": 40.1,
+      "comentarios": 40.1
      },
-     "likes": 55,
+     "likes": 101,
+     "comentarios": 3
+    },
+    "24": {
+     "vistas": 2506,
+     "vistas_modo": "interpolada",
+     "likes": 101,
+     "edad_h": {
+      "likes": 40.1,
+      "comentarios": 40.1
+     },
+     "comentarios": 3
+    }
+   }
+  },
+  "Hg4UnU3XHqw": {
+   "tiktok": {
+    "id": "7717005271880437014",
+    "publicado": "2026-12-08T19:41+01:00",
+    "ultima": {
+     "vistas": 909,
+     "edad_h": {
+      "vistas": 14.4,
+      "likes": 14.4,
+      "comentarios": 14.4,
+      "compartidos": 14.4
+     },
+     "likes": 26,
+     "comentarios": 1,
+     "compartidos": 0
+    }
+   },
+   "youtube": {
+    "id": "Hg4UnU3XHqw",
+    "publicado": "2026-12-08T19:12+01:00",
+    "ultima": {
+     "vistas": 1093,
+     "edad_h": {
+      "vistas": 14.9,
+      "likes": 14.9,
+      "comentarios": 14.9
+     },
+     "likes": 22,
+     "comentarios": 2
+    }
+   }
+  },
+  "elPWIuYfE4o": {
+   "tiktok": {
+    "id": "7717005613397593347",
+    "publicado": "2026-12-08T20:15+01:00",
+    "ultima": {
+     "vistas": 1062,
+     "edad_h": {
+      "vistas": 13.8,
+      "likes": 13.8,
+      "comentarios": 13.8,
+      "compartidos": 13.8
+     },
+     "likes": 52,
+     "comentarios": 1,
+     "compartidos": 1
+    }
+   },
+   "youtube": {
+    "id": "elPWIuYfE4o",
+    "publicado": "2026-12-08T20:15+01:00",
+    "ultima": {
+     "vistas": 1248,
+     "edad_h": {
+      "vistas": 13.8,
+      "likes": 13.8,
+      "comentarios": 13.8
+     },
+     "likes": 15,
+     "comentarios": 1
+    }
+   }
+  },
+  "QSqn7IgnkH4": {
+   "tiktok": {
+    "id": "7717006027303963926",
+    "publicado": "2026-12-08T21:15+01:00",
+    "ultima": {
+     "vistas": 1998,
+     "edad_h": {
+      "vistas": 12.8,
+      "likes": 12.8,
+      "comentarios": 12.8,
+      "compartidos": 12.8
+     },
+     "likes": 78,
+     "comentarios": 3,
+     "compartidos": 1
+    }
+   },
+   "youtube": {
+    "id": "QSqn7IgnkH4",
+    "publicado": "2026-12-08T21:15+01:00",
+    "ultima": {
+     "vistas": 1262,
+     "edad_h": {
+      "vistas": 12.8,
+      "likes": 12.8,
+      "comentarios": 12.8
+     },
+     "likes": 38,
      "comentarios": 0
     }
    }
