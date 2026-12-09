@@ -76,3 +76,10 @@ Petición de Jorge: «cambialos a como los hemos hecho ultimamente» (antes de p
 
 Nota: al pasar por el chat el MP4 cambia de huella (≈6 KB más de cabecera, mismo vídeo y misma duración); vale la del Mac, que es la que se sube. Lo mismo explica la diferencia de huella de la v1 (y del lote 12-02).
 Estado: **en revisión (v2)**, esperando «ok» en el chat.
+
+## Publicación v2 (2026-12-09)
+«ok» de Jorge a las ≈17:55 en el chat («quiero que los subas con una hora de diferencia»), tras ver la v2. YouTube por API desde el Mac de Jorge, con portada (sin duplicados: el script mira las últimas subidas):
+- 01 https://youtube.com/shorts/hHQ3QmTn7bQ — **público** ≈17:58.
+- 02 https://youtube.com/shorts/Y14sj_hIMNg — **programado** 19:00.
+- 03 https://youtube.com/shorts/DIqX7Nbbu5A — **programado** 20:00.
+- TikTok: en curso desde el navegador integrado (Jorge elige cada archivo); 02 y 03 programados a las mismas horas.
