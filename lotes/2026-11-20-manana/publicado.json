@@ -1,5 +1,56 @@
 {
- "01": {"youtube": {"id": "hHQ3QmTn7bQ", "url": "https://youtube.com/shorts/hHQ3QmTn7bQ", "estado": "público", "publicaEn": null, "portada": "puesta", "version": 2}},
- "02": {"youtube": {"id": "Y14sj_hIMNg", "url": "https://youtube.com/shorts/Y14sj_hIMNg", "estado": "programado", "publicaEn": "2026-12-09T19:00:00+01:00", "portada": "puesta", "version": 2}},
- "03": {"youtube": {"id": "DIqX7Nbbu5A", "url": "https://youtube.com/shorts/DIqX7Nbbu5A", "estado": "programado", "publicaEn": "2026-12-09T20:00:00+01:00", "portada": "puesta", "version": 2}}
+ "01": {
+  "youtube": {
+   "id": "hHQ3QmTn7bQ",
+   "url": "https://youtube.com/shorts/hHQ3QmTn7bQ",
+   "estado": "público",
+   "publicaEn": null,
+   "portada": "puesta",
+   "version": 2
+  },
+  "tiktok": {
+   "id": "7717349971024006422",
+   "url": "https://www.tiktok.com/@parece.mentira85/video/7717349971024006422",
+   "estado": "público",
+   "publicaEn": null,
+   "portada": "subida (portada_v2.jpg)",
+   "version": 2
+  }
+ },
+ "02": {
+  "youtube": {
+   "id": "Y14sj_hIMNg",
+   "url": "https://youtube.com/shorts/Y14sj_hIMNg",
+   "estado": "programado",
+   "publicaEn": "2026-12-09T19:00:00+01:00",
+   "portada": "puesta",
+   "version": 2
+  },
+  "tiktok": {
+   "id": "7717350393025531138",
+   "url": "https://www.tiktok.com/@parece.mentira85/video/7717350393025531138",
+   "estado": "programado",
+   "publicaEn": "2026-12-09T19:00:00+01:00",
+   "portada": "subida (portada_v2.jpg)",
+   "version": 2
+  }
+ },
+ "03": {
+  "youtube": {
+   "id": "DIqX7Nbbu5A",
+   "url": "https://youtube.com/shorts/DIqX7Nbbu5A",
+   "estado": "programado",
+   "publicaEn": "2026-12-09T20:00:00+01:00",
+   "portada": "puesta",
+   "version": 2
+  },
+  "tiktok": {
+   "id": "7717350670717881602",
+   "url": "https://www.tiktok.com/@parece.mentira85/video/7717350670717881602",
+   "estado": "programado",
+   "publicaEn": "2026-12-09T20:00:00+01:00",
+   "portada": "subida (portada_v2.jpg)",
+   "version": 2
+  }
+ }
 }

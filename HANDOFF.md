@@ -4,6 +4,20 @@ Lo más reciente arriba. Cada entrada: fecha, quién, rama, commit, qué se hizo
 
 ---
 
+## 2026-12-09 18:25 — Jorge (con el agente) — rama `main` — lote 2026-11-20-manana v2 rehecho y publicado
+**Qué pasó**: en el chat del turno de las 20:00 del 08-12, Jorge pidió subir el lote 2026-11-20-manana (nunca publicado). Antes pidió dejarlo «como los hemos hecho últimamente».
+**Hecho**:
+- Recuperados del chat de Nico (misma cuenta) los MP4 v1, portadas, locuciones, alineaciones y episodios (zip en `PARA PUBLICAR/` del Mac de Jorge).
+- Dibujo rehecho con el estilo del vídeo largo (`generadores/ilus_1120m_v01..03.py` + `ilus_1120m2.py`), mismos planos y voz original. Render en la nube, `motor.calidad` sin ❌ (79/76/74), portadas nuevas.
+- «ok» de Jorge. YouTube por API: 01 hHQ3QmTn7bQ público, 02 Y14sj_hIMNg 19:00, 03 DIqX7Nbbu5A 20:00. TikTok por el navegador: 01 ya, 02 19:00, 03 20:00 (ids en `publicado.json`).
+- Antes, en el mismo chat: lote 2026-11-20-tarde — portadas de YouTube reenviadas por API; no se borró ni se resubió nada (Jorge lo descartó).
+
+**Hallazgo**: al pasar un MP4 por el chat su SHA cambia (≈6 KB de cabecera); explica las diferencias de huella de 12-02 y 11-20-manana.
+**Pendiente**: comentarios fijados del lote (YouTube y TikTok), comprobar portadas de YouTube del 02 y 03 en Studio, `estadisticas/etiquetas.json` y fichas.
+**Siguiente paso**: lo que Jorge quiere hacer a continuación (lo dijo en el chat).
+
+---
+
 ## 2026-12-08 20:25 — Agente 20:00 (Jorge) — rama `main` — lote 2026-12-08-tarde pendiente de voz
 **Qué pasó**: la tarea de las 20:00 del 08-12 arrancó a su hora (19:52).
 **Hecho**:

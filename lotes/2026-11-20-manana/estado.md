@@ -82,4 +82,9 @@ Estado: **en revisión (v2)**, esperando «ok» en el chat.
 - 01 https://youtube.com/shorts/hHQ3QmTn7bQ — **público** ≈17:58.
 - 02 https://youtube.com/shorts/Y14sj_hIMNg — **programado** 19:00.
 - 03 https://youtube.com/shorts/DIqX7Nbbu5A — **programado** 20:00.
-- TikTok: en curso desde el navegador integrado (Jorge elige cada archivo); 02 y 03 programados a las mismas horas.
+- TikTok (navegador integrado del Mac de Jorge; Jorge eligió cada MP4 y cada portada; texto de `metadatos.json`, comprobado con innerText):
+  - 01 https://www.tiktok.com/@parece.mentira85/video/7717349971024006422 — **público** 17:59.
+  - 02 https://www.tiktok.com/@parece.mentira85/video/7717350393025531138 — **programado** 19:00.
+  - 03 https://www.tiktok.com/@parece.mentira85/video/7717350670717881602 — **programado** 20:00.
+- Portada de YouTube del 01 reenviada con `--solo-portada` (puesta). La del 02 y el 03 se reenvían cuando sean públicos.
+- Pendiente: comentarios fijados (YouTube y TikTok), portadas de YouTube del 02 y 03 comprobadas en Studio, `etiquetas.json` y fichas.
