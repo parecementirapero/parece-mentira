@@ -1,0 +1,50 @@
+{
+ "01": {
+  "youtube": {
+   "id": "V2DYCwIkUco",
+   "url": "https://youtube.com/shorts/V2DYCwIkUco",
+   "estado": "público",
+   "publicaEn": null,
+   "portada": "puesta"
+  },
+  "tiktok": {
+   "id": "7717643872024661270",
+   "url": "https://www.tiktok.com/@parecementiramedia/video/7717643872024661270",
+   "estado": "público",
+   "publicaEn": null,
+   "portada": "subida"
+  }
+ },
+ "02": {
+  "youtube": {
+   "id": "VtFMNpfwlh4",
+   "url": "https://youtube.com/shorts/VtFMNpfwlh4",
+   "estado": "programado",
+   "publicaEn": "2026-12-10T14:00:00+01:00",
+   "portada": "puesta"
+  },
+  "tiktok": {
+   "id": "7717644305053093142",
+   "url": "https://www.tiktok.com/@parecementiramedia/video/7717644305053093142",
+   "estado": "programado",
+   "publicaEn": "2026-12-10T14:00:00+01:00",
+   "portada": "subida"
+  }
+ },
+ "03": {
+  "youtube": {
+   "id": "16XQfYKBgEU",
+   "url": "https://youtube.com/shorts/16XQfYKBgEU",
+   "estado": "programado",
+   "publicaEn": "2026-12-10T15:00:00+01:00",
+   "portada": "puesta"
+  },
+  "tiktok": {
+   "id": "7717644588252597526",
+   "url": "https://www.tiktok.com/@parecementiramedia/video/7717644588252597526",
+   "estado": "programado",
+   "publicaEn": "2026-12-10T15:00:00+01:00",
+   "portada": "subida"
+  }
+ }
+}

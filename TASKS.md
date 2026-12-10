@@ -16,6 +16,8 @@ Regla: si una tarea está en curso por la otra persona, no se toca.
 - [ ] Voz nueva «Narrador PM - Curiosidades v2» con Voice Design (prompt de documental de misterio de Nico; motivo: la v1 suena robótica/plana, nasal y con mal ritmo) — Nico — 2026-11-16 09:58 — falta generarla en ElevenLabs y pasar el voice_id
 
 ## Pendiente
+- [ ] Comentarios fijados del lote 2026-12-01-tarde (YouTube y TikTok) y del 2026-11-20-manana; comprobar portadas de YouTube en Studio — Jorge
+- [ ] Recuperar de los chats de Nico los vídeos con audio de 11-16-manana, 11-19-manana (01-02) y los de TikTok pendientes (11-22, 11-25, 11-28-manana): textos para pegar en el chat https://claude.ai/code/session_019BG1dKZygMuME9B6Dijoxk — Jorge
 - [ ] Comentarios fijados del lote 2026-12-03-tarde (YouTube y TikTok; textos en `metadatos.json` → `comentario`) y comprobar en Studio las portadas de YouTube (`--solo-portada` si sale un fotograma) — Jorge
 - [ ] Comentarios fijados del lote 2026-12-02-tarde: TikTok 01, YouTube y TikTok 02 y 03 (YouTube 01 ya fijado). Textos en `metadatos.json` → `comentario`. A las 12:05 y a las 18:05 el Mac de Jorge estaba sin conexión; se retoma con «sigue» en https://claude.ai/code/session_019BG1dGcjnNYZwTaJfR7WDA — Jorge
 - [ ] Comentarios fijados del lote 2026-11-29-tarde (YouTube y TikTok) — Jorge

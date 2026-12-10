@@ -25,6 +25,7 @@ Arranque de cero con cuentas compartidas. Nada publicado ahora mismo. Infraestru
 | Tarea programada 20:00 (Mac de Jorge) | ✅ creada; primera ejecución 2026-11-15 a las 19:52 |
 
 ## Contenido
+- **Publicado** (10-12, YouTube y TikTok; 01 ≈12:55, 02 14:00, 03 15:00; «ok» de Jorge): lote **2026-12-01-tarde** v1 (la Luna como campana, el hipo de 68 años, el Iguazú). La cuenta de TikTok se llama ahora «La Duda Tonta» (@parecementiramedia), misma cuenta.
 - **Banco de 50 vídeos listos para voz** (09-12, pedido de Jorge): índice en `lotes/BANCO.md`. Incluye los lotes 2026-12-04/05/07/08-tarde (antes «pendiente de voz» sin arte) y 38 temas nuevos en `lotes/2026-12-09-banco-a…m`. Todo hecho menos la voz: con créditos, `voz.py` → `gen_NN.py` con voz → render → calidad → portadas → «ok». Necesitan ≈39.400 caracteres (el plan starter da 40.000 al mes).
 - **Publicado** (09-12, YouTube y TikTok, v2 con el estilo del vídeo largo; 01 ≈18:00, 02 19:00, 03 20:00): lote **2026-11-20-manana**.
 - Pendiente de voz: lote **2026-12-08-tarde** (la Luna está encogiendo, los ositos de agua sobrevivieron al espacio, el mecanismo de Anticitera; experimento: gancho POV en el 03). Guiones, locuciones y metadatos en `lotes/2026-12-08-tarde/`; sin arte ni render. Se retoma con «sigue» en https://claude.ai/code/session_019BG1dKZygMuME9B6Dijoxk cuando haya créditos (quedan 829).

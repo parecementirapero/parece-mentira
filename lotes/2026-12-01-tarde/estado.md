@@ -49,3 +49,9 @@ Ritmo algo uniforme (variación 0,40–0,42; se añadieron golpes de detalle), d
 
 ## 2026-12-10 — de nuevo en revisión (Jorge con el agente, chat https://claude.ai/code/session_019BG1dKZygMuME9B6Dijoxk)
 Jorge pidió subir lo que quedara con audio. Los MP4 v1 sí estaban en el Mac (`lotes/2026-12-01-tarde/`; huella distinta por la copia, misma duración: 50,0 / 54,2 / 51,6 s). Copiados a `PARA PUBLICAR/1201t-*` con sus portadas y enviados al chat. Esperando «ok».
+
+## Publicación (2026-12-10, «ok» de Jorge en el chat: «digo el que me acabas de mandar antes»)
+YouTube por API desde el Mac de Jorge, con portada: 01 https://youtube.com/shorts/V2DYCwIkUco público ≈12:55 · 02 https://youtube.com/shorts/VtFMNpfwlh4 a las 14:00 · 03 https://youtube.com/shorts/16XQfYKBgEU a las 15:00.
+TikTok desde el navegador integrado (Jorge eligió vídeos y portadas; textos comprobados con innerText): 01 7717643872024661270 público 12:59 · 02 7717644305053093142 a las 14:00 · 03 7717644588252597526 a las 15:00.
+**Ojo**: la cuenta de TikTok ahora se llama «La Duda Tonta» y su enlace es @parecementiramedia (antes @parece.mentira85); es la misma cuenta (están todos los vídeos anteriores). Jorge lo confirma.
+Pendiente: comentarios fijados, comprobar portadas de YouTube en Studio, `etiquetas.json`.
