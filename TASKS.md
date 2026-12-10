@@ -4,7 +4,7 @@ Formato en curso: `- [ ] tarea — Nico|Jorge — AAAA-MM-DD HH:MM — nota`
 Regla: si una tarea está en curso por la otra persona, no se toca.
 
 ## En curso
-- [ ] Color de los vídeos: export en BT.709 y look «OLED» en el motor — Nico — 2026-12-10 10:25 — **hecho en la rama `look-oled`** (incluye `arreglo-color-bt709`), probado en la nube; falta que Nico o Jorge rendericen un vídeo entero, lo vean en el móvil y fusionen en `main` (o pidan ajustes)
+- [ ] Color de los vídeos: export en BT.709 y look «OLED» en el motor — Nico — 2026-12-10 10:30 — **hecho en la rama `look-oled`** (incluye `arreglo-color-bt709`; detalle en el `HANDOFF.md` y `DECISIONS.md` de esa rama), probado en la nube; falta que Nico o Jorge rendericen un vídeo entero, lo vean en el móvil y fusionen en `main` (o pidan ajustes). `main` no tiene todavía ninguno de los dos cambios
 - [ ] Lote 2026-12-09-tarde — Agente 20:00 (Jorge) — 2026-12-09 19:53 — en marcha
 - [ ] Lote 2026-12-08-tarde — Agente 20:00 (Jorge) — 2026-12-08 19:53 — **pendiente de voz**: guiones verificados, locuciones y metadatos hechos (`lotes/2026-12-08-tarde/`: la Luna está encogiendo, los ositos de agua en el espacio, el mecanismo de Anticitera; experimento: gancho POV en el 03); ElevenLabs: quedan 829 caracteres (hacen falta ≈2.425). Falta voz → arte → render → calidad → portadas → chat → correo. Se retoma escribiendo «sigue» en https://claude.ai/code/session_019BG1dKZygMuME9B6Dijoxk cuando haya créditos
 - [ ] Lote 2026-12-07-tarde — Agente 20:00 (Jorge) — 2026-12-08 19:35 — **pendiente de voz**: guiones verificados, locuciones y metadatos hechos (`lotes/2026-12-07-tarde/`: el Chimborazo más lejos del centro que el Everest, el baile de las abejas, el despertador humano); ElevenLabs: quedan 829 caracteres (hacen falta ≈2.400). Falta voz → arte → render → calidad → portadas → chat → correo. Se retoma escribiendo «sigue» en https://claude.ai/code/session_019BG1dHZCzUiKU5T2QJQD59 cuando haya créditos. La tarea de las 20:00 del 07-12 se disparó el 08-12 a las 19:32
@@ -16,7 +16,6 @@ Regla: si una tarea está en curso por la otra persona, no se toca.
 - [ ] Voz nueva «Narrador PM - Curiosidades v2» con Voice Design (prompt de documental de misterio de Nico; motivo: la v1 suena robótica/plana, nasal y con mal ritmo) — Nico — 2026-11-16 09:58 — falta generarla en ElevenLabs y pasar el voice_id
 
 ## Pendiente
-- [ ] Renderizar un vídeo entero con la rama `look-oled`, verlo en el móvil y fusionarla en `main` (o solo `arreglo-color-bt709` si el look no convence) — Nico/Jorge
 - [ ] Comentarios fijados del lote 2026-12-03-tarde (YouTube y TikTok; textos en `metadatos.json` → `comentario`) y comprobar en Studio las portadas de YouTube (`--solo-portada` si sale un fotograma) — Jorge
 - [ ] Comentarios fijados del lote 2026-12-02-tarde: TikTok 01, YouTube y TikTok 02 y 03 (YouTube 01 ya fijado). Textos en `metadatos.json` → `comentario`. A las 12:05 y a las 18:05 el Mac de Jorge estaba sin conexión; se retoma con «sigue» en https://claude.ai/code/session_019BG1dGcjnNYZwTaJfR7WDA — Jorge
 - [ ] Comentarios fijados del lote 2026-11-29-tarde (YouTube y TikTok) — Jorge
