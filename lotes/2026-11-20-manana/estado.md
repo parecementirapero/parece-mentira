@@ -90,3 +90,4 @@ Estado: **en revisión (v2)**, esperando «ok» en el chat.
 - Pendiente: comentarios fijados (YouTube y TikTok), portadas de YouTube del 02 y 03 comprobadas en Studio, `etiquetas.json` y fichas.
 
 - 2026-12-09 20:10: aviso para reenviar las portadas de YouTube del 02 (Y14sj_hIMNg) y 03 (DIqX7Nbbu5A). **El Mac de Jorge no estaba conectado** («not connected to the bridge»): sin hacer. Pendiente: `python3 publicar/subir_youtube.py --claves claves.txt --solo-portada <id> --portada "PARA PUBLICAR/2011m-NN-portada_v2.jpg"` con el Mac encendido y comprobar en Studio.
+- 2026-12-10 ≈12:35: portadas de YouTube del 02 y 03 reenviadas con `--solo-portada` («puesta»). Falta comprobarlas en Studio.

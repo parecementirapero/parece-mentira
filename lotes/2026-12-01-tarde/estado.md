@@ -46,3 +46,6 @@ Portadas en el chat: 01 e5f4ab46-8fa2-4538-b0de-5eadaa6a74c5 · 02 725105ef-f025
 
 ## Avisos justificados (⚠ de `motor.calidad`)
 Ritmo algo uniforme (variación 0,40–0,42; se añadieron golpes de detalle), densidad 4–5 elementos por plano, pocos fondos en el 01 (la historia pasa en la Luna) y algún corte que repite encuadre (golpes de detalle del mismo plano). Sin avisos de lectura ni rótulos tapados por la app.
+
+## 2026-12-10 — de nuevo en revisión (Jorge con el agente, chat https://claude.ai/code/session_019BG1dKZygMuME9B6Dijoxk)
+Jorge pidió subir lo que quedara con audio. Los MP4 v1 sí estaban en el Mac (`lotes/2026-12-01-tarde/`; huella distinta por la copia, misma duración: 50,0 / 54,2 / 51,6 s). Copiados a `PARA PUBLICAR/1201t-*` con sus portadas y enviados al chat. Esperando «ok».
