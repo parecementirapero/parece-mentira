@@ -20,25 +20,6 @@ _(el agente añade aquí ideas que no use en su lote; cualquiera puede proponer)
 ### Candidatos nuevos con objeto claro para el fotograma 0 (AGENTE §2). **Sin verificar: cada dato necesita sus dos fuentes antes de usarse**
 - ~~La miel encontrada en tumbas egipcias seguía siendo comestible~~ — **descartado 2026-11-17 (Agente 08:00, Nico): es un mito sin fuente primaria** (ver `lotes/2026-11-17-manana/guiones.md`)
 
-## Reservados para los bancos 2026-12-10-a … q (50 vídeos listos para voz; pedido por Jorge el 10-12). NO usar en otros lotes
-- a: hay agua helada en la Luna · la nutria marina guarda su piedra en un bolsillo · Machu Picchu sin mortero
-- b: la Estación Espacial está cayendo todo el rato · el perezoso baja del árbol una vez por semana · el déjà vu
-- c: por qué parpadean las estrellas y los planetas no · la jirafa tiene las mismas vértebras en el cuello que tú · el Big Ben no es la torre
-- d: hay hielo en Mercurio · los delfines duermen con medio cerebro · Caño Cristales, el río de cinco colores
-- e: el Sol es la esfera más redonda conocida · el corazón de la gamba está en la cabeza · el «OK» nació de una broma de 1839
-- f: Marte está oxidado · cuántas hormigas hay en la Tierra · el dolor de cabeza del helado
-- g: el corazón de hielo de Plutón · los perros sí ven colores · la Estatua de la Libertad era color cobre
-- h: la cola de los cometas no va detrás · el caballito de mar macho da a luz · el relámpago del Catatumbo
-- i: más estrellas que granos de arena · el búho no puede mover los ojos · el tenedor fue un escándalo en Europa
-- j: los mares de la Luna no tienen agua · la medusa inmortal · el bosque torcido de Polonia
-- k: tu cerebro gasta una quinta parte de tu energía · la rana que se congela y revive · las zanahorias eran moradas
-- l: tus dedos no tienen músculos · los mosquitos te eligen por tu olor · la primera webcam vigilaba una cafetera
-- m: tu estómago renueva su capa en días · por qué ruge la tripa · Sudán tiene más pirámides que Egipto
-- n: por qué salen los ojos rojos en las fotos · el mapa de los sabores de la lengua es falso · «aquí hay dragones» casi no aparece en mapas antiguos
-- o: tiritar es para calentarte · por qué salen canas · el chocolate se bebía
-- p: las uñas de las manos crecen más rápido que las de los pies · por qué pica el agua con gas · Darvaza, la puerta del infierno
-- q: los círculos de hadas de Namibia · el Salar de Uyuni, el espejo más grande del mundo
-
 ## Usados
 - La Luna sonó como una campana (Apolo 12, 20-11-1969: etapa de ascenso del LM estrellada a ≈6.000 km/h a ≈70 km del sismómetro; vibró casi una hora; Ewing y la campana de iglesia; Luna seca y corteza fracturada; S-IVB del Apolo 13, más de 3 h) — lote 2026-12-01-tarde 01
 - El hipo (Charles Osborne 1922–1990, cerdo, 20–40 por minuto, más de 400 millones, dos bodas y ocho hijos; diafragma y cierre de la glotis; hipo fetal desde la semana ≈10; hipótesis de las branquias y del «eructo» del lactante; sin remedio probado) — lote 2026-12-01-tarde 02
@@ -186,6 +167,56 @@ _(formato: `- tema — lote AAAA-MM-DD-manana|tarde`)_
 - El kétchup se vendía como medicina (hacia 1834, John Cook Bennett, píldoras de tomate) — lote 2026-12-09-banco-m 01
 - El chicle no se queda siete años en el estómago (sale en días; caso de Pediatrics de 1998) — lote 2026-12-09-banco-m 02
 - La Sagrada Familia aún no está terminada (1882; torre de Jesucristo 172,5 m en 2026; faltan 4 torres y la fachada de la Gloria) — lote 2026-12-09-banco-m 03
+- Hay HIELO en la Luna (y lo encontraron estrellando un cohete) 🌙🧊 — lote 2026-12-10-banco-a 01
+- La nutria marina tiene un BOLSILLO secreto 🦦🪨 — lote 2026-12-10-banco-a 02
+- ¿Qué sujeta estas piedras? NADA 🏔️🧱 — lote 2026-12-10-banco-a 03
+- La Estación Espacial está CAYENDO ahora mismo 🛰️⬇️ — lote 2026-12-10-banco-b 01
+- Baja del árbol UNA vez por semana 🦥🌿 — lote 2026-12-10-banco-b 02
+- NO lo has vivido antes (aunque lo parezca) 🧠🔁 — lote 2026-12-10-banco-b 03
+- Esta estrella parpadea… y ese planeta NO ✨🪐 — lote 2026-12-10-banco-c 01
+- La jirafa tiene los MISMOS huesos en el cuello que tú 🦒 — lote 2026-12-10-banco-c 02
+- Big Ben NO es la torre 🔔🕰️ — lote 2026-12-10-banco-c 03
+- Hay HIELO en Mercurio (el más cercano al Sol) 🪐🧊 — lote 2026-12-10-banco-d 01
+- Los delfines duermen con MEDIO cerebro 🐬😴 — lote 2026-12-10-banco-d 02
+- POV: llegas a un río ROJO 🌈🏞️ — lote 2026-12-10-banco-d 03
+- Nada es tan REDONDO como el Sol ☀️⚪ — lote 2026-12-10-banco-e 01
+- Su corazón está en la CABEZA 🦐❤️ — lote 2026-12-10-banco-e 02
+- ¿Sabes qué significa OK? 🤔 (nació de una broma) — lote 2026-12-10-banco-e 03
+- Marte está OXIDADO (y su cielo es color caramelo) 🔴🚀 — lote 2026-12-10-banco-f 01
+- Hay 20.000.000.000.000.000 HORMIGAS 🐜🌍 — lote 2026-12-10-banco-f 02
+- Pon la LENGUA arriba (adiós al dolor del helado) 🍦🧠 — lote 2026-12-10-banco-f 03
+- Plutón tiene un CORAZÓN de hielo 🩵🪐 — lote 2026-12-10-banco-g 01
+- Tu perro NO ve en blanco y negro 🐶🎨 — lote 2026-12-10-banco-g 02
+- La Estatua de la Libertad era color COBRE 🗽🟠 — lote 2026-12-10-banco-g 03
+- La cola del cometa va DELANTE ☄️☀️ — lote 2026-12-10-banco-h 01
+- Este PAPÁ da a luz 🐴🌊 — lote 2026-12-10-banco-h 02
+- El lugar con MÁS RAYOS del mundo ⚡🌩️ — lote 2026-12-10-banco-h 03
+- ¿Más ESTRELLAS que granos de arena? 🌌🏖️ — lote 2026-12-10-banco-i 01
+- El búho NO puede mover los ojos 🦉👀 — lote 2026-12-10-banco-i 02
+- ¿Un ESCÁNDALO por un tenedor? 🍴😱 — lote 2026-12-10-banco-i 03
+- Los «mares» de la Luna son de LAVA 🌕🌋 — lote 2026-12-10-banco-j 01
+- Esta medusa puede REJUVENECER 🪼♾️ — lote 2026-12-10-banco-j 02
+- Estos pinos NO están rotos 🌲❓ — lote 2026-12-10-banco-j 03
+- Tu cerebro gasta una QUINTA parte de tu energía 🧠⚡ — lote 2026-12-10-banco-k 01
+- Esta rana se CONGELA… y en primavera revive 🐸🧊 — lote 2026-12-10-banco-k 02
+- Las zanahorias eran MORADAS (y amarillas) 🥕💜 — lote 2026-12-10-banco-k 03
+- Tus dedos NO tienen músculos (los mueve tu antebrazo) 🖐️💪 — lote 2026-12-10-banco-l 01
+- Los mosquitos te ELIGEN por tu olor 🦟👃 — lote 2026-12-10-banco-l 02
+- POV: eres la cafetera de la PRIMERA webcam ☕📷 — lote 2026-12-10-banco-l 03
+- Tu estómago tiene ÁCIDO… y no se digiere 🫃🧪 — lote 2026-12-10-banco-m 01
+- Por qué te RUGE la barriga (no siempre es hambre) 🫃🔊 — lote 2026-12-10-banco-m 02
+- Adivina dónde hay MÁS pirámides (no es Egipto) 🔺🏜️ — lote 2026-12-10-banco-m 03
+- Ese ROJO de las fotos es tu sangre 📸🩸 — lote 2026-12-10-banco-n 01
+- El mapa de los sabores de la lengua es FALSO 👅❌ — lote 2026-12-10-banco-n 02
+- «Aquí hay dragones» casi NO sale en los mapas antiguos 🐉🗺️ — lote 2026-12-10-banco-n 03
+- Tiritar te CALIENTA (tu cuerpo fabrica calor) 🥶🔥 — lote 2026-12-10-banco-o 01
+- Las canas NACEN blancas (no se vuelven) 👩‍🦳🧬 — lote 2026-12-10-banco-o 02
+- Se bebían el DINERO: el chocolate era bebida (y moneda) 🍫🪙 — lote 2026-12-10-banco-o 03
+- Tus uñas hacen una CARRERA (y las de los pies pierden) 💅🦶 — lote 2026-12-10-banco-p 01
+- El agua con gas DUELE (y no es por las burbujas) 🫧⚡ — lote 2026-12-10-banco-p 02
+- Iba a arder unas SEMANAS… y ardió durante décadas 🔥🕳️ — lote 2026-12-10-banco-p 03
+- Millones de círculos que NADIE sabe explicar 🌾🔍 — lote 2026-12-10-banco-q 01
+- ¿Dónde termina el cielo? En Bolivia NO se sabe 🪞☁️ — lote 2026-12-10-banco-q 02
 
 ## Continuaciones prometidas
 

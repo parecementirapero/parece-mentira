@@ -4,6 +4,19 @@ Lo más reciente arriba. Cada entrada: fecha, quién, rama, commit, qué se hizo
 
 ---
 
+## 2026-12-10 21:00 — Jorge (con el agente) — rama `main` — otros 50 vídeos listos para voz
+**Qué pasó**: Jorge pidió otros 50 vídeos como los del 09-12, por si no llegan los créditos en 30 días. Antes, en el mismo chat: lote 2026-12-01-tarde publicado (YouTube API y TikTok navegador), portadas de YouTube del 11-20-manana reenviadas.
+**Hecho**:
+- 50 temas nuevos reservados en `IDEAS.md` antes de empezar y pasados a «Usados» al acabar.
+- 17 lotes `lotes/2026-12-10-banco-a…q` (16×3 + 2): guiones verificados (≥ 2 fuentes), locuciones, metadatos con portada, arte con el estilo del vídeo largo, `gen_NN.py`, `bloques.json`, hojas provisionales y `calidad-NN-provisional.md`. Notas 95–100, sin ❌.
+- `lotes/BANCO.md` rehecho: 100 vídeos, ≈77.700 caracteres.
+
+**Avisos**: varios lotes cargan piezas de otros bancos por ruta (09-12 y 10-12): no borrar ni renombrar esas carpetas. Algunos ⚠ de ritmo en el límite se recalculan con la voz. Banco-f 02 (hormigas): «veinte mil billones» (20×10¹⁵), corregido respecto al encargo.
+**Pendiente**: decidir ritmo de publicación y plan de ElevenLabs; recuperar vídeos con audio del Mac de Nico (textos en el chat).
+**Siguiente paso**: con créditos, por lote: voz → gen con voz → mirar hoja → render → calidad → portadas → chat → «ok».
+
+---
+
 ## 2026-12-10 20:20 — Agente 20:00 (Jorge) — rama `main` — lote 2026-12-10-tarde pendiente de voz
 **Qué pasó**: la tarea de las 20:00 del 10-12 arrancó a su hora (19:52).
 **Hecho**:

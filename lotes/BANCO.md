@@ -2,11 +2,11 @@
 
 _Creado: 2026-12-09 — Jorge (con el agente, chat https://claude.ai/code/session_019BG1dKZygMuME9B6Dijoxk)_
 
-Pedido de Jorge: «créame 20 vídeos … y los dejes preparados para cuando se nos actualice ElevenLabs solo tengamos que poner la voz y subirlos» → ampliado a **50**.
+Pedido de Jorge: «créame 20 vídeos … y los dejes preparados para cuando se nos actualice ElevenLabs solo tengamos que poner la voz y subirlos» → ampliado a **50** (09-12) y **otros 50** el 10-12 («no sabemos si estaremos preparados para los 30 días»).
 
 Cada vídeo tiene: tema verificado con ≥ 2 fuentes, locución (130–145 palabras), `metadatos.json` (títulos, textos, comentario, etiquetas, texto de portada), arte con el estilo del vídeo largo, `gen_NN.py` con el montaje denso (32–44 planos) y hoja de fotogramas con **tiempos provisionales** revisada; `motor.calidad` provisional sin ❌. El `estado.md` de cada lote tiene el apartado «Cuando haya voz» con los comandos.
 
-**Total: 50 vídeos · ≈39,391 caracteres de ElevenLabs** (plan starter: 40.000 al mes; se renueva el 15-12 → caben todos en un mes, sin margen para rehacer tomas si se suman los lotes diarios).
+**Total: 100 vídeos · ≈77.739 caracteres de ElevenLabs** (plan starter: 40.000 al mes → unos 1.9 meses de voz).
 
 ## Cuando haya créditos (por lote)
 1. Desde el Mac: `voz.py --sin-contexto` (del vídeo largo) con `generadores/bloques.json` → `NN-locucion.mp3` + `NN-alineacion.json` (voz `op8soO9fvP07F3mjbJuB`, `eleven_v4`, 0.5/0.75).
@@ -68,3 +68,53 @@ Avisos antes de publicar: **Voyager 1** (banco-e 01) dejó de mandar datos el 14
 | 48 | `2026-12-09-banco-m` 01 | El kétchup se vendía como MEDICINA 🍅💊 | Histórico | 823 | 96 | sí | sí |
 | 49 | `2026-12-09-banco-m` 02 | ¿7 AÑOS en tu estómago? Lo que pasa de verdad con el chicle 🍬 | Cotidiano | 747 | 91 | sí | sí |
 | 50 | `2026-12-09-banco-m` 03 | 144 años de obras y AÚN no está terminada ⛪🏗️ | Histórico | 806 | 96 | sí | sí |
+| 51 | `2026-12-10-banco-a` 01 | Hay HIELO en la Luna (y lo encontraron estrellando un cohete) 🌙🧊 | Espacio | 778 | 100 | sí | sí |
+| 52 | `2026-12-10-banco-a` 02 | La nutria marina tiene un BOLSILLO secreto 🦦🪨 | Ciencia | 764 | 100 | sí | sí |
+| 53 | `2026-12-10-banco-a` 03 | ¿Qué sujeta estas piedras? NADA 🏔️🧱 | Histórico | 815 | 96 | sí | sí |
+| 54 | `2026-12-10-banco-b` 01 | La Estación Espacial está CAYENDO ahora mismo 🛰️⬇️ | Espacio | 803 | 100 | sí | sí |
+| 55 | `2026-12-10-banco-b` 02 | Baja del árbol UNA vez por semana 🦥🌿 | Ciencia | 729 | 100 | sí | sí |
+| 56 | `2026-12-10-banco-b` 03 | NO lo has vivido antes (aunque lo parezca) 🧠🔁 | Cotidiano | 792 | 100 | sí | sí |
+| 57 | `2026-12-10-banco-c` 01 | Esta estrella parpadea… y ese planeta NO ✨🪐 | Espacio | 818 | 96 | sí | sí |
+| 58 | `2026-12-10-banco-c` 02 | La jirafa tiene los MISMOS huesos en el cuello que tú 🦒 | Ciencia | 755 | 96 | sí | sí |
+| 59 | `2026-12-10-banco-c` 03 | Big Ben NO es la torre 🔔🕰️ | Histórico | 772 | 91 | sí | sí |
+| 60 | `2026-12-10-banco-d` 01 | Hay HIELO en Mercurio (el más cercano al Sol) 🪐🧊 | Espacio | 783 | 95 | sí | sí |
+| 61 | `2026-12-10-banco-d` 02 | Los delfines duermen con MEDIO cerebro 🐬😴 | Ciencia | 764 | 100 | sí | sí |
+| 62 | `2026-12-10-banco-d` 03 | POV: llegas a un río ROJO 🌈🏞️ | Misterio | 747 | 100 | sí | sí |
+| 63 | `2026-12-10-banco-e` 01 | Nada es tan REDONDO como el Sol ☀️⚪ | Espacio | 762 | 100 | sí | sí |
+| 64 | `2026-12-10-banco-e` 02 | Su corazón está en la CABEZA 🦐❤️ | Ciencia | 738 | 100 | sí | sí |
+| 65 | `2026-12-10-banco-e` 03 | ¿Sabes qué significa OK? 🤔 (nació de una broma) | Histórico | 789 | 100 | sí | sí |
+| 66 | `2026-12-10-banco-f` 01 | Marte está OXIDADO (y su cielo es color caramelo) 🔴🚀 | Espacio | 714 | 100 | sí | sí |
+| 67 | `2026-12-10-banco-f` 02 | Hay 20.000.000.000.000.000 HORMIGAS 🐜🌍 | Ciencia | 755 | 100 | sí | sí |
+| 68 | `2026-12-10-banco-f` 03 | Pon la LENGUA arriba (adiós al dolor del helado) 🍦🧠 | Cotidiano | 718 | 100 | sí | sí |
+| 69 | `2026-12-10-banco-g` 01 | Plutón tiene un CORAZÓN de hielo 🩵🪐 | Espacio | 786 | 95 | sí | sí |
+| 70 | `2026-12-10-banco-g` 02 | Tu perro NO ve en blanco y negro 🐶🎨 | Ciencia | 727 | 95 | sí | sí |
+| 71 | `2026-12-10-banco-g` 03 | La Estatua de la Libertad era color COBRE 🗽🟠 | Histórico | 753 | 95 | sí | sí |
+| 72 | `2026-12-10-banco-h` 01 | La cola del cometa va DELANTE ☄️☀️ | Espacio | 731 | 100 | sí | sí |
+| 73 | `2026-12-10-banco-h` 02 | Este PAPÁ da a luz 🐴🌊 | Ciencia | 742 | 100 | sí | sí |
+| 74 | `2026-12-10-banco-h` 03 | El lugar con MÁS RAYOS del mundo ⚡🌩️ | Misterio | 784 | 100 | sí | sí |
+| 75 | `2026-12-10-banco-i` 01 | ¿Más ESTRELLAS que granos de arena? 🌌🏖️ | Espacio | 778 | 100 | sí | sí |
+| 76 | `2026-12-10-banco-i` 02 | El búho NO puede mover los ojos 🦉👀 | Ciencia | 777 | 100 | sí | sí |
+| 77 | `2026-12-10-banco-i` 03 | ¿Un ESCÁNDALO por un tenedor? 🍴😱 | Histórico | 764 | 100 | sí | sí |
+| 78 | `2026-12-10-banco-j` 01 | Los «mares» de la Luna son de LAVA 🌕🌋 | Espacio | 782 | 95 | sí | sí |
+| 79 | `2026-12-10-banco-j` 02 | Esta medusa puede REJUVENECER 🪼♾️ | Ciencia | 785 | 95 | sí | sí |
+| 80 | `2026-12-10-banco-j` 03 | Estos pinos NO están rotos 🌲❓ | Misterio | 765 | 100 | sí | sí |
+| 81 | `2026-12-10-banco-k` 01 | Tu cerebro gasta una QUINTA parte de tu energía 🧠⚡ | Cotidiano | 734 | 100 | sí | sí |
+| 82 | `2026-12-10-banco-k` 02 | Esta rana se CONGELA… y en primavera revive 🐸🧊 | Ciencia | 777 | 100 | sí | sí |
+| 83 | `2026-12-10-banco-k` 03 | Las zanahorias eran MORADAS (y amarillas) 🥕💜 | Histórico | 784 | 100 | sí | sí |
+| 84 | `2026-12-10-banco-l` 01 | Tus dedos NO tienen músculos (los mueve tu antebrazo) 🖐️💪 | Cotidiano | 805 | 100 | sí | sí |
+| 85 | `2026-12-10-banco-l` 02 | Los mosquitos te ELIGEN por tu olor 🦟👃 | Ciencia | 781 | 100 | sí | sí |
+| 86 | `2026-12-10-banco-l` 03 | POV: eres la cafetera de la PRIMERA webcam ☕📷 | Histórico | 798 | 100 | sí | sí |
+| 87 | `2026-12-10-banco-m` 01 | Tu estómago tiene ÁCIDO… y no se digiere 🫃🧪 | Cotidiano | 780 | 100 | sí | sí |
+| 88 | `2026-12-10-banco-m` 02 | Por qué te RUGE la barriga (no siempre es hambre) 🫃🔊 | Cotidiano | 740 | 100 | sí | sí |
+| 89 | `2026-12-10-banco-m` 03 | Adivina dónde hay MÁS pirámides (no es Egipto) 🔺🏜️ | Histórico | 772 | 100 | sí | sí |
+| 90 | `2026-12-10-banco-n` 01 | Ese ROJO de las fotos es tu sangre 📸🩸 | Cotidiano | 728 | 100 | sí | sí |
+| 91 | `2026-12-10-banco-n` 02 | El mapa de los sabores de la lengua es FALSO 👅❌ | Ciencia | 721 | 100 | sí | sí |
+| 92 | `2026-12-10-banco-n` 03 | «Aquí hay dragones» casi NO sale en los mapas antiguos 🐉🗺️ | Histórico | 798 | 100 | sí | sí |
+| 93 | `2026-12-10-banco-o` 01 | Tiritar te CALIENTA (tu cuerpo fabrica calor) 🥶🔥 | Cotidiano | 805 | 100 | sí | sí |
+| 94 | `2026-12-10-banco-o` 02 | Las canas NACEN blancas (no se vuelven) 👩‍🦳🧬 | Cotidiano | 804 | 100 | sí | sí |
+| 95 | `2026-12-10-banco-o` 03 | Se bebían el DINERO: el chocolate era bebida (y moneda) 🍫🪙 | Histórico | 765 | 100 | sí | sí |
+| 96 | `2026-12-10-banco-p` 01 | Tus uñas hacen una CARRERA (y las de los pies pierden) 💅🦶 | Cotidiano | 692 | 100 | sí | sí |
+| 97 | `2026-12-10-banco-p` 02 | El agua con gas DUELE (y no es por las burbujas) 🫧⚡ | Cotidiano | 775 | 100 | sí | sí |
+| 98 | `2026-12-10-banco-p` 03 | Iba a arder unas SEMANAS… y ardió durante décadas 🔥🕳️ | Misterio | 799 | 100 | sí | sí |
+| 99 | `2026-12-10-banco-q` 01 | Millones de círculos que NADIE sabe explicar 🌾🔍 | Misterio | 760 | 100 | sí | sí |
+| 100 | `2026-12-10-banco-q` 02 | ¿Dónde termina el cielo? En Bolivia NO se sabe 🪞☁️ | Misterio | 760 | 100 | sí | sí |
