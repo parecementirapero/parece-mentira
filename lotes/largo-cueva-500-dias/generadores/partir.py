@@ -19,7 +19,9 @@ total = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries"
 nfr = int(round(total * FPS))
 partes = sorted(FR)
 res = []
-VID = ["-c:v", "libx264", "-preset", "medium", "-b:v", "6M", "-maxrate", "9M", "-bufsize", "18M", "-pix_fmt", "yuv420p", "-r", str(FPS)]
+VID = ["-c:v", "libx264", "-preset", "medium", "-b:v", "6M", "-maxrate", "9M", "-bufsize", "18M", "-pix_fmt", "yuv420p", "-r", str(FPS),
+       # etiquetas de color (DECISIONS 2026-12-10). Solo etiqueta: el máster tiene que venir ya en BT.709 (motor.render nuevo)
+       "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv"]
 for k, n in enumerate(partes):
     f0 = FR[n]
     f1 = nfr if k == len(partes) - 1 else FR[partes[k + 1]]

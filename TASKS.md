@@ -15,6 +15,8 @@ Regla: si una tarea está en curso por la otra persona, no se toca.
 - [ ] Voz nueva «Narrador PM - Curiosidades v2» con Voice Design (prompt de documental de misterio de Nico; motivo: la v1 suena robótica/plana, nasal y con mal ritmo) — Nico — 2026-11-16 09:58 — falta generarla en ElevenLabs y pasar el voice_id
 
 ## Pendiente
+- [ ] **Fusionar la rama `arreglo-color-bt709` en `main`** (color del MP4 en BT.709, ver DECISIONS 2026-12-10): antes, renderizar un tramo real en un ordenador y mirarlo en el móvil — Nico/Jorge
+- [ ] Paleta «OLED» (fondos casi negros, acentos saturados, brillo en objetos luminosos): hacer una prueba sobre un vídeo y enseñarla — Nico
 - [ ] Comentarios fijados del lote 2026-12-03-tarde (YouTube y TikTok; textos en `metadatos.json` → `comentario`) y comprobar en Studio las portadas de YouTube (`--solo-portada` si sale un fotograma) — Jorge
 - [ ] Comentarios fijados del lote 2026-12-02-tarde: TikTok 01, YouTube y TikTok 02 y 03 (YouTube 01 ya fijado). Textos en `metadatos.json` → `comentario`. A las 12:05 y a las 18:05 el Mac de Jorge estaba sin conexión; se retoma con «sigue» en https://claude.ai/code/session_019BG1dGcjnNYZwTaJfR7WDA — Jorge
 - [ ] Comentarios fijados del lote 2026-11-29-tarde (YouTube y TikTok) — Jorge

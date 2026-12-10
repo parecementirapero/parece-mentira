@@ -28,6 +28,12 @@ from . import sfx as sfx_mod
 AQUI = os.path.dirname(os.path.abspath(__file__))
 FUENTE = os.path.join(AQUI, "fuentes", "Poppins-Bold.ttf")
 
+# Color del MP4 (DECISIONS.md, 2026-12-10): los fotogramas son RGB de rango completo; se pasan a YUV con la matriz
+# BT.709 de forma explícita y el archivo se etiqueta. Sin esto ffmpeg usa BT.601 y no etiqueta nada, y los móviles
+# (que suponen BT.709 en HD) enseñan el verde y el cian más apagados y el rojo tirando a naranja.
+COLOR_VF = "scale=in_range=pc:out_range=tv:out_color_matrix=bt709,format=yuv420p"
+COLOR_TAGS = ["-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv"]
+
 
 # ====================================================================== fondos
 def fondo_img(spec):
@@ -307,7 +313,7 @@ class Episodio:
     def _video(self, mp4, desde, n, extra=()):
         """Renderiza n fotogramas desde `desde` a un MP4 (vídeo solo, o con audio si `extra` trae sus argumentos)."""
         cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", *extra,
-               "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-maxrate", "8M", "-bufsize", "16M", "-pix_fmt", "yuv420p", mp4]
+               "-vf", COLOR_VF, "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-maxrate", "8M", "-bufsize", "16M", *COLOR_TAGS, mp4]
         p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
         for i in range(n):
             t = desde + i / FPS

@@ -4,6 +4,17 @@ Lo más reciente arriba. Cada entrada: fecha, quién, rama, commit, qué se hizo
 
 ---
 
+## 2026-12-10 09:45 — Nico (chat del móvil) — rama `arreglo-color-bt709` — color del MP4 corregido (BT.709)
+**Qué pasó**: Nico dijo que los colores de los vídeos se ven «medio raros» y pidió arreglarlo y subirlo a una rama, sin tocar `main` (no tenían ordenador a mano).
+**Causa**: `motor/render.py` pasaba RGB a YUV con la matriz por defecto de ffmpeg (BT.601) y sin etiquetas de color; los móviles suponen BT.709 en HD.
+**Hecho**: `COLOR_VF` + `COLOR_TAGS` en `motor/render.py` (conversión BT.709 explícita, etiquetas, CRF 19 → 17); etiquetas en `lotes/largo-cueva-500-dias/generadores/partir.py`; `DECISIONS.md`; dos tareas nuevas en `TASKS.md`.
+**Pruebas**: `python3 -m motor.prueba` → TODO BIEN. Colores planos: antes hasta 23 puntos de desvío (verde 200 → 177), ahora ≤ 2. Tramo real de la Luna densa (3–4 s): `ffprobe` da `yuv420p, tv, bt709, bt709, bt709`.
+**Avisos**: no se reservó la tarea en `main` (protocolo §2) porque Nico pidió no tocar `main`; todo va en la rama. `partir.py` solo etiqueta: las partes salen bien si el máster se renderiza con el motor nuevo. `motor/acabado.py` (sin usar) no se tocó. Nadie lo ha visto todavía en un móvil con un vídeo entero.
+**Pendiente**: renderizar un tramo real en un ordenador, mirarlo en el móvil y fusionar la rama. Paleta «OLED» aparte.
+**Siguiente paso**: `git fetch && git checkout arreglo-color-bt709`, render de prueba, y si convence, fusionar en `main`.
+
+---
+
 ## 2026-12-09 20:45 — Jorge (con el agente) — rama `main` — banco de 50 vídeos listos para voz
 **Qué pasó**: Jorge pidió 20 vídeos preparados para cuando se renueve ElevenLabs («solo tengamos que poner la voz y subirlos») y luego lo amplió a 50.
 **Hecho**:
