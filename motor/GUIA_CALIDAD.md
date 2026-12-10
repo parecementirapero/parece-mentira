@@ -201,6 +201,23 @@ Lo que hace el motor:
 
 ---
 
+### 4.5 Color
+
+El motor aplica solo el look «OLED» (`motor/look.py`, DECISIONS 2026-12-10) y exporta en BT.709 etiquetado. Eso arregla
+lo que se puede arreglar desde fuera; el resto depende del dibujo:
+
+- **Fondo oscuro siempre que el tema lo permita** (espacio, noche, interior, mar profundo): `#02030a`–`#0a1030`. El
+  look lo lleva casi a negro. En un fondo claro el look casi no cambia nada.
+- **Dos o tres colores de acento por plano**, muy saturados, sobre ese fondo (los del banco: cian `#2ff3ff`, magenta
+  `#ff3df2`, lima `#5dff8a`, oro `#ffd23f`, rojo `#ff3d3d`). Muchos tonos medios a la vez se ven apagados.
+- **Lo que da luz, por encima de ~180 de 255** en algún canal: a partir de ahí el look le pone halo. Una estrella o
+  una ventana a 140 no brilla.
+- **Trazos de color de 6 px o más** sobre fondo oscuro. El MP4 guarda el color a media resolución: una línea roja,
+  rosa o azul de 2–3 px se emborrona al comprimir.
+- **Sin velos grises encima** (neblinas blancas al 10–20 % sobre todo el plano): levantan el negro y el look no puede
+  deshacerlo del todo.
+- Para comparar: `python3 -m motor.render episodio.json --hoja --look ninguno`.
+
 ## 5. Movimiento
 
 Los 12 principios clásicos de la animación explican por qué un movimiento parece vivo o parece PowerPoint. Los que

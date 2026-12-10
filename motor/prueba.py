@@ -20,6 +20,7 @@ def main():
     fallos = []
     with tempfile.TemporaryDirectory() as tmp:
         pasos = [("guion", ("-m", "motor.guion", GUION), (0,))]
+        pasos.append(("look de color", ("-m", "motor.look", "--prueba"), (0,)))
         for nombre in ("normal", "palabra"):
             d = os.path.join(tmp, nombre)
             # sin voz no se pueden pasar opciones por posición: las variantes se prueban con la voz provisional

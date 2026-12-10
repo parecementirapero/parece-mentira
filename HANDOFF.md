@@ -4,6 +4,20 @@ Lo más reciente arriba. Cada entrada: fecha, quién, rama, commit, qué se hizo
 
 ---
 
+## 2026-12-10 10:30 — Nico (chat del móvil) — rama `look-oled` — look de color «OLED» en el motor
+**Qué pasó**: tras el arreglo del export (entrada siguiente), Nico pidió que los vídeos se vean «como si fuera OLED» y que se aplicara de verdad.
+**Hecho** (rama `look-oled`, que sale de `arreglo-color-bt709` y lleva `main` hasta 692b1c2):
+- `motor/look.py` nuevo: tabla 3D (negros más profundos + viveza sin tocar blancos, grises ni piel, sin recortar), halo en lo luminoso solo en planos oscuros y fuera de los rótulos, tramado de ±1. Activado por defecto; `"look": "ninguno"`, `--look ninguno` o `MOTOR_LOOK=ninguno` lo quitan.
+- `motor/render.py`: el look se aplica antes de los subtítulos; opción `--look`; el manifiesto guarda el look.
+- `motor/prueba.py`: paso nuevo «look de color». `motor/GUIA_CALIDAD.md` §4.5 (cómo dibujar para que luzca), `motor/README.md`, `AGENTE.md`, `DECISIONS.md` (decisión nueva y matiz a «Sin post-proceso de acabado»).
+
+**Pruebas**: `python3 -m motor.prueba` → TODO BIEN. Júpiter (banco-a 01) y pirámide (banco-a 03) con tiempos provisionales, antes y después mirados plano a plano; tramo de 8 s renderizado y `ffprobe` correcto (BT.709); sin bandas en las zonas oscuras del MP4; `motor.calidad --mp4` funciona igual (rótulos con poco contraste: 0). Render ≈ +17 % de tiempo (24 s → 28 s en un tramo de 3 s, 2 núcleos), mismo peso.
+**Avisos**: en planos claros (pirámides, cielo de día) el cambio casi no se ve; el efecto está en los planos oscuros. Nadie lo ha visto aún en un móvil ni en un vídeo entero con voz. Las portadas salen de los fotogramas del MP4, así que también llevan el look. Los vídeos ya publicados no cambian. Es un cambio de aspecto para todos los vídeos futuros: por eso va en rama y no en `main`.
+**Pendiente**: que Nico o Jorge rendericen un vídeo entero con la rama, lo vean en el móvil y decidan (fusionar, ajustar la fuerza en `LOOKS["oled"]` o quedarse solo con `arreglo-color-bt709`).
+**Siguiente paso**: `git fetch && git checkout look-oled` → render de un vídeo del banco con y sin `--look ninguno` → decidir.
+
+---
+
 ## 2026-12-10 09:45 — Nico (chat del móvil) — rama `arreglo-color-bt709` — color del MP4 corregido (BT.709)
 **Qué pasó**: Nico dijo que los colores de los vídeos se ven «medio raros» y pidió arreglarlo y subirlo a una rama, sin tocar `main` (no tenían ordenador a mano).
 **Causa**: `motor/render.py` pasaba RGB a YUV con la matriz por defecto de ffmpeg (BT.601) y sin etiquetas de color; los móviles suponen BT.709 en HD.

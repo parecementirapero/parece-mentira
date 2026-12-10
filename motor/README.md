@@ -46,6 +46,7 @@ Tiempo de render aproximado: 2,5–3 s de cálculo por segundo de vídeo.
 - **Rótulos de dato**: elemento `rotulo` (`texto` o `contar: [desde, hasta, s]` + `contar_desde`, `unidad`, `tam`, `color`, `capsula`).
 - **Ilustraciones SVG**: `imagen` acepta `.svg` (se rasteriza con `rsvg-convert`), con `sombra` opcional. Ejemplos en `ejemplos/v2-huellas-luna/svg/`.
 - **Música**: `"musica": {"archivo": "pista.mp3", "db": -16}` o `{"generar": "curiosidad|misterio", "semilla": 1}` (música generada por código, sin licencias). La voz atenúa la música (sidechain) y la mezcla se normaliza a `"lufs": -19`.
+- **Look de color**: `"look": "oled"` (por defecto) o `"ninguno"`; también `--look` y `MOTOR_LOOK`. Negros profundos, color vivo y halo en lo luminoso, antes de los subtítulos (`motor/look.py`, DECISIONS 2026-12-10). El MP4 sale en BT.709 etiquetado.
 - **Grano**: `"grano": 0.035` (textura fija; uno animado multiplicaba ×8 el peso del MP4). El vídeo lleva tope de 8 Mb/s.
 - Ejemplo completo: `ejemplos/v2-huellas-luna/generar.py RUTA_AUDIO` (47 s, 8 escenas, gancho en el fotograma 0 y final en bucle). Render ≈ 2 min.
 

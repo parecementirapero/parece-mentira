@@ -111,7 +111,8 @@ Cada lote = **3 vídeos** 9:16. Dos lotes al día = 6 vídeos.
 
 ## 6. Control de calidad (no se entrega sin esto)
 
-- `ffprobe`: resolución, fps, códecs, que haya audio y que dure lo que la locución.
+- `ffprobe`: resolución, fps, códecs, que haya audio y que dure lo que la locución. Desde 2026-12-10, además: color `bt709` en `color_space`, `color_primaries` y `color_transfer`, y `color_range=tv`.
+- Color: el motor aplica el look «OLED» por defecto (`motor/look.py`); al dibujar, seguir `motor/GUIA_CALIDAD.md` §4.5.
 - Hoja de fotogramas (1 cada 2 s) y **mirarla**: texto legible, nada cortado, sin panel en medio, sin título, sin Nova, flechas bien orientadas, algo en movimiento en cada plano.
 - **Control automático**: `python3 -m motor.calidad DIR/episodio.json --mp4 DIR/out/<id>.mp4 --md DIR/calidad.md`. **Ningún ❌** (rótulos tapados por la app, textos sin tiempo de lectura, bordes negros por zoom < 1…); los ⚠ se arreglan o se justifican en `estado.md`. Qué mide y por qué: `motor/GUIA_CALIDAD.md`.
 - Revisar cifras y nombres contra el guion y las fuentes.

@@ -5,6 +5,7 @@ Uso:
 
   --hoja     solo genera la hoja de fotogramas (1 cada --cada s) para revisar, sin vídeo
   --desde/--hasta  renderiza un tramo (pruebas rápidas)
+  --look    look de color: oled (por defecto) o ninguno (motor/look.py)
 """
 import argparse
 import datetime as dt
@@ -24,6 +25,7 @@ from . import tiempos
 from .subtitulos import SubtitulosKaraoke, SubtitulosPalabra
 from . import musica as musica_mod
 from . import sfx as sfx_mod
+from . import look as look_mod
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 FUENTE = os.path.join(AQUI, "fuentes", "Poppins-Bold.ttf")
@@ -219,6 +221,7 @@ class Episodio:
             self.subs = SubtitulosKaraoke(self._subtitulos(), est)
         self._vin = {}
         self.grano = float(s.get("grano", 0.0))
+        self.look = look_mod.nombre(s)
         self._granos = None
 
     def _abs(self, p):
@@ -268,7 +271,10 @@ class Episodio:
             if getattr(self, "_primero", None) is None:
                 self._primero = self.escenas[0].frame(self.escenas[0].ini, self._vin)
             img = Image.blend(img, self._primero, EASE["suave"](min(1.0, (t - (self.duracion - b)) / b)))
+            img = look_mod.aplicar(img, self.look)
         else:
+            # el look de color va antes de los subtítulos: el texto que se lee no cambia
+            img = look_mod.aplicar(img, self.look)
             self.subs.dibujar(img, t)
         out = img.convert("RGB")
         if self.grano > 0:
@@ -421,7 +427,7 @@ class Episodio:
                        "audio": sha(self.audio) if self.audio else None,
                        "musica": sha(self.musica_usada) if getattr(self, "musica_usada", None) else None},
             "musica": self.s.get("musica"),
-            "motor_commit": commit, "ffmpeg": ff, "fuente": os.path.basename(FUENTE),
+            "motor_commit": commit, "ffmpeg": ff, "look": self.look, "fuente": os.path.basename(FUENTE),
             "escenas": [{"inicio": e.ini, "fin": e.fin} for e in self.escenas],
         }
         with open(os.path.join(salida, self.nombre() + "_manifest.json"), "w", encoding="utf-8") as fh:
@@ -437,7 +443,10 @@ def main(argv=None):
     ap.add_argument("--desde", type=float, default=0.0)
     ap.add_argument("--hasta", type=float, default=None)
     ap.add_argument("--procesos", type=int, default=None, help="procesos en paralelo (por defecto: núcleos, máx. 4)")
+    ap.add_argument("--look", default=None, choices=sorted(look_mod.LOOKS), help="look de color (por defecto: el del episodio, o «oled»); «ninguno» para comparar")
     a = ap.parse_args(argv)
+    if a.look:
+        os.environ["MOTOR_LOOK"] = a.look
     ep = Episodio(a.episodio)
     salida = a.salida or os.path.join(ep.dir, "out")
     if a.hoja:
