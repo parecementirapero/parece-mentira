@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-_Última actualización: 2026-12-09 20:45 — Jorge (con el agente) (50 vídeos listos para voz)_
+_Última actualización: 2026-12-10 20:20 — Agente 20:00 (Jorge) (lote 2026-12-10-tarde pendiente de voz)_
 
 ## Resumen
 Arranque de cero con cuentas compartidas. Nada publicado ahora mismo. Infraestructura casi lista; falta la voz y el montaje automático.
@@ -25,6 +25,7 @@ Arranque de cero con cuentas compartidas. Nada publicado ahora mismo. Infraestru
 | Tarea programada 20:00 (Mac de Jorge) | ✅ creada; primera ejecución 2026-11-15 a las 19:52 |
 
 ## Contenido
+- Pendiente de voz: lote **2026-12-10-tarde** (las rayas de la cebra marean a los tábanos, un volcán creó a Frankenstein, la lluvia roja de Kerala; experimento: gancho de paradoja en el 02). Guiones, locuciones y metadatos en `lotes/2026-12-10-tarde/`; sin arte ni render. Se retoma con «sigue» en https://claude.ai/code/session_019BG1dK1qtrykqRBDQsK7c8 cuando haya créditos (quedan 829 el 10-12).
 - **Publicado** (10-12, YouTube y TikTok; 01 ≈12:55, 02 14:00, 03 15:00; «ok» de Jorge): lote **2026-12-01-tarde** v1 (la Luna como campana, el hipo de 68 años, el Iguazú). La cuenta de TikTok se llama ahora «La Duda Tonta» (@parecementiramedia), misma cuenta.
 - **Banco de 50 vídeos listos para voz** (09-12, pedido de Jorge): índice en `lotes/BANCO.md`. Incluye los lotes 2026-12-04/05/07/08-tarde (antes «pendiente de voz» sin arte) y 38 temas nuevos en `lotes/2026-12-09-banco-a…m`. Todo hecho menos la voz: con créditos, `voz.py` → `gen_NN.py` con voz → render → calidad → portadas → «ok». Necesitan ≈39.400 caracteres (el plan starter da 40.000 al mes).
 - **Publicado** (09-12, YouTube y TikTok, v2 con el estilo del vídeo largo; 01 ≈18:00, 02 19:00, 03 20:00): lote **2026-11-20-manana**.
