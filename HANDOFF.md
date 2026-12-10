@@ -4,7 +4,7 @@ Lo más reciente arriba. Cada entrada: fecha, quién, rama, commit, qué se hizo
 
 ---
 
-## 2026-12-10 10:30 — Nico (chat del móvil) — rama `look-oled` — look de color «OLED» en el motor
+## 2026-12-10 09:55 — Nico (chat del móvil) — rama `look-oled` — look de color «OLED» en el motor
 **Qué pasó**: tras el arreglo del export (entrada siguiente), Nico pidió que los vídeos se vean «como si fuera OLED» y que se aplicara de verdad.
 **Hecho** (rama `look-oled`, que sale de `arreglo-color-bt709` y lleva `main` hasta 692b1c2):
 - `motor/look.py` nuevo: tabla 3D (negros más profundos + viveza sin tocar blancos, grises ni piel, sin recortar), halo en lo luminoso solo en planos oscuros y fuera de los rótulos, tramado de ±1. Activado por defecto; `"look": "ninguno"`, `--look ninguno` o `MOTOR_LOOK=ninguno` lo quitan.

@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-_Última actualización: 2026-12-10 10:25 — Nico (chat del móvil) (color: BT.709 y look «OLED», en la rama `look-oled`, sin fusionar)_
+_Última actualización: 2026-12-10 09:55 — Nico (chat del móvil) (color: BT.709 y look «OLED», en la rama `look-oled`, sin fusionar)_
 
 ## Resumen
 Arranque de cero con cuentas compartidas. Nada publicado ahora mismo. Infraestructura casi lista; falta la voz y el montaje automático.
