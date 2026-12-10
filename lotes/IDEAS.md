@@ -20,6 +20,25 @@ _(el agente añade aquí ideas que no use en su lote; cualquiera puede proponer)
 ### Candidatos nuevos con objeto claro para el fotograma 0 (AGENTE §2). **Sin verificar: cada dato necesita sus dos fuentes antes de usarse**
 - ~~La miel encontrada en tumbas egipcias seguía siendo comestible~~ — **descartado 2026-11-17 (Agente 08:00, Nico): es un mito sin fuente primaria** (ver `lotes/2026-11-17-manana/guiones.md`)
 
+## Reservados para los bancos 2026-12-10-a … q (50 vídeos listos para voz; pedido por Jorge el 10-12). NO usar en otros lotes
+- a: hay agua helada en la Luna · la nutria marina guarda su piedra en un bolsillo · Machu Picchu sin mortero
+- b: la Estación Espacial está cayendo todo el rato · el perezoso baja del árbol una vez por semana · el déjà vu
+- c: por qué parpadean las estrellas y los planetas no · la jirafa tiene las mismas vértebras en el cuello que tú · el Big Ben no es la torre
+- d: hay hielo en Mercurio · los delfines duermen con medio cerebro · Caño Cristales, el río de cinco colores
+- e: el Sol es la esfera más redonda conocida · el corazón de la gamba está en la cabeza · el «OK» nació de una broma de 1839
+- f: Marte está oxidado · cuántas hormigas hay en la Tierra · el dolor de cabeza del helado
+- g: el corazón de hielo de Plutón · los perros sí ven colores · la Estatua de la Libertad era color cobre
+- h: la cola de los cometas no va detrás · el caballito de mar macho da a luz · el relámpago del Catatumbo
+- i: más estrellas que granos de arena · el búho no puede mover los ojos · el tenedor fue un escándalo en Europa
+- j: los mares de la Luna no tienen agua · la medusa inmortal · el bosque torcido de Polonia
+- k: tu cerebro gasta una quinta parte de tu energía · la rana que se congela y revive · las zanahorias eran moradas
+- l: tus dedos no tienen músculos · los mosquitos te eligen por tu olor · la primera webcam vigilaba una cafetera
+- m: tu estómago renueva su capa en días · por qué ruge la tripa · Sudán tiene más pirámides que Egipto
+- n: por qué salen los ojos rojos en las fotos · el mapa de los sabores de la lengua es falso · «aquí hay dragones» casi no aparece en mapas antiguos
+- o: tiritar es para calentarte · por qué salen canas · el chocolate se bebía
+- p: las uñas de las manos crecen más rápido que las de los pies · por qué pica el agua con gas · Darvaza, la puerta del infierno
+- q: los círculos de hadas de Namibia · el Salar de Uyuni, el espejo más grande del mundo
+
 ## Usados
 - La Luna sonó como una campana (Apolo 12, 20-11-1969: etapa de ascenso del LM estrellada a ≈6.000 km/h a ≈70 km del sismómetro; vibró casi una hora; Ewing y la campana de iglesia; Luna seca y corteza fracturada; S-IVB del Apolo 13, más de 3 h) — lote 2026-12-01-tarde 01
 - El hipo (Charles Osborne 1922–1990, cerdo, 20–40 por minuto, más de 400 millones, dos bodas y ocho hijos; diafragma y cierre de la glotis; hipo fetal desde la semana ≈10; hipótesis de las branquias y del «eructo» del lactante; sin remedio probado) — lote 2026-12-01-tarde 02
