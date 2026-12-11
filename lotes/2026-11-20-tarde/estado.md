@@ -63,3 +63,7 @@ Petición en el chat: «súbelos a youtube los 3, uno ahora otro a las 10 de ma�
 ## Siguiente paso
 Comentarios del 02 y del 03 (avisos a las 10:05 y 12:05). Para fijarlos, Nico o Jorge tienen que hacer la verificación de YouTube Studio. TikTok, solo si lo piden.
 - Correo de revisión: `1a1fb85d76e09223`.
+
+## Resubida a YouTube (2026-12-11, Agente 20:00 (Jorge) con Jorge)
+- 01: rehecho con la misma voz en el estilo del vídeo largo → `PARA PUBLICAR/2011t-01-amaneceres_v2.mp4` + portada «AMANECE 16 VECES». Original W9NYUO0-CrU → pasar a privado (no borrar) al subir el nuevo. Esperando «ok».
+- 02: rehecho con la misma voz en el estilo del vídeo largo → `PARA PUBLICAR/2011t-02-mulhacen_v2.mp4` + portada «ÁFRICA DESDE ESPAÑA». Original LvYkPN5jc6A → pasar a privado (no borrar) al subir el nuevo. Esperando «ok».
