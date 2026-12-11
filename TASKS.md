@@ -4,6 +4,7 @@ Formato en curso: `- [ ] tarea — Nico|Jorge — AAAA-MM-DD HH:MM — nota`
 Regla: si una tarea está en curso por la otra persona, no se toca.
 
 ## En curso
+- [ ] Lote 2026-11-24-tarde v2 para TikTok (gato, lágrimas, vikingos: 10–12 vistas en TikTok, ≈1.550 en YouTube): rehacer con el estilo del vídeo largo y la misma voz, portadas nuevas, «Solo yo» a los originales de TikTok y resubir separados — Jorge (con el agente) — 2026-12-11 — en curso
 - [ ] Lote 2026-12-10-tarde — Agente 20:00 (Jorge) — 2026-12-10 19:53 — **pendiente de voz**: guiones verificados, locuciones y metadatos hechos (`lotes/2026-12-10-tarde/`: las rayas de la cebra y los tábanos, el volcán que creó a Frankenstein, la lluvia roja de Kerala; experimento: gancho de paradoja en el 02); ElevenLabs: quedan 829 caracteres (hacen falta ≈2.565). Falta arte → voz → render → calidad → portadas → chat → correo. Se retoma escribiendo «sigue» en https://claude.ai/code/session_019BG1dK1qtrykqRBDQsK7c8 cuando haya créditos
 - [ ] Color de los vídeos: export en BT.709 y look «OLED» en el motor — Nico — 2026-12-10 09:55 — **hecho en la rama `look-oled`** (incluye `arreglo-color-bt709`; detalle en el `HANDOFF.md` y `DECISIONS.md` de esa rama), probado en la nube; falta que Nico o Jorge rendericen un vídeo entero, lo vean en el móvil y fusionen en `main` (o pidan ajustes). `main` no tiene todavía ninguno de los dos cambios
 - [ ] Lote 2026-12-09-tarde — Agente 20:00 (Jorge) — 2026-12-09 19:53 — en marcha
