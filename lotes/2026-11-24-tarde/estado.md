@@ -73,3 +73,5 @@ Jorge: «sube uno ahora, mañana a las 10 otro y a las 12 otro»; confirmado en 
 Estadísticas al pedirlo: YouTube 1.547 / 1.556 / 1.776 vistas (en la media; no se toca). TikTok 10 / 11 / 12 vistas (subidos en ≈2 min junto a las 5 partes de la cueva el 25-11).
 Rehechos con el estilo del vídeo largo y la MISMA voz: `generadores/ilus_1124t_v01..03.py`, `ilus_1124t2.py`, `gen_0N_v2.py` (arranque más fuerte, escenario en vez de paneles, personas nuevas). Calidad con MP4: 91 / 100 / 87 (antes 73 / … ). Portadas nuevas: «GEN ROTO EN TU GATO», «¿LLORAR EN EL ESPACIO?», «LOS CUERNOS: UN INVENTO». Textos nuevos de TikTok en `metadatos.json` → `NN.v2`.
 Archivos en el Mac de Jorge: `PARA PUBLICAR/2411t-0N-*_v2.*`. Esperando «ok» para: originales de TikTok → «Solo yo» y subir los v2 separados.
+
+- 2026-12-11 (Agente 20:00 (Jorge), en el chat con Jorge): TikTok — originales de 01/02/03 pasados a «Solo yo» (no borrados; pendiente de confirmar borrado definitivo). v2 subidos con portada nueva: 01 gato publicado 15:46, 02 lágrimas programado 16:50, 03 vikingos programado 17:50. YouTube sin tocar.
