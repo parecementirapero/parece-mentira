@@ -68,3 +68,8 @@ Jorge: «sube uno ahora, mañana a las 10 otro y a las 12 otro»; confirmado en 
 - **TikTok**: 23 respuestas. 20 desde TikTok Studio → Comments y 3 que Studio no listaba (dahensito «12» y SANTIAGO «10» en el test de los botes, «mahoraga» en los ojos al revés), vistas en la página de cada vídeo.
 - Sin contestar a propósito: el comentario de Jorge («wow», cuenta propia), «f8tf7fr7r5» (sin sentido) y comentarios que son solo stickers o respuestas entre usuarios.
 - Aprendido: la lista de TikTok Studio → Comments no enseña todos los comentarios ni se actualiza al momento. Para no dejar ninguno, hay que mirar también la página de los vídeos que tienen comentarios (TikTok Studio → Posts, columna de comentarios). En YouTube Studio, al responder dentro de un hilo con respuestas, el botón «Responder» que vale es el de la caja abierta, no el último del hilo.
+
+## v2 para TikTok (2026-12-11, Jorge con el agente)
+Estadísticas al pedirlo: YouTube 1.547 / 1.556 / 1.776 vistas (en la media; no se toca). TikTok 10 / 11 / 12 vistas (subidos en ≈2 min junto a las 5 partes de la cueva el 25-11).
+Rehechos con el estilo del vídeo largo y la MISMA voz: `generadores/ilus_1124t_v01..03.py`, `ilus_1124t2.py`, `gen_0N_v2.py` (arranque más fuerte, escenario en vez de paneles, personas nuevas). Calidad con MP4: 91 / 100 / 87 (antes 73 / … ). Portadas nuevas: «GEN ROTO EN TU GATO», «¿LLORAR EN EL ESPACIO?», «LOS CUERNOS: UN INVENTO». Textos nuevos de TikTok en `metadatos.json` → `NN.v2`.
+Archivos en el Mac de Jorge: `PARA PUBLICAR/2411t-0N-*_v2.*`. Esperando «ok» para: originales de TikTok → «Solo yo» y subir los v2 separados.
