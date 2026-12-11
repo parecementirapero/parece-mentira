@@ -79,3 +79,4 @@ Base: `aprendizajes.md` (8 vídeos: todo tendencia/pista) y `estudio.md` (nada p
 
 ## Resubida a YouTube (2026-12-11, Agente 20:00 (Jorge) con Jorge)
 - 02: rehecho con la misma voz en el estilo del vídeo largo → `PARA PUBLICAR/1711t-02-sol-pasado_v4.mp4` + portada «EL SOL LLEGA TARDE». Original G_xEqU97krk → pasar a privado (no borrar) al subir el nuevo. Esperando «ok».
+- Subido (aprobado por Jorge en el chat): 02 → https://youtube.com/shorts/c1YIeFp76vo (programado 18:35); original G_xEqU97krk pasado a privado en Studio.

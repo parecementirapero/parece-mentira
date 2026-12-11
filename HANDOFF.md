@@ -4,6 +4,12 @@ Lo más reciente arriba. Cada entrada: fecha, quién, rama, commit, qué se hizo
 
 ---
 
+
+## 2026-12-11 tarde — Agente 20:00 (Jorge), en el chat con Jorge — rama main
+- TikTok: gato, lágrimas y vikingos (lote 2026-11-24-tarde) rehechos en el estilo actual con la misma voz y subidos: 15:46, 16:50 y 17:50. Originales en «Solo yo» (no borrados; falta que Jorge confirme el borrado).
+- YouTube: 16 amaneceres (vcDxoD3nRkw, público), Mulhacén (otElbb6-r08, 17:35) y el Sol del pasado (c1YIeFp76vo, 18:35) rehechos con su voz original; originales W9NYUO0-CrU, LvYkPN5jc6A y G_xEqU97krk pasados a privado en Studio (el token de la API solo sirve para subir: cambiar privacidad por API da 403).
+- Pendiente: plan de 3 días con los peores de TikTok (GTA 6, móvil/Apolo, Di el color, Vía Láctea, ojos sacádicos, partes de la cueva).
+
 ## 2026-12-10 21:00 — Jorge (con el agente) — rama `main` — otros 50 vídeos listos para voz
 **Qué pasó**: Jorge pidió otros 50 vídeos como los del 09-12, por si no llegan los créditos en 30 días. Antes, en el mismo chat: lote 2026-12-01-tarde publicado (YouTube API y TikTok navegador), portadas de YouTube del 11-20-manana reenviadas.
 **Hecho**:

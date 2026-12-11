@@ -25,5 +25,19 @@
    "publicaEn": "2026-11-21T12:00:00+01:00",
    "portada": "puesta"
   }
+ },
+ "resubida_youtube_2026-12-11": {
+  "01": {
+   "nuevo": "https://youtube.com/shorts/vcDxoD3nRkw",
+   "estado": "público 16:36",
+   "original": "W9NYUO0-CrU",
+   "original_ahora": "privado (no borrado)"
+  },
+  "02": {
+   "nuevo": "https://youtube.com/shorts/otElbb6-r08",
+   "estado": "programado 17:35",
+   "original": "LvYkPN5jc6A",
+   "original_ahora": "privado (no borrado)"
+  }
  }
 }

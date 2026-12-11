@@ -67,3 +67,5 @@ Comentarios del 02 y del 03 (avisos a las 10:05 y 12:05). Para fijarlos, Nico o 
 ## Resubida a YouTube (2026-12-11, Agente 20:00 (Jorge) con Jorge)
 - 01: rehecho con la misma voz en el estilo del vídeo largo → `PARA PUBLICAR/2011t-01-amaneceres_v2.mp4` + portada «AMANECE 16 VECES». Original W9NYUO0-CrU → pasar a privado (no borrar) al subir el nuevo. Esperando «ok».
 - 02: rehecho con la misma voz en el estilo del vídeo largo → `PARA PUBLICAR/2011t-02-mulhacen_v2.mp4` + portada «ÁFRICA DESDE ESPAÑA». Original LvYkPN5jc6A → pasar a privado (no borrar) al subir el nuevo. Esperando «ok».
+- Subido (aprobado por Jorge en el chat): 01 → https://youtube.com/shorts/vcDxoD3nRkw (público 16:36); original W9NYUO0-CrU pasado a privado en Studio.
+- Subido (aprobado por Jorge en el chat): 02 → https://youtube.com/shorts/otElbb6-r08 (programado 17:35); original LvYkPN5jc6A pasado a privado en Studio.
