@@ -2,7 +2,7 @@
 
 Generado por `python3 estadisticas/estudio todo`. Una por vídeo con lecturas de 24 h o más, la más reciente arriba. El índice «frente al canal» es el valor dividido por la mediana del canal (1,00 = lo normal).
 
-Vídeos con autopsia: 22 de 85. 
+Vídeos con autopsia: 22 de 88. 
 
 ### DJWK7PCIAdY (`DJWK7PCIAdY`)
 
@@ -11,7 +11,7 @@ Vídeos con autopsia: 22 de 85.
 | se quedaron viendo (YouTube) | 52,8 % | 45 h (provisional) | 0,81 |
 | segundos por vista (YouTube) | 15,8 s | 45 h (provisional) | 0,67 |
 | vistas (YouTube) | 1.001  | 48 h | 0,71 |
-| vistas (TikTok) | 195  | 48 h | 0,70 |
+| vistas (TikTok) | 195  | 48 h | 0,69 |
 
 **Diagnóstico: Fallo de tema: el primer segundo está dentro de norma y aun así la gente desliza.**
 
@@ -30,7 +30,7 @@ _Las frases se sitúan por estimación (±2 s)._
 | se quedaron viendo (YouTube) | 58,6 % | 47 h (provisional) | 0,90 |
 | segundos por vista (YouTube) | 19,3 s | 47 h (provisional) | 0,82 |
 | vistas (YouTube) | 1.103  | 48 h | 0,78 |
-| vistas (TikTok) | 239  | 48 h | 0,86 |
+| vistas (TikTok) | 239  | 48 h | 0,85 |
 
 **Diagnóstico: Fallo de ritmo: entran, pero se van a mitad.**
 
@@ -48,7 +48,7 @@ _Las frases se sitúan por estimación (±2 s)._
 |---|---|---|---|
 | se quedaron viendo (YouTube) | 67,3 % | 48 h (provisional) | 1,04 |
 | segundos por vista (YouTube) | 28,2 s | 48 h (provisional) | 1,19 |
-| vistas (YouTube) | 5.105  | 48 h | 3,62 |
+| vistas (YouTube) | 5.105  | 48 h | 3,61 |
 
 **Diagnóstico: Dentro de lo normal del canal.**
 
@@ -84,7 +84,7 @@ _Las frases se sitúan por estimación (±2 s)._
 |---|---|---|---|
 | se quedaron viendo (YouTube) | 72,3 % | 50 h | 1,11 |
 | segundos por vista (YouTube) | 38,6 s | 50 h | 1,64 |
-| vistas (YouTube) | 5.645  | 48 h | 4,00 |
+| vistas (YouTube) | 5.645  | 48 h | 3,99 |
 
 **Diagnóstico: Dentro de lo normal del canal.**
 
@@ -106,9 +106,9 @@ _Las frases se sitúan por estimación (±2 s)._
 
 **Diagnóstico: Dentro de lo normal del canal.**
 
-Curva de YouTube: se va el **-12 %** en los 3 primeros segundos; en el segundo 10 queda el 76 %.
-- Escalón en 6–6 s (95 → 88 %): «Tres mil cuatrocientos setenta y nueve metros:»
-- Escalón en 5–6 s (101 → 95 %): «Tres mil cuatrocientos setenta y nueve metros:»
+Curva de YouTube: se va el **-11 %** en los 3 primeros segundos; en el segundo 10 queda el 76 %.
+- Escalón en 6–6 s (94 → 87 %): «Tres mil cuatrocientos setenta y nueve metros:»
+- Escalón en 5–6 s (101 → 94 %): «Tres mil cuatrocientos setenta y nueve metros:»
 - Escalón en 50–50 s (33 → 30 %): «Viene de Muley Hacén, un rey de Granada.»
 _Las frases se sitúan por estimación (±2 s)._
 
@@ -137,8 +137,8 @@ _Las frases se sitúan por estimación (±2 s)._
 | | Valor | Edad de la lectura | Frente al canal |
 |---|---|---|---|
 | se quedaron viendo (YouTube) | 79,7 % | 45 h (provisional) | 1,23 |
-| vistas (YouTube) | 10.119  | 48 h | 7,18 |
-| vistas (TikTok) | 256  | 48 h | 0,92 |
+| vistas (YouTube) | 10.119  | 48 h | 7,16 |
+| vistas (TikTok) | 256  | 48 h | 0,91 |
 
 **Diagnóstico: Dentro de lo normal del canal.**
 
@@ -157,7 +157,7 @@ _Las frases se sitúan por estimación (±2 s)._
 | se quedaron viendo (YouTube) | 71,5 % | 46 h (provisional) | 1,10 |
 | segundos por vista (YouTube) | 26,2 s | 46 h (provisional) | 1,11 |
 | vistas (YouTube) | 2.524  | 48 h | 1,79 |
-| vistas (TikTok) | 252  | 48 h | 0,91 |
+| vistas (TikTok) | 252  | 48 h | 0,89 |
 
 **Diagnóstico: Dentro de lo normal del canal.**
 
@@ -175,7 +175,7 @@ _Las frases se sitúan por estimación (±2 s)._
 |---|---|---|---|
 | se quedaron viendo (YouTube) | 69,7 % | 61 h | 1,07 |
 | segundos por vista (YouTube) | 29,5 s | 61 h | 1,25 |
-| vistas (YouTube) | 3.672  | 48 h | 2,61 |
+| vistas (YouTube) | 3.672  | 48 h | 2,60 |
 
 **Diagnóstico: Dentro de lo normal del canal.**
 
@@ -188,7 +188,7 @@ _Las frases se sitúan por estimación (±2 s)._
 | se quedaron viendo (YouTube) | 59,1 % | 62 h | 0,91 |
 | segundos por vista (YouTube) | 15,0 s | 62 h | 0,64 |
 | vistas (YouTube) | 24  | 48 h | 0,02 |
-| vistas (TikTok) | 251  | 48 h | 0,91 |
+| vistas (TikTok) | 251  | 48 h | 0,89 |
 
 **Diagnóstico: Fallo de ritmo: entran, pero se van a mitad.**
 
@@ -200,8 +200,8 @@ _Las frases se sitúan por estimación (±2 s)._
 |---|---|---|---|
 | se quedaron viendo (YouTube) | 65,9 % | 63 h | 1,02 |
 | segundos por vista (YouTube) | 24,2 s | 63 h | 1,03 |
-| vistas (YouTube) | 1.714  | 48 h | 1,22 |
-| vistas (TikTok) | 277  | 48 h | 1,00 |
+| vistas (YouTube) | 1.714  | 48 h | 1,21 |
+| vistas (TikTok) | 277  | 48 h | 0,98 |
 
 **Diagnóstico: Dentro de lo normal del canal.**
 
@@ -215,7 +215,7 @@ _Las frases se sitúan por estimación (±2 s)._
 | segundos por vista (YouTube) | 24,9 s | 36 h (provisional) | 1,06 |
 | tiempo medio (TikTok) | 6,4 s | 35 h (provisional) | 0,45 |
 | lo ven entero (TikTok) | 1,5 % | 35 h (provisional) | 0,12 |
-| vistas (YouTube) | 3.224  | 48 h | 2,29 |
+| vistas (YouTube) | 3.224  | 48 h | 2,28 |
 | vistas (TikTok) | 58  | 48 h | 0,21 |
 
 **Diagnóstico: Dentro de lo normal del canal.**
@@ -236,8 +236,8 @@ _Las frases se sitúan por estimación (±2 s)._
 | segundos por vista (YouTube) | 26,7 s | 36 h (provisional) | 1,13 |
 | tiempo medio (TikTok) | 14,4 s | 35 h (provisional) | 1,00 |
 | lo ven entero (TikTok) | 8,5 % | 35 h (provisional) | 0,65 |
-| vistas (YouTube) | 2.295  | 48 h | 1,63 |
-| vistas (TikTok) | 232  | 48 h | 0,84 |
+| vistas (YouTube) | 2.295  | 48 h | 1,62 |
+| vistas (TikTok) | 232  | 48 h | 0,82 |
 
 **Diagnóstico: Dentro de lo normal del canal.**
 
@@ -257,8 +257,8 @@ _Las frases se sitúan por estimación (±2 s)._
 | segundos por vista (YouTube) | 23,9 s | 38 h (provisional) | 1,01 |
 | tiempo medio (TikTok) | 12,2 s | 35 h (provisional) | 0,85 |
 | lo ven entero (TikTok) | 5,4 % | 35 h (provisional) | 0,42 |
-| vistas (YouTube) | 1.491  | 48 h | 1,06 |
-| vistas (TikTok) | 242  | 48 h | 0,87 |
+| vistas (YouTube) | 1.491  | 48 h | 1,05 |
+| vistas (TikTok) | 242  | 48 h | 0,86 |
 
 **Diagnóstico: Dentro de lo normal del canal.**
 
@@ -296,8 +296,8 @@ _Las frases se sitúan por estimación (±2 s)._
 |---|---|---|---|
 | se quedaron viendo (YouTube) | 47,7 % | 47 h (provisional) | 0,74 |
 | segundos por vista (YouTube) | 19,8 s | 47 h (provisional) | 0,84 |
-| vistas (YouTube) | 1.405  | 48 h | 1,00 |
-| vistas (TikTok) | 240  | 48 h | 0,87 |
+| vistas (YouTube) | 1.405  | 48 h | 0,99 |
+| vistas (TikTok) | 240  | 48 h | 0,85 |
 
 **Diagnóstico: Fallo de primer segundo: gancho bajo y el arranque se sale de la norma.**
 Fuera de norma: 13 palabras en pantalla en el fotograma 0 (norma: 5 o menos); primera frase de 11 palabras (norma: 9 como mucho).
@@ -316,8 +316,8 @@ _Las frases se sitúan por estimación (±2 s)._
 |---|---|---|---|
 | se quedaron viendo (YouTube) | 63,5 % | 48 h | 0,98 |
 | segundos por vista (YouTube) | 23,6 s | 48 h | 1,00 |
-| vistas (YouTube) | 2.194  | 48 h | 1,56 |
-| vistas (TikTok) | 275  | 48 h | 0,99 |
+| vistas (YouTube) | 2.194  | 48 h | 1,55 |
+| vistas (TikTok) | 275  | 48 h | 0,97 |
 
 **Diagnóstico: Dentro de lo normal del canal.**
 
@@ -337,8 +337,8 @@ _Las frases se sitúan por estimación (±2 s)._
 | segundos por vista (YouTube) | 29,4 s | 50 h | 1,25 |
 | tiempo medio (TikTok) | 22,4 s | 50 h | 1,56 |
 | lo ven entero (TikTok) | 21,6 % | 50 h | 1,66 |
-| vistas (YouTube) | 6.462  | 48 h | 4,58 |
-| vistas (TikTok) | 285  | 48 h | 1,03 |
+| vistas (YouTube) | 6.462  | 48 h | 4,57 |
+| vistas (TikTok) | 285  | 48 h | 1,01 |
 
 **Diagnóstico: Acierto: gancho y retención claramente por encima de lo normal del canal.**
 
@@ -367,8 +367,8 @@ _Las frases se sitúan por estimación (±2 s)._
 | segundos por vista (YouTube) | 16,8 s | 71 h | 0,71 |
 | tiempo medio (TikTok) | 13,7 s | 26 h (provisional) | 0,95 |
 | lo ven entero (TikTok) | 16,1 % | 26 h (provisional) | 1,24 |
-| vistas (YouTube) | 1.220  | 48 h | 0,87 |
-| vistas (TikTok) | 409  | 48 h | 1,48 |
+| vistas (YouTube) | 1.220  | 48 h | 0,86 |
+| vistas (TikTok) | 409  | 48 h | 1,45 |
 
 **Diagnóstico: Fallo de primer segundo: gancho bajo y el arranque se sale de la norma.**
 Fuera de norma: primera frase de 18 palabras (norma: 9 como mucho).
@@ -396,7 +396,7 @@ _Las frases se sitúan por estimación (±2 s)._
 | tiempo medio (TikTok) | 16,5 s | 26 h (provisional) | 1,15 |
 | lo ven entero (TikTok) | 13,0 % | 26 h (provisional) | 1,00 |
 | vistas (YouTube) | 1.428  | 48 h | 1,01 |
-| vistas (TikTok) | 426  | 48 h | 1,54 |
+| vistas (TikTok) | 426  | 48 h | 1,51 |
 
 **Diagnóstico: Fallo de ritmo: entran, pero se van a mitad.**
 
@@ -417,8 +417,8 @@ _Las frases se sitúan por estimación (±2 s)._
 | segundos por vista (YouTube) | 26,5 s | 31 h (provisional) | 1,12 |
 | tiempo medio (TikTok) | 19,8 s | 33 h (provisional) | 1,37 |
 | lo ven entero (TikTok) | 21,7 % | 33 h (provisional) | 1,67 |
-| vistas (YouTube) | 11.122  | 48 h | 7,89 |
-| vistas (TikTok) | 618  | 48 h | 2,23 |
+| vistas (YouTube) | 11.122  | 48 h | 7,87 |
+| vistas (TikTok) | 618  | 48 h | 2,19 |
 
 **Diagnóstico: Dentro de lo normal del canal.**
 
@@ -438,4 +438,4 @@ _Las frases se sitúan por estimación (±2 s)._
 
 ## Aún sin lecturas de 24 h
 
-DIqX7Nbbu5A, Y14sj_hIMNg, hHQ3QmTn7bQ, QSqn7IgnkH4, elPWIuYfE4o, Hg4UnU3XHqw, mw4CbUlYJSU, GK-7-Y7xv20, Biqw_-JFlUU, aaFvxziCamc, 9buzGBkAzlA, X2KvLcC-CW0, Gemu6Fj6Mmg, bnbY97wZboc, tjbU6gttFOc, mqmFO_wK7HU, FleBcNdPf_I, pIY2c8HEgeA, DLdtzPxbGBY, Tk51LhcT_UE, aSdDivCV7aE, Twgi7PB591o, olrobKKTa44, HWHIzTy66Jc, WpmGRnjy2CE, _DU6gOVopOM, pzAwPba_UOc, CcqDZeF_IjA, cA3b0FdYA8A, VIZRXKQ8eHQ, NcDWZOO-cEw, _8lkYb4lUG0, 3NbMXD2ksMI, MfV8ypLlIU0, 60lZvOqwFtw, F4_DBK1lB50, awYmnuBzhrQ, kHT4ncQZNQ4, _9znalXgInI, G_xEqU97krk, dMcGHyKbeaA, tp7XFLAIkS0, rEiiPtGXz84, 5pSKNws_e-s, cjSc0D_gOaI, dOdQj9QyoBI, 7709510485921582358, 7709974444936006934, 7710939317861944598, 7710939621420535062, 7711528083202886934, 7711684201434582294, 7711684498743708931, 7711684803371765014, 7711685171556273430, 7711685505779338519, 7711881249794706710, 7711881802566208790, 7711882275591294230, 7712633311755128086, 7714029813891190038, 7717349971024006422, 7717350393025531138.
+16XQfYKBgEU, VtFMNpfwlh4, V2DYCwIkUco, DIqX7Nbbu5A, Y14sj_hIMNg, hHQ3QmTn7bQ, QSqn7IgnkH4, elPWIuYfE4o, Hg4UnU3XHqw, mw4CbUlYJSU, GK-7-Y7xv20, Biqw_-JFlUU, aaFvxziCamc, 9buzGBkAzlA, X2KvLcC-CW0, Gemu6Fj6Mmg, bnbY97wZboc, tjbU6gttFOc, mqmFO_wK7HU, FleBcNdPf_I, pIY2c8HEgeA, DLdtzPxbGBY, Tk51LhcT_UE, aSdDivCV7aE, Twgi7PB591o, olrobKKTa44, HWHIzTy66Jc, WpmGRnjy2CE, _DU6gOVopOM, pzAwPba_UOc, CcqDZeF_IjA, cA3b0FdYA8A, VIZRXKQ8eHQ, NcDWZOO-cEw, _8lkYb4lUG0, 3NbMXD2ksMI, MfV8ypLlIU0, 60lZvOqwFtw, F4_DBK1lB50, awYmnuBzhrQ, kHT4ncQZNQ4, _9znalXgInI, G_xEqU97krk, dMcGHyKbeaA, tp7XFLAIkS0, rEiiPtGXz84, 5pSKNws_e-s, cjSc0D_gOaI, dOdQj9QyoBI, 7709510485921582358, 7709974444936006934, 7710939317861944598, 7710939621420535062, 7711528083202886934, 7711684201434582294, 7711684498743708931, 7711684803371765014, 7711685171556273430, 7711685505779338519, 7711881249794706710, 7711881802566208790, 7711882275591294230, 7712633311755128086, 7714029813891190038, 7717349971024006422, 7717350393025531138.
