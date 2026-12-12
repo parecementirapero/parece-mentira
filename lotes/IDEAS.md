@@ -217,6 +217,9 @@ _(formato: `- tema — lote AAAA-MM-DD-manana|tarde`)_
 - Iba a arder unas SEMANAS… y ardió durante décadas 🔥🕳️ — lote 2026-12-10-banco-p 03
 - Millones de círculos que NADIE sabe explicar 🌾🔍 — lote 2026-12-10-banco-q 01
 - ¿Dónde termina el cielo? En Bolivia NO se sabe 🪞☁️ — lote 2026-12-10-banco-q 02
+- Un agujero negro canta un si bemol (cúmulo de Perseo, Chandra 2003, 250 millones de años luz; 57 octavas por debajo del do central; la más grave detectada; ≈2.500 millones de años) — lote 2026-12-11-tarde 01 (pendiente de voz)
+- Las latas no tenían abrelatas (Durand 1810, hierro con estaño; cincel y martillo; acero más fino; Ezra Warner 1858; tenderos; guerra civil; Lyman 1870 de rueda) — lote 2026-12-11-tarde 02 (pendiente de voz)
+- Tu cuerpo brilla (Kobayashi, Tohoku 2009, PLoS ONE: cinco voluntarios a oscuras, mil veces por debajo del ojo, mínimo a las 10 y pico hacia las 16, la cara más; radicales libres, no calor) — lote 2026-12-11-tarde 03 (pendiente de voz)
 
 ## Continuaciones prometidas
 
