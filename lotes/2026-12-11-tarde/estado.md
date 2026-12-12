@@ -13,7 +13,7 @@ ElevenLabs (API, 12-12 ≈18:10, plan starter): 39.171 de 40.000 usados → **qu
 - [x] Tendencias: no hay `lotes/tendencias/2026-12-11.md` ni del 12 (el último es del 28-11); no se hizo el análisis (lote sin voz). Ningún vídeo sale de tendencias.
 - [x] 3 temas verificados (2 o más fuentes por dato; matices en `guiones.md`), sin repetir «Usados» (incluidos los bancos 2026-12-09/10). No hay lote de mañana del 11-12 con el que chocar.
 - [x] Guiones (`motor.guion` sin ❌) en `guiones.md`, locuciones en `locuciones/NN.txt`, metadatos (con `portada`) en `metadatos.json`.
-- [x] Correo de aviso [AVISO].
+- [x] Correo de aviso [AVISO] (id 1a26b3d045e569c4).
 - [ ] Arte (`ilus_1211t.py` sobre los módulos del vídeo largo), `gen_NN.py`, voz → render → `motor.calidad --mp4` → portadas → fichas → chat → correo de revisión. Mismo camino que `lotes/2026-12-08-tarde/estado.md` → «Cuando haya voz».
 - [ ] Datos de Studio (§1.8) y comentarios (§8b): sin hacer en este turno.
 

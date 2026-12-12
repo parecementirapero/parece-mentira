@@ -5,6 +5,23 @@ Lo más reciente arriba. Cada entrada: fecha, quién, rama, commit, qué se hizo
 ---
 
 
+## 2026-12-12 18:20 — Agente 20:00 (Jorge) — rama `main` — lote 2026-12-11-tarde pendiente de voz
+**Qué pasó**: la tarea de las 20:00 del 11-12 se disparó el 12-12 a las 18:07 (lote con la fecha programada, como el 07-12).
+**Hecho**:
+- Reserva (da1ece7). El Mac de Jorge respondió.
+- Créditos de ElevenLabs por la API: **siguen quedando 829** (starter, 39.171 de 40.000). El lote necesita ≈2.300 → **pendiente de voz**, sin gastar nada ni usar otra voz.
+- Sin archivo de tendencias del 11 ni del 12 (el último es del 28-11).
+- 3 temas verificados (2 o más fuentes por dato), sin repetir «Usados»: el agujero negro de Perseo canta un si bemol, las latas no tenían abrelatas, tu cuerpo brilla. Experimento: gancho de pregunta en el 03.
+- Guiones (`motor.guion` sin ❌; 137–142 palabras), locuciones, metadatos (títulos, textos, comentario, etiquetas, portada), `estado.md` e `IDEAS.md` → «Usados» (60c810d).
+- Correo de aviso con [AVISO] (id 1a26b3d045e569c4).
+
+**No hecho**: arte, render, portadas y fichas (dependen de la voz); datos de Studio (§1.8) y comentarios (§8b).
+**Pruebas**: `motor.guion` ×3. No se tocó `motor/`.
+**Pendiente**: decidir Nico/Jorge si se amplía ElevenLabs o se espera al 15-12.
+**Siguiente paso**: con créditos, escribir «sigue» en https://claude.ai/code/session_019BG1dJ6BGad4v1wEtBB6de → arte `ilus_1211t.py` + `gen_NN.py` → voz → render → calidad → portadas → chat → «ok».
+
+---
+
 ## 2026-12-11 tarde — Agente 20:00 (Jorge), en el chat con Jorge — rama main
 - TikTok: gato, lágrimas y vikingos (lote 2026-11-24-tarde) rehechos en el estilo actual con la misma voz y subidos: 15:46, 16:50 y 17:50. Originales en «Solo yo» (no borrados; falta que Jorge confirme el borrado).
 - YouTube: 16 amaneceres (vcDxoD3nRkw, público), Mulhacén (otElbb6-r08, 17:35) y el Sol del pasado (c1YIeFp76vo, 18:35) rehechos con su voz original; originales W9NYUO0-CrU, LvYkPN5jc6A y G_xEqU97krk pasados a privado en Studio (el token de la API solo sirve para subir: cambiar privacidad por API da 403).
