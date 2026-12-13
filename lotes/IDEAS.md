@@ -220,6 +220,9 @@ _(formato: `- tema — lote AAAA-MM-DD-manana|tarde`)_
 - Un agujero negro canta un si bemol (cúmulo de Perseo, Chandra 2003, 250 millones de años luz; 57 octavas por debajo del do central; la más grave detectada; ≈2.500 millones de años) — lote 2026-12-11-tarde 01 (pendiente de voz)
 - Las latas no tenían abrelatas (Durand 1810, hierro con estaño; cincel y martillo; acero más fino; Ezra Warner 1858; tenderos; guerra civil; Lyman 1870 de rueda) — lote 2026-12-11-tarde 02 (pendiente de voz)
 - Tu cuerpo brilla (Kobayashi, Tohoku 2009, PLoS ONE: cinco voluntarios a oscuras, mil veces por debajo del ojo, mínimo a las 10 y pico hacia las 16, la cara más; radicales libres, no calor) — lote 2026-12-11-tarde 03 (pendiente de voz)
+- Llueven diamantes en Urano y Neptuno (metano; ≈10.000 km; SLAC/LCLS 2017, poliestireno y dos ondas de choque de láser; 1,5 millones de veces la presión del aire; menos de 1 ns; nanodiamantes; caen al centro en miles de años) — lote 2026-12-12-tarde 01 (pendiente de voz)
+- El wombat hace la caca en cubos (wombat común, Australia; ano redondo; Georgia Tech y U. de Tasmania, Soft Matter 2021; intestino ≈10 m; digestión ×4; zonas rígidas y elásticas en el último tramo; marcan rocas y troncos, el cubo no rueda; único animal conocido) — lote 2026-12-12-tarde 02 (pendiente de voz)
+- El Coliseo se inundaba (año 80, Tito; Dion Casio: caballos y toros nadando y barcos; Marcial «había tierra»; canales desde un acueducto; ≈1,5 m, ≈5.000 m³, pocas horas; hipogeo de Domiciano; discutido) — lote 2026-12-12-tarde 03 (pendiente de voz)
 
 ## Continuaciones prometidas
 
