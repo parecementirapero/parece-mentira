@@ -223,6 +223,9 @@ _(formato: `- tema — lote AAAA-MM-DD-manana|tarde`)_
 - Llueven diamantes en Urano y Neptuno (metano; ≈10.000 km; SLAC/LCLS 2017, poliestireno y dos ondas de choque de láser; 1,5 millones de veces la presión del aire; menos de 1 ns; nanodiamantes; caen al centro en miles de años) — lote 2026-12-12-tarde 01 (pendiente de voz)
 - El wombat hace la caca en cubos (wombat común, Australia; ano redondo; Georgia Tech y U. de Tasmania, Soft Matter 2021; intestino ≈10 m; digestión ×4; zonas rígidas y elásticas en el último tramo; marcan rocas y troncos, el cubo no rueda; único animal conocido) — lote 2026-12-12-tarde 02 (pendiente de voz)
 - El Coliseo se inundaba (año 80, Tito; Dion Casio: caballos y toros nadando y barcos; Marcial «había tierra»; canales desde un acueducto; ≈1,5 m, ≈5.000 m³, pocas horas; hipogeo de Domiciano; discutido) — lote 2026-12-12-tarde 03 (pendiente de voz)
+- Encélado escupe agua (luna de Saturno, ≈500 km, la superficie más brillante; rayas de tigre en el polo sur; océano global bajo 30–40 km de hielo; alimenta el anillo E; sal, sílice y orgánicas; actividad hidrotermal) — lote 2026-12-13-tarde 01 (pendiente de voz)
+- La estrella de mar no tiene cerebro ni sangre (agua de mar por el cuerpo; red de nervios; pies con ventosas; saca el estómago entre las conchas del mejillón; ojo en la punta de cada brazo; regenera brazos; ≈2.000 especies; no es un pez) — lote 2026-12-13-tarde 02 (pendiente de voz)
+- Tunguska, la explosión sin cráter (30-06-1908, Siberia; estalló a 5–10 km; millones de árboles en 2.150 km²; testigo despedido de la silla; noches brillantes en Europa; Kulik 1927: árboles en abanico y de pie sin ramas en el centro; roca de ≈50 m; cientos de Hiroshimas) — lote 2026-12-13-tarde 03 (pendiente de voz)
 
 ## Continuaciones prometidas
 
