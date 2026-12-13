@@ -4,6 +4,23 @@ Lo más reciente arriba. Cada entrada: fecha, quién, rama, commit, qué se hizo
 
 ---
 
+## 2026-12-13 23:55 — Agente 20:00 (Jorge) — rama `main` — lote 2026-12-13-tarde pendiente de voz
+**Qué pasó**: la tarea de las 20:00 del 13-12 se disparó a las 23:36 (Europe/Madrid).
+**Hecho**:
+- Reserva (99d00a7). El Mac de Jorge respondió.
+- Créditos de ElevenLabs por la API: **siguen quedando 829** (starter, 39.171 de 40.000). El lote necesita ≈2.380 → **pendiente de voz**, sin gastar nada ni usar otra voz.
+- Sin archivo de tendencias del 13 (el último es del 28-11).
+- 3 temas verificados (2 o más fuentes por dato; matices en `guiones.md`), sin repetir «Usados»: Encélado escupe agua, la estrella de mar sin cerebro ni sangre, Tunguska sin cráter. Experimento: gancho de reto en el 03 («Busca el cráter.»).
+- Guiones (`motor.guion` sin ❌; 139–152 palabras), locuciones, metadatos (títulos, textos, comentario, etiquetas, portada), `estado.md` e `IDEAS.md` → «Usados» (73e30cc).
+- Correo de aviso con [AVISO] (id 1a27195c6fe9ca72). Incluye la propuesta [firme] de separar las subidas de TikTok 1–2 h (choca con AGENTE §8.2; no aplicada). El correo dice «nueve lotes diarios pendientes de voz»: según `TASKS.md` son más (contando 11-19 y 11-26).
+
+**No hecho**: arte, render, portadas y fichas (dependen de la voz); datos de Studio (§1.8) y comentarios (§8b).
+**Pruebas**: `motor.guion` ×3. No se tocó `motor/`.
+**Pendiente**: decidir Nico/Jorge si se amplía ElevenLabs o se espera al 15-12.
+**Siguiente paso**: con créditos, escribir «sigue» en https://claude.ai/code/session_019BG1dL1KvEdpfqvrCNG53z → arte `ilus_1213t.py` + `gen_NN.py` → voz → render → calidad → portadas → chat → «ok».
+
+---
+
 ## 2026-12-13 13:40 — Agente 20:00 (Jorge) — rama `main` — lote 2026-12-12-tarde pendiente de voz
 **Qué pasó**: la tarea de las 20:00 del 12-12 se disparó el 13-12 a las 13:19 (lote con la fecha programada, como el 07-12 y el 11-12).
 **Hecho**:
