@@ -4,6 +4,22 @@ Lo más reciente arriba. Cada entrada: fecha, quién, rama, commit, qué se hizo
 
 ---
 
+## 2026-12-13 13:40 — Agente 20:00 (Jorge) — rama `main` — lote 2026-12-12-tarde pendiente de voz
+**Qué pasó**: la tarea de las 20:00 del 12-12 se disparó el 13-12 a las 13:19 (lote con la fecha programada, como el 07-12 y el 11-12).
+**Hecho**:
+- Reserva (b89562a). El Mac de Jorge respondió. (Ese commit lleva por error el `Claude-Session` del chat del 11-12; el chat de este lote es https://claude.ai/code/session_019BG1dJpNLHcjjksmALRf5t.)
+- Créditos de ElevenLabs por la API: **siguen quedando 829** (starter, 39.171 de 40.000). El lote necesita ≈2.480 → **pendiente de voz**, sin gastar nada ni usar otra voz.
+- Sin archivo de tendencias del 12 ni del 13 (el último es del 28-11).
+- 3 temas verificados (2 o más fuentes por dato), sin repetir «Usados»: llueven diamantes en Urano y Neptuno, la caca cúbica del wombat, el Coliseo inundado. Experimento: gancho POV en el 03 (tema histórico).
+- Guiones (`motor.guion` sin ❌; 140–149 palabras), locuciones, metadatos (títulos, textos, comentario, etiquetas, portada), `estado.md` e `IDEAS.md` → «Usados» (87ccba5).
+- Correo de aviso con [AVISO] (id 1a26f5c48d0689f1).
+
+**No hecho**: arte, render, portadas y fichas (dependen de la voz); datos de Studio (§1.8) y comentarios (§8b).
+**Pruebas**: `motor.guion` ×3. No se tocó `motor/`.
+**Pendiente**: decidir Nico/Jorge si se amplía ElevenLabs o se espera al 15-12.
+**Siguiente paso**: con créditos, escribir «sigue» en https://claude.ai/code/session_019BG1dJpNLHcjjksmALRf5t → arte `ilus_1212t.py` + `gen_NN.py` → voz → render → calidad → portadas → chat → «ok».
+
+---
 
 ## 2026-12-12 18:20 — Agente 20:00 (Jorge) — rama `main` — lote 2026-12-11-tarde pendiente de voz
 **Qué pasó**: la tarea de las 20:00 del 11-12 se disparó el 12-12 a las 18:07 (lote con la fecha programada, como el 07-12).

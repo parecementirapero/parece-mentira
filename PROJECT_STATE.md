@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-_Última actualización: 2026-12-12 18:20 — Agente 20:00 (Jorge) (lote 2026-12-11-tarde pendiente de voz)_
+_Última actualización: 2026-12-13 13:40 — Agente 20:00 (Jorge) (lote 2026-12-12-tarde pendiente de voz)_
 
 ## Resumen
 Arranque de cero con cuentas compartidas. Nada publicado ahora mismo. Infraestructura casi lista; falta la voz y el montaje automático.
@@ -13,7 +13,7 @@ Arranque de cero con cuentas compartidas. Nada publicado ahora mismo. Infraestru
 | GitHub (`parecementirapero/parece-mentira`) | ✅ conectado |
 | YouTube / Instagram / TikTok / ElevenLabs — ordenador de Jorge | ✅ sesión iniciada en el navegador integrado |
 | YouTube / Instagram / TikTok / ElevenLabs — ordenador de Nico | ✅ sesión iniciada en el navegador integrado (2026-11-15) |
-| ElevenLabs | ⛔ (quedan 829 caracteres el 05-12 y siguen el 12-12, según la API: no llega para otro lote, que necesita ≈2.400; se renuevan el 15-12) voz «Archivo Oculto — Narración (clon)» (`op8soO9fvP07F3mjbJuB`, `eleven_v4`, 0.5/0.75), clave API en el Mac de Jorge («Parece Mentira») y en el de Nico («Parece Mentira - Nico»), prueba OK en los dos |
+| ElevenLabs | ⛔ (quedan 829 caracteres el 05-12 y siguen el 13-12, según la API: no llega para otro lote, que necesita ≈2.400; se renuevan el 15-12) voz «Archivo Oculto — Narración (clon)» (`op8soO9fvP07F3mjbJuB`, `eleven_v4`, 0.5/0.75), clave API en el Mac de Jorge («Parece Mentira») y en el de Nico («Parece Mentira - Nico»), prueba OK en los dos |
 | Carpeta local de trabajo | ✅ Nico: `/Users/nico/Documents/Parece Mentira` (referencias en `Documents/Codex/Parece Mentira/referencias`) · ✅ Jorge: `/Users/jorgegomez/Documents/Parece Mentira` |
 | Web de estadísticas (`estadisticas/`) — YouTube, TikTok e Instagram | 🟢 YouTube y TikTok conectados: se actualiza solo cada mañana (GitHub Actions) y la página «Parece Mentira · Estadísticas» de Claude se republica a las 9:14. Navegación suave y audiencia de YouTube (edad, países, dispositivos, fuentes) con gráficas. Conclusiones automáticas diarias (`estadisticas/datos/aprendizajes.md`) que el agente de lotes usa para decidir. 🟡 Falta Instagram |
 | Estudio de audiencia y rendimiento (`estadisticas/estudio/`) | 🟢 en marcha desde 2026-11-17: cada mañana, tras las estadísticas, se generan `estadisticas/datos/estudio.md` (qué se sabe y con qué nivel: pista / indicio / regla), `autopsias.md` y `mediciones.json` (24 h, 48 h, 7 d, 28 d); los lunes, informe semanal. 10 vídeos con ficha (todas retrospectivas). 🟡 Hoy solo 3 vídeos tienen lectura con 24 h o más: **nada pasa de «pista»**. 🟡 Audiencia por vídeo y comentarios: código listo, sin probar contra la API real. Pendiente de Nico y Jorge: público objetivo, primer experimento, confirmar la ficha en AGENTE |
@@ -25,6 +25,7 @@ Arranque de cero con cuentas compartidas. Nada publicado ahora mismo. Infraestru
 | Tarea programada 20:00 (Mac de Jorge) | ✅ creada; primera ejecución 2026-11-15 a las 19:52 |
 
 ## Contenido
+- Pendiente de voz: lote **2026-12-12-tarde** (llueven diamantes en Urano y Neptuno, la caca cúbica del wombat, el Coliseo inundado; experimento: gancho POV en el 03). Guiones, locuciones y metadatos en `lotes/2026-12-12-tarde/`; sin arte ni render. La tarea de las 20:00 del 12-12 se disparó el 13-12 a las 13:19. Se retoma con «sigue» en https://claude.ai/code/session_019BG1dJpNLHcjjksmALRf5t cuando haya créditos (quedan 829 el 13-12).
 - Pendiente de voz: lote **2026-12-11-tarde** (un agujero negro canta un si bemol, las latas no tenían abrelatas, tu cuerpo brilla; experimento: gancho de pregunta en el 03). Guiones, locuciones y metadatos en `lotes/2026-12-11-tarde/`; sin arte ni render. La tarea de las 20:00 del 11-12 se disparó el 12-12 a las 18:07. Se retoma con «sigue» en https://claude.ai/code/session_019BG1dJ6BGad4v1wEtBB6de cuando haya créditos (quedan 829 el 12-12).
 - Pendiente de voz: lote **2026-12-10-tarde** (las rayas de la cebra marean a los tábanos, un volcán creó a Frankenstein, la lluvia roja de Kerala; experimento: gancho de paradoja en el 02). Guiones, locuciones y metadatos en `lotes/2026-12-10-tarde/`; sin arte ni render. Se retoma con «sigue» en https://claude.ai/code/session_019BG1dK1qtrykqRBDQsK7c8 cuando haya créditos (quedan 829 el 10-12).
 - **Publicado** (10-12, YouTube y TikTok; 01 ≈12:55, 02 14:00, 03 15:00; «ok» de Jorge): lote **2026-12-01-tarde** v1 (la Luna como campana, el hipo de 68 años, el Iguazú). La cuenta de TikTok se llama ahora «La Duda Tonta» (@parecementiramedia), misma cuenta.
