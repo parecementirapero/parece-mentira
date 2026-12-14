@@ -48,7 +48,7 @@ _Las frases se sitúan por estimación (±2 s)._
 |---|---|---|---|
 | se quedaron viendo (YouTube) | 67,3 % | 48 h (provisional) | 1,04 |
 | segundos por vista (YouTube) | 28,2 s | 48 h (provisional) | 1,19 |
-| vistas (YouTube) | 5.105  | 48 h | 3,62 |
+| vistas (YouTube) | 5.105  | 48 h | 3,61 |
 
 **Diagnóstico: Dentro de lo normal del canal.**
 
@@ -84,7 +84,7 @@ _Las frases se sitúan por estimación (±2 s)._
 |---|---|---|---|
 | se quedaron viendo (YouTube) | 72,3 % | 50 h | 1,11 |
 | segundos por vista (YouTube) | 38,6 s | 50 h | 1,64 |
-| vistas (YouTube) | 5.645  | 48 h | 4,00 |
+| vistas (YouTube) | 5.645  | 48 h | 3,99 |
 
 **Diagnóstico: Dentro de lo normal del canal.**
 
@@ -125,7 +125,7 @@ _Las frases se sitúan por estimación (±2 s)._
 | | Valor | Edad de la lectura | Frente al canal |
 |---|---|---|---|
 | se quedaron viendo (YouTube) | 79,7 % | 45 h (provisional) | 1,23 |
-| vistas (YouTube) | 10.119  | 48 h | 7,18 |
+| vistas (YouTube) | 10.119  | 48 h | 7,16 |
 | vistas (TikTok) | 256  | 48 h | 0,61 |
 
 **Diagnóstico: Dentro de lo normal del canal.**
@@ -163,7 +163,7 @@ _Las frases se sitúan por estimación (±2 s)._
 |---|---|---|---|
 | se quedaron viendo (YouTube) | 69,7 % | 61 h | 1,07 |
 | segundos por vista (YouTube) | 29,5 s | 61 h | 1,25 |
-| vistas (YouTube) | 3.672  | 48 h | 2,61 |
+| vistas (YouTube) | 3.672  | 48 h | 2,60 |
 
 **Diagnóstico: Dentro de lo normal del canal.**
 
@@ -188,7 +188,7 @@ _Las frases se sitúan por estimación (±2 s)._
 |---|---|---|---|
 | se quedaron viendo (YouTube) | 65,9 % | 63 h | 1,02 |
 | segundos por vista (YouTube) | 24,2 s | 63 h | 1,03 |
-| vistas (YouTube) | 1.714  | 48 h | 1,22 |
+| vistas (YouTube) | 1.714  | 48 h | 1,21 |
 | vistas (TikTok) | 277  | 48 h | 0,66 |
 
 **Diagnóstico: Dentro de lo normal del canal.**
@@ -203,7 +203,7 @@ _Las frases se sitúan por estimación (±2 s)._
 | segundos por vista (YouTube) | 24,9 s | 36 h (provisional) | 1,06 |
 | tiempo medio (TikTok) | 6,4 s | 35 h (provisional) | 0,45 |
 | lo ven entero (TikTok) | 1,5 % | 35 h (provisional) | 0,12 |
-| vistas (YouTube) | 3.224  | 48 h | 2,29 |
+| vistas (YouTube) | 3.224  | 48 h | 2,28 |
 | vistas (TikTok) | 58  | 48 h | 0,14 |
 
 **Diagnóstico: Dentro de lo normal del canal.**
@@ -224,7 +224,7 @@ _Las frases se sitúan por estimación (±2 s)._
 | segundos por vista (YouTube) | 26,7 s | 36 h (provisional) | 1,13 |
 | tiempo medio (TikTok) | 14,4 s | 35 h (provisional) | 1,00 |
 | lo ven entero (TikTok) | 8,5 % | 35 h (provisional) | 0,65 |
-| vistas (YouTube) | 2.295  | 48 h | 1,63 |
+| vistas (YouTube) | 2.295  | 48 h | 1,62 |
 | vistas (TikTok) | 232  | 48 h | 0,56 |
 
 **Diagnóstico: Dentro de lo normal del canal.**
@@ -245,7 +245,7 @@ _Las frases se sitúan por estimación (±2 s)._
 | segundos por vista (YouTube) | 23,9 s | 38 h (provisional) | 1,01 |
 | tiempo medio (TikTok) | 12,2 s | 35 h (provisional) | 0,85 |
 | lo ven entero (TikTok) | 5,4 % | 35 h (provisional) | 0,42 |
-| vistas (YouTube) | 1.491  | 48 h | 1,06 |
+| vistas (YouTube) | 1.491  | 48 h | 1,05 |
 | vistas (TikTok) | 242  | 48 h | 0,58 |
 
 **Diagnóstico: Dentro de lo normal del canal.**
@@ -284,7 +284,7 @@ _Las frases se sitúan por estimación (±2 s)._
 |---|---|---|---|
 | se quedaron viendo (YouTube) | 47,7 % | 47 h (provisional) | 0,74 |
 | segundos por vista (YouTube) | 19,8 s | 47 h (provisional) | 0,84 |
-| vistas (YouTube) | 1.405  | 48 h | 1,00 |
+| vistas (YouTube) | 1.405  | 48 h | 0,99 |
 | vistas (TikTok) | 240  | 48 h | 0,57 |
 
 **Diagnóstico: Fallo de primer segundo: gancho bajo y el arranque se sale de la norma.**
@@ -304,7 +304,7 @@ _Las frases se sitúan por estimación (±2 s)._
 |---|---|---|---|
 | se quedaron viendo (YouTube) | 63,5 % | 48 h | 0,98 |
 | segundos por vista (YouTube) | 23,6 s | 48 h | 1,00 |
-| vistas (YouTube) | 2.194  | 48 h | 1,56 |
+| vistas (YouTube) | 2.194  | 48 h | 1,55 |
 | vistas (TikTok) | 275  | 48 h | 0,66 |
 
 **Diagnóstico: Dentro de lo normal del canal.**
@@ -325,7 +325,7 @@ _Las frases se sitúan por estimación (±2 s)._
 | segundos por vista (YouTube) | 29,4 s | 50 h | 1,25 |
 | tiempo medio (TikTok) | 22,4 s | 50 h | 1,56 |
 | lo ven entero (TikTok) | 21,6 % | 50 h | 1,66 |
-| vistas (YouTube) | 6.462  | 48 h | 4,58 |
+| vistas (YouTube) | 6.462  | 48 h | 4,57 |
 | vistas (TikTok) | 285  | 48 h | 0,68 |
 
 **Diagnóstico: Acierto: gancho y retención claramente por encima de lo normal del canal.**
@@ -355,7 +355,7 @@ _Las frases se sitúan por estimación (±2 s)._
 | segundos por vista (YouTube) | 16,8 s | 71 h | 0,71 |
 | tiempo medio (TikTok) | 13,7 s | 26 h (provisional) | 0,95 |
 | lo ven entero (TikTok) | 16,1 % | 26 h (provisional) | 1,24 |
-| vistas (YouTube) | 1.220  | 48 h | 0,87 |
+| vistas (YouTube) | 1.220  | 48 h | 0,86 |
 | vistas (TikTok) | 409  | 48 h | 0,98 |
 
 **Diagnóstico: Fallo de primer segundo: gancho bajo y el arranque se sale de la norma.**
@@ -405,7 +405,7 @@ _Las frases se sitúan por estimación (±2 s)._
 | segundos por vista (YouTube) | 26,5 s | 31 h (provisional) | 1,12 |
 | tiempo medio (TikTok) | 19,8 s | 33 h (provisional) | 1,37 |
 | lo ven entero (TikTok) | 21,7 % | 33 h (provisional) | 1,67 |
-| vistas (YouTube) | 11.122  | 48 h | 7,89 |
+| vistas (YouTube) | 11.122  | 48 h | 7,87 |
 | vistas (TikTok) | 618  | 48 h | 1,48 |
 
 **Diagnóstico: Dentro de lo normal del canal.**

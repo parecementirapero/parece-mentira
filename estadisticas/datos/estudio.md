@@ -1,4 +1,4 @@
-# Estudio de audiencia y rendimiento — 2026-12-13 10:49
+# Estudio de audiencia y rendimiento — 2026-12-14 10:38
 
 Generado por `python3 estadisticas/estudio todo`. Método: `estadisticas/estudio/README.md`. Niveles: **pista** (menos de 5 vídeos por grupo o indistinguible del azar: solo para decidir qué probar), **indicio** (5 o más por grupo, p < 0,10 y mismo sentido en YouTube y TikTok), **regla** (10 o más por grupo, intervalo que no cruza el cero, repetido en dos semanas y p corregido por el número de comparaciones; o un experimento con ficha previa cerrado a favor).
 
@@ -25,80 +25,80 @@ Valor a 48 h; si el vídeo aún no llega, la última lectura con 24 h o más (ma
 
 | Vídeo | Se quedan (YT) | s por vista (YT) | Tiempo medio (TT) | Siguen a 3 s (TT) | Vistas YT | Vistas TT |
 |---|---|---|---|---|---|---|
-| Huellas en la Luna | ~79,4 (1,22) | ~26,5 (1,12) | ~19,8 (1,37) | ~63,0 (1,21) | 11.122 (7,89) | 618 (1,48) |
+| Huellas en la Luna | ~79,4 (1,22) | ~26,5 (1,12) | ~19,8 (1,37) | ~63,0 (1,21) | 11.122 (7,87) | 618 (1,48) |
 | Guerra de 38 minutos | 60,1 (0,93) | 17,7 (0,75) | ~16,5 (1,15) | — | 1.428 (1,01) | 426 (1,02) |
-| Moáis | 52,0 (0,80) | 16,8 (0,71) | ~13,7 (0,95) | ~41,0 (0,79) | 1.220 (0,87) | 409 (0,98) |
-| Luna densa | 80,3 (1,24) | 29,4 (1,25) | 22,4 (1,56) | _60,0 a las 5 h_ | 6.462 (4,58) | 285 (0,68) |
-| Nudillos | 63,5 (0,98) | 23,6 (1,00) | _20,7 a las 4 h_ | — | 2.194 (1,56) | 275 (0,66) |
-| Puertas | ~47,7 (0,74) | ~19,8 (0,84) | _9,2 a las 4 h_ | — | 1.405 (1,00) | 240 (0,57) |
+| Moáis | 52,0 (0,80) | 16,8 (0,71) | ~13,7 (0,95) | ~41,0 (0,79) | 1.220 (0,86) | 409 (0,98) |
+| Luna densa | 80,3 (1,24) | 29,4 (1,25) | 22,4 (1,56) | _60,0 a las 5 h_ | 6.462 (4,57) | 285 (0,68) |
+| Nudillos | 63,5 (0,98) | 23,6 (1,00) | _20,7 a las 4 h_ | — | 2.194 (1,55) | 275 (0,66) |
+| Puertas | ~47,7 (0,74) | ~19,8 (0,84) | _9,2 a las 4 h_ | — | 1.405 (0,99) | 240 (0,57) |
 | Apolo 11 / móvil | ~35,2 (0,54) | ~11,5 (0,49) | — | — | 1.114 (0,79) | 5 (0,01) |
-| Plátano radiactivo | ~64,8 (1,00) | ~23,9 (1,01) | ~12,2 (0,85) | — | 1.491 (1,06) | 242 (0,58) |
-| Saturno flotaría | ~67,4 (1,04) | ~26,7 (1,13) | ~14,4 (1,00) | — | 2.295 (1,63) | 232 (0,56) |
-| Huella de koala | ~71,3 (1,10) | ~24,9 (1,06) | ~6,4 (0,45) | — | 3.224 (2,29) | 58 (0,14) |
+| Plátano radiactivo | ~64,8 (1,00) | ~23,9 (1,01) | ~12,2 (0,85) | — | 1.491 (1,05) | 242 (0,58) |
+| Saturno flotaría | ~67,4 (1,04) | ~26,7 (1,13) | ~14,4 (1,00) | — | 2.295 (1,62) | 232 (0,56) |
+| Huella de koala | ~71,3 (1,10) | ~24,9 (1,06) | ~6,4 (0,45) | — | 3.224 (2,28) | 58 (0,14) |
 | cjSc0D_gOaI | — | — | — | — | _0 a las 10 h_ | — |
-| dOdQj9QyoBI | _56,9 a las 24 h_ | _18,0 a las 24 h_ | — | — | 1.813 (1,29) | 455 (1,09) |
+| dOdQj9QyoBI | _56,9 a las 24 h_ | _18,0 a las 24 h_ | — | — | 1.813 (1,28) | 455 (1,09) |
 | 5pSKNws_e-s | _64,3 a las 14 h_ | _21,6 a las 14 h_ | — | — | 906 (0,64) | 247 (0,59) |
 | rEiiPtGXz84 | _41,7 a las 13 h_ | — | — | — | 10 (0,01) | 244 (0,58) |
 | tp7XFLAIkS0 | _54,6 a las 12 h_ | — | — | — | 15 (0,01) | 218 (0,52) |
-| dMcGHyKbeaA | _60,8 a las 8 h_ | _17,0 a las 8 h_ | — | — | 1.319 (0,94) | 524 (1,26) |
+| dMcGHyKbeaA | _60,8 a las 8 h_ | _17,0 a las 8 h_ | — | — | 1.319 (0,93) | 524 (1,26) |
 | G_xEqU97krk | _65,2 a las 7 h_ | _21,2 a las 7 h_ | — | — | 732 (0,52) | — |
 | _9znalXgInI | — | — | — | — | 1.146 (0,81) | 5 (0,01) |
-| HGERZv5VWiU | 65,9 (1,02) | 24,2 (1,03) | — | — | 1.714 (1,22) | 277 (0,66) |
+| HGERZv5VWiU | 65,9 (1,02) | 24,2 (1,03) | — | — | 1.714 (1,21) | 277 (0,66) |
 | Ve63IT5wgpY | 59,1 (0,91) | 15,0 (0,64) | — | — | 24 (0,02) | 251 (0,60) |
-| QUFe8ovVpJE | 69,7 (1,07) | 29,5 (1,25) | — | — | 3.672 (2,61) | — |
+| QUFe8ovVpJE | 69,7 (1,07) | 29,5 (1,25) | — | — | 3.672 (2,60) | — |
 | 4b3pQCoYOok | ~71,5 (1,10) | ~26,2 (1,11) | — | — | 2.524 (1,79) | 252 (0,60) |
-| ng543OmyPag | ~79,7 (1,23) | — | — | — | 10.119 (7,18) | 256 (0,61) |
+| ng543OmyPag | ~79,7 (1,23) | — | — | — | 10.119 (7,16) | 256 (0,61) |
 | W9NYUO0-CrU | ~45,5 (0,70) | ~14,5 (0,61) | — | — | 822 (0,58) | — |
 | LvYkPN5jc6A | ~58,6 (0,90) | ~22,5 (0,95) | — | — | 448 (0,32) | — |
-| kHT4ncQZNQ4 | _78,5 a las 169 h_ | _28,1 a las 169 h_ | — | — | 5.245 (3,72) | — |
+| kHT4ncQZNQ4 | _78,5 a las 169 h_ | _28,1 a las 169 h_ | — | — | 5.245 (3,71) | — |
 | awYmnuBzhrQ | _64,9 a las 144 h_ | _19,5 a las 144 h_ | — | — | 2.217 (1,57) | 1.066 (2,55) |
 | F4_DBK1lB50 | _65,2 a las 143 h_ | _26,2 a las 143 h_ | — | — | 4.024 (2,85) | — |
-| 60lZvOqwFtw | _72,6 a las 142 h_ | _20,4 a las 142 h_ | — | — | 4.667 (3,31) | — |
-| MfV8ypLlIU0 | _75,8 a las 118 h_ | _26,3 a las 118 h_ | — | — | 5.407 (3,84) | 972 (2,33) |
-| 3NbMXD2ksMI | _60,0 a las 117 h_ | _23,1 a las 117 h_ | — | — | 2.657 (1,89) | 862 (2,06) |
+| 60lZvOqwFtw | _72,6 a las 142 h_ | _20,4 a las 142 h_ | — | — | 4.667 (3,30) | — |
+| MfV8ypLlIU0 | _75,8 a las 118 h_ | _26,3 a las 118 h_ | — | — | 5.407 (3,82) | 972 (2,33) |
+| 3NbMXD2ksMI | _60,0 a las 117 h_ | _23,1 a las 117 h_ | — | — | 2.657 (1,88) | 862 (2,06) |
 | _8lkYb4lUG0 | — | — | — | — | 1.712 (1,21) | 968 (2,32) |
 | NcDWZOO-cEw | _53,5 a las 107 h_ | _19,7 a las 107 h_ | — | — | 1.300 (0,92) | 235 (0,56) |
 | VIZRXKQ8eHQ | _65,5 a las 99 h_ | _19,3 a las 99 h_ | — | — | 1.071 (0,76) | — |
 | cA3b0FdYA8A | — | — | — | — | 109 (0,08) | — |
-| CcqDZeF_IjA | _71,7 a las 97 h_ | _21,3 a las 97 h_ | — | — | 1.915 (1,36) | 11 (0,03) |
+| CcqDZeF_IjA | _71,7 a las 97 h_ | _21,3 a las 97 h_ | — | — | 1.915 (1,35) | 11 (0,03) |
 | pzAwPba_UOc | _66,8 a las 84 h_ | _20,2 a las 84 h_ | — | — | 1.538 (1,09) | — |
 | _DU6gOVopOM | — | — | — | — | 1.414 (1,00) | — |
-| WpmGRnjy2CE | _67,5 a las 73 h_ | _21,0 a las 73 h_ | — | — | 1.618 (1,15) | — |
-| E1QFyVyJ7kU | 72,3 (1,11) | 38,6 (1,64) | — | — | 5.645 (4,00) | — |
+| WpmGRnjy2CE | _67,5 a las 73 h_ | _21,0 a las 73 h_ | — | — | 1.618 (1,14) | — |
+| E1QFyVyJ7kU | 72,3 (1,11) | 38,6 (1,64) | — | — | 5.645 (3,99) | — |
 | 0nGefmtqxcs | 64,9 (1,00) | 21,3 (0,90) | — | — | 1.099 (0,78) | — |
-| 8ISC2-AoXSM | ~67,3 (1,04) | ~28,2 (1,19) | — | — | 5.105 (3,62) | — |
+| 8ISC2-AoXSM | ~67,3 (1,04) | ~28,2 (1,19) | — | — | 5.105 (3,61) | — |
 | mDzJGj7ZF0k | ~58,6 (0,90) | ~19,3 (0,82) | — | — | 1.103 (0,78) | 239 (0,57) |
 | DJWK7PCIAdY | ~52,8 (0,81) | ~15,8 (0,67) | — | — | 1.001 (0,71) | 195 (0,47) |
-| HWHIzTy66Jc | — | — | — | — | 1.251 (0,89) | 180 (0,43) |
+| HWHIzTy66Jc | — | — | — | — | 1.251 (0,88) | 180 (0,43) |
 | olrobKKTa44 | — | — | — | — | 4 (0,00) | — |
 | Twgi7PB591o | — | — | — | — | 1.174 (0,83) | — |
-| aSdDivCV7aE | — | — | — | — | 1.742 (1,24) | — |
-| Tk51LhcT_UE | — | — | — | — | 4.898 (3,47) | — |
+| aSdDivCV7aE | — | — | — | — | 1.742 (1,23) | — |
+| Tk51LhcT_UE | — | — | — | — | 4.898 (3,46) | — |
 | DLdtzPxbGBY | — | — | — | — | 1.139 (0,81) | 854 (2,05) |
 | pIY2c8HEgeA | — | — | — | — | 1.129 (0,80) | 739 (1,77) |
 | FleBcNdPf_I | — | — | — | — | 1.060 (0,75) | 762 (1,83) |
 | mqmFO_wK7HU | — | — | — | — | 5 (0,00) | — |
 | tjbU6gttFOc | — | — | — | — | 1.117 (0,79) | 4.617 (11,06) |
 | bnbY97wZboc | — | — | — | — | 2.062 (1,46) | 1.274 (3,05) |
-| Gemu6Fj6Mmg | — | — | — | — | 1.390 (0,99) | 2.716 (6,51) |
-| X2KvLcC-CW0 | — | — | — | — | 4.516 (3,20) | 2.766 (6,63) |
+| Gemu6Fj6Mmg | — | — | — | — | 1.390 (0,98) | 2.716 (6,51) |
+| X2KvLcC-CW0 | — | — | — | — | 4.516 (3,19) | 2.766 (6,63) |
 | 9buzGBkAzlA | — | — | — | — | 2.159 (1,53) | 2.279 (5,46) |
 | aaFvxziCamc | — | — | — | — | 1.386 (0,98) | 2.917 (6,99) |
 | Biqw_-JFlUU | — | — | — | — | 1.105 (0,78) | 730 (1,75) |
-| GK-7-Y7xv20 | — | — | — | — | 25.603 (18,16) | 2.758 (6,61) |
-| mw4CbUlYJSU | — | — | — | — | 5.264 (3,73) | 2.480 (5,94) |
+| GK-7-Y7xv20 | — | — | — | — | 25.603 (18,11) | 2.758 (6,61) |
+| mw4CbUlYJSU | — | — | — | — | 5.264 (3,72) | 2.480 (5,94) |
 | Hg4UnU3XHqw | — | — | — | — | 1.579 (1,12) | 1.607 (3,85) |
-| elPWIuYfE4o | — | — | — | — | 1.276 (0,91) | 1.715 (4,11) |
+| elPWIuYfE4o | — | — | — | — | 1.276 (0,90) | 1.715 (4,11) |
 | QSqn7IgnkH4 | — | — | — | — | 1.284 (0,91) | 2.032 (4,87) |
-| hHQ3QmTn7bQ | — | — | — | — | 4.131 (2,93) | — |
+| hHQ3QmTn7bQ | — | — | — | — | 4.131 (2,92) | — |
 | Y14sj_hIMNg | — | — | — | — | 1.414 (1,00) | — |
 | DIqX7Nbbu5A | — | — | — | — | 1.144 (0,81) | 1.853 (4,44) |
 | V2DYCwIkUco | — | — | — | — | 1.480 (1,05) | 645 (1,54) |
-| VtFMNpfwlh4 | — | — | — | — | 1.164 (0,83) | 2.261 (5,42) |
+| VtFMNpfwlh4 | — | — | — | — | 1.164 (0,82) | 2.261 (5,42) |
 | 16XQfYKBgEU | — | — | — | — | 1.048 (0,74) | 1.723 (4,13) |
 | vcDxoD3nRkw | — | — | — | — | _5 a las 17 h_ | — |
-| otElbb6-r08 | — | — | — | — | ~1.080 (0,77) | — |
-| c1YIeFp76vo | — | — | — | — | ~1.360 (0,96) | — |
+| otElbb6-r08 | — | — | — | — | 1.129 (0,80) | — |
+| c1YIeFp76vo | — | — | — | — | 1.579 (1,12) | — |
 | 7709510485921582358 | — | — | — | — | — | 272 (0,65) |
 | 7709974444936006934 | — | — | — | — | — | 280 (0,67) |
 | 7710939317861944598 | — | — | — | — | — | 245 (0,59) |
@@ -116,9 +116,9 @@ Valor a 48 h; si el vídeo aún no llega, la última lectura con 24 h o más (ma
 | 7714029813891190038 | — | — | — | — | — | 1.317 (3,15) |
 | 7717349971024006422 | — | — | — | — | — | 2.214 (5,30) |
 | 7717350393025531138 | — | — | — | — | — | 2.211 (5,30) |
-| 7718057882754845974 | — | — | — | — | — | ~563 (1,35) |
-| 7718058181905108246 | — | — | — | — | — | ~677 (1,62) |
-| 7718058468682468630 | — | — | — | — | — | ~819 (1,96) |
+| 7718057882754845974 | — | — | — | — | — | 565 (1,35) |
+| 7718058181905108246 | — | — | — | — | — | 680 (1,63) |
+| 7718058468682468630 | — | — | — | — | — | 934 (2,24) |
 
 _En cursiva: lecturas con menos de 24 h. No entran en ningún cálculo._
 
@@ -194,30 +194,30 @@ _Una correlación no dice qué causa qué. Sin experimento, nunca pasa de «indi
 
 ## 5. Quién nos ve (YouTube, canal)
 
-Desde 2026-11-15. Solo usuarios con sesión iniciada; edad y género los estima YouTube.
+Desde 2026-11-16. Solo usuarios con sesión iniciada; edad y género los estima YouTube.
 
 | Edad | % | Mujeres | Hombres |
 |---|---|---|---|
 | 13–17 | 7,0 | 1,8 | 5,2 |
 | 18–24 | 13,2 | 2,9 | 10,3 |
-| 25–34 | 33,9 | 11,3 | 22,6 |
-| 35–44 | 25,4 | 11,6 | 13,8 |
-| 45–54 | 13,2 | 5,4 | 7,8 |
+| 25–34 | 33,9 | 11,4 | 22,5 |
+| 35–44 | 25,3 | 11,6 | 13,7 |
+| 45–54 | 13,3 | 5,5 | 7,8 |
 | 55–64 | 4,2 | 1,5 | 2,7 |
 | 65+ | 3,0 | 1,3 | 1,7 |
 
-- Hombres 64,1 % · mujeres 35,8 %.
-- España 21,3 % · Latinoamérica 76,2 % de las 169.923 vistas con país.
-- Por país (% de vistas · segundos por vista): México 29,7 % · 27,2 s · España 21,3 % · 21,0 s · Argentina 12,4 % · 26,4 s · Colombia 9,1 % · 27,4 s · Perú 8,4 % · 27,2 s · Chile 6,2 % · 27,0 s · Venezuela 4,7 % · 32,9 s · Ecuador 3,1 % · 25,3 s.
+- Hombres 63,9 % · mujeres 36,0 %.
+- España 21,3 % · Latinoamérica 76,2 % de las 168.123 vistas con país.
+- Por país (% de vistas · segundos por vista): México 29,6 % · 27,4 s · España 21,3 % · 21,0 s · Argentina 12,4 % · 26,4 s · Colombia 9,2 % · 27,5 s · Perú 8,4 % · 27,1 s · Chile 6,3 % · 26,8 s · Venezuela 4,7 % · 32,9 s · Ecuador 3,1 % · 25,5 s.
 
 **Público objetivo (propuesta de Claude, sin confirmar por Nico y Jorge)**: edades 18–24, 25–34; países España, México, Argentina, Colombia.
-- Hoy el **47,1 %** de la audiencia está en esas edades y el **72,6 %** de las vistas viene de esos países.
+- Hoy el **47,1 %** de la audiencia está en esas edades y el **72,5 %** de las vistas viene de esos países.
 
 ### Público por tema
 
 | Tema | Vídeos | Vistas | 18–34 | 35+ | Hombres |
 |---|---|---|---|---|---|
-| Espacio | 12 | 59.859 | 55,4 % | 41,1 % | 71,4 % |
+| Espacio | 12 | 60.018 | 55,4 % | 41,1 % | 71,4 % |
 | Ciencia | 17 | 36.193 | 50,5 % | 44,9 % | 56,0 % |
 | Histórico | 10 | 23.515 | 56,0 % | 38,1 % | 84,2 % |
 | Cotidiano | 8 | 17.349 | 45,8 % | 43,2 % | 51,9 % |
