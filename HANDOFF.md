@@ -4,6 +4,21 @@ Lo más reciente arriba. Cada entrada: fecha, quién, rama, commit, qué se hizo
 
 ---
 
+## 2026-12-17 19:55 — Agente 20:00 (Jorge) — rama `main` — lote 2026-12-05-tarde (banco) en revisión
+**Qué pasó**: la tarea de las 20:00 del 16-12 se disparó el 17-12 a las 19:28. No se hizo un lote nuevo (2026-12-16-tarde): se terminó el siguiente del banco porque ese mismo día Jorge prefirió gastar la voz en el banco y pidió tenerlo para el 18-12. Queda en TASKS para que Nico/Jorge decidan cómo siguen las tardes.
+**Hecho**:
+- Reserva (c214617). Mac de Jorge OK. ElevenLabs: 29.239 → voz 02 y 03 por la API (`voz.py --sin-contexto`, ≈1.720) → quedan ≈27.500.
+- Montaje con la voz real (`gen_01..03.py`), hojas miradas, render, `motor.calidad` sin ❌ (84, 90, 77), ffprobe correcto.
+- Arreglos: «ESE TRAGO» antes (01), «DA IGUAL QUIÉN» → «CUALQUIERA» (02) por tiempo de lectura; empujón de cámara del plano 0 más fuerte en 01 y 03.
+- Portadas elegidas por el agente (8 candidatas por vídeo); `metadatos.json` con portada, versión, SHA, duración y descripciones de YouTube cortas (regla del 17-12).
+- MP4, portadas, SRT y manifiestos en `Documents/Parece Mentira/lotes/2026-12-05-tarde/` (Mac de Jorge); vídeos y portadas en el chat https://claude.ai/code/session_019BG1dKdainJ9fdjRty6s15. Correo de aviso id 1a2855053a0fc13d.
+
+**No hecho**: lote nuevo, tendencias, datos de Studio (§1.8), comentarios (§8b), fichas de variables.
+**Pruebas**: `motor.calidad --mp4` ×3, ffprobe ×3. No se tocó `motor/`.
+**Siguiente paso**: «ok» en el chat → YouTube por API (separados 1 h) y TikTok por el navegador.
+
+---
+
 ## 2026-12-17 19:15 — Jorge (con el agente) — rama `main` — lote 2026-12-04-tarde publicado
 **Hecho**: «sí, con una hora de diferencia» de Jorge → YouTube por API (01 público 19:06; 02 y 03 programados 20:06 y 21:06; portadas reenviadas con `--solo-portada`) y TikTok por el navegador integrado (01 publicado, 02 y 03 programados 20:05 y 21:05; texto de `metadatos.json` y portada subida, Jorge elegía los archivos). Nueva regla de Jorge: **descripciones cortas, sin explicar el vídeo** (DECISIONS y AGENTE §3). MP4 copiados a `PARA PUBLICAR/2026-12-04-tarde/`. Etiquetas en `estadisticas/etiquetas.json`.
 **Truco TikTok**: escribir los hashtags de uno en uno y pulsar la sugerencia (o los botones de «History»); si se teclean seguidos, TikTok se come algunos.

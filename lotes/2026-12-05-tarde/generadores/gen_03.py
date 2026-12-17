@@ -44,7 +44,7 @@ def muro(d, x=540, y=1000, ancho=1200, keys=None, fases=None, z=0.4):
 @v.plano(0, "gancho: una grieta recorre un muro romano y enseguida se rellena de blanco ella sola")
 def _(d):
     return P(PIEDRA, muro(d, 540, 1000, 1250, keys=[{"t": 0, "escala": 1.06}, {"t": d, "escala": 1.0, "ease": "suave"}], fases=(0.0, 0.25, 0.5, max(0.9, d * 0.6))),
-             cam(1.1, 1.0, (540, 1000), temblor=3), vineta=0.4, sfx=[(0.0, "golpe", -12), (0.3, "zap", -18), (max(0.9, d * 0.6), "brillo", -16)])
+             cam(1.3, 1.0, (540, 1000), temblor=5), vineta=0.4, sfx=[(0.0, "golpe", -12), (0.3, "zap", -18), (max(0.9, d * 0.6), "brillo", -16)])
 
 
 @v.plano(4, "su hormigón se curaba solo: la grieta blanca brilla, cerrada")

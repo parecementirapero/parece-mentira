@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-_Última actualización: 2026-12-17 19:15 — Jorge (con el agente) (lote 2026-12-04-tarde publicado)_
+_Última actualización: 2026-12-17 19:55 — Agente 20:00 (Jorge) (lote 2026-12-05-tarde en revisión)_
 
 ## Resumen
 Arranque de cero con cuentas compartidas. Nada publicado ahora mismo. Infraestructura casi lista; falta la voz y el montaje automático.
@@ -13,7 +13,7 @@ Arranque de cero con cuentas compartidas. Nada publicado ahora mismo. Infraestru
 | GitHub (`parecementirapero/parece-mentira`) | ✅ conectado |
 | YouTube / Instagram / TikTok / ElevenLabs — ordenador de Jorge | ✅ sesión iniciada en el navegador integrado |
 | YouTube / Instagram / TikTok / ElevenLabs — ordenador de Nico | ✅ sesión iniciada en el navegador integrado (2026-11-15) |
-| ElevenLabs | ✅ renovado el 15-12: 30.829 caracteres (≈28.400 tras el lote 2026-12-04-tarde, 17-12) voz «Archivo Oculto — Narración (clon)» (`op8soO9fvP07F3mjbJuB`, `eleven_v4`, 0.5/0.75), clave API en el Mac de Jorge («Parece Mentira») y en el de Nico («Parece Mentira - Nico»), prueba OK en los dos |
+| ElevenLabs | ✅ renovado el 15-12: 30.829 caracteres (≈27.500 tras el lote 2026-12-05-tarde, 17-12) voz «Archivo Oculto — Narración (clon)» (`op8soO9fvP07F3mjbJuB`, `eleven_v4`, 0.5/0.75), clave API en el Mac de Jorge («Parece Mentira») y en el de Nico («Parece Mentira - Nico»), prueba OK en los dos |
 | Carpeta local de trabajo | ✅ Nico: `/Users/nico/Documents/Parece Mentira` (referencias en `Documents/Codex/Parece Mentira/referencias`) · ✅ Jorge: `/Users/jorgegomez/Documents/Parece Mentira` |
 | Web de estadísticas (`estadisticas/`) — YouTube, TikTok e Instagram | 🟢 YouTube y TikTok conectados: se actualiza solo cada mañana (GitHub Actions) y la página «Parece Mentira · Estadísticas» de Claude se republica a las 9:14. Navegación suave y audiencia de YouTube (edad, países, dispositivos, fuentes) con gráficas. Conclusiones automáticas diarias (`estadisticas/datos/aprendizajes.md`) que el agente de lotes usa para decidir. 🟡 Falta Instagram |
 | Estudio de audiencia y rendimiento (`estadisticas/estudio/`) | 🟢 en marcha desde 2026-11-17: cada mañana, tras las estadísticas, se generan `estadisticas/datos/estudio.md` (qué se sabe y con qué nivel: pista / indicio / regla), `autopsias.md` y `mediciones.json` (24 h, 48 h, 7 d, 28 d); los lunes, informe semanal. 10 vídeos con ficha (todas retrospectivas). 🟡 Hoy solo 3 vídeos tienen lectura con 24 h o más: **nada pasa de «pista»**. 🟡 Audiencia por vídeo y comentarios: código listo, sin probar contra la API real. Pendiente de Nico y Jorge: público objetivo, primer experimento, confirmar la ficha en AGENTE |
@@ -25,6 +25,7 @@ Arranque de cero con cuentas compartidas. Nada publicado ahora mismo. Infraestru
 | Tarea programada 20:00 (Mac de Jorge) | ✅ creada; primera ejecución 2026-11-15 a las 19:52 |
 
 ## Contenido
+- En revisión: lote **2026-12-05-tarde** v1 del banco (el agua de tu vaso es más vieja que el Sol, el cuervo que recuerda tu cara, el hormigón romano que se cura solo; 53–58 s; experimento: gancho de historia en el 03). Lo terminó la tarea de las 20:00 del 16-12 (disparada el 17-12 a las 19:28) en vez de un lote nuevo. Vídeos en el chat https://claude.ai/code/session_019BG1dKdainJ9fdjRty6s15 y en el Mac de Jorge. ElevenLabs: quedan ≈27.500 caracteres.
 - **Nombres de las cuentas** (2026-12-17 19:20, pedido de Jorge: «como estaba hace unos días»): TikTok vuelve a llamarse «Parece Mentira» (TikTok dijo «Profile has been updated»; el usuario sigue @parecementiramedia porque no se puede cambiar hasta el 8-1-2027; antes era @parece.mentira85). YouTube: el nombre sigue «Parece Mentira»; el identificador sigue @ladudatonta porque @parecementirapero ya no está disponible (YouTube ofrece @parecementirapero-e3w; no se ha cambiado).
 - **Publicado** (17-12, YouTube 19:06/20:06/21:06 y TikTok 19:10/20:05/21:05; «sí» de Jorge): lote **2026-12-04-tarde** v1 (el T. rex más cerca de ti que del estegosaurio, una nube pesa como cien elefantes, el robo de la Gioconda; 48–52 s), primeros vídeos del banco con voz. Vídeos en el chat https://claude.ai/code/session_019BG1dHmTgEzQTPHQr3DMJK y en el Mac de Jorge. ElevenLabs: 30.829 el 15-12, ≈28.400 tras este lote.
 - Pendiente de voz: lote **2026-12-13-tarde** (Encélado escupe agua, la estrella de mar sin cerebro ni sangre, Tunguska sin cráter; experimento: gancho de reto en el 03). Guiones, locuciones y metadatos en `lotes/2026-12-13-tarde/`; sin arte ni render. Se retoma con «sigue» en https://claude.ai/code/session_019BG1dL1KvEdpfqvrCNG53z cuando haya créditos (quedan 829 el 13-12; el lote necesita ≈2.380).

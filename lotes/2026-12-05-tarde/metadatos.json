@@ -1,11 +1,11 @@
 {
  "01": {
   "archivo": "01-agua-mas-vieja-que-el-sol_v1.mp4",
-  "estado": "pendiente de voz",
+  "estado": "en revisión",
   "titulo": "El agua de tu vaso es MÁS VIEJA que el Sol 💧☀️",
   "youtube": {
    "titulo": "El agua de tu vaso es MÁS VIEJA que el Sol 💧☀️ #Shorts",
-   "descripcion": "Parte del agua que bebes ya existía antes que el Sol. Un estudio de 2014 calculó que entre el treinta y el cincuenta por ciento del agua de los océanos viene de la nube helada donde nació el Sistema Solar: el disco donde se formaron los planetas no podía fabricar tanta agua pesada.\n\n#Shorts #agua #espacio #sol #ciencia #parecementira #curiosidades #sabiasque",
+   "descripcion": "¿Cuántos años tiene tu agua? 💧\n\n#Shorts #agua #espacio #sol #ciencia #parecementira #curiosidades #sabiasque",
    "publico": true,
    "para_ninos": false
   },
@@ -33,17 +33,30 @@
    "estructura": "reconstrucción",
    "experimento": "no",
    "alcance": "universal",
-   "tendencia": "no"
+   "tendencia": "no",
+   "portada": "arriba"
   },
-  "locucion": "Esta agua no es nueva. Es más antigua que el Sol. Al menos, parte del agua de tu vaso. Y el Sol tiene unos cuatro mil seiscientos millones de años. ¿Cómo se sabe? Hay agua normal y agua pesada, con un hidrógeno que pesa el doble: el deuterio. En dos mil catorce, un equipo de la Universidad de Michigan hizo una simulación. Recreó el disco de gas y polvo donde nacieron el Sol y los planetas. Y ese disco no podía fabricar tanta agua pesada como tienen hoy los océanos. ¿Entonces de dónde salió? De antes. De la nube helada donde se formó el Sol, donde el frío extremo y los rayos cósmicos sí la fabrican. Según sus cálculos, entre el treinta y el cincuenta por ciento del agua de los océanos viene de ahí. Así que puede que ese trago ya existiera antes que el Sol. ¿Te lo imaginabas?"
+  "locucion": "Esta agua no es nueva. Es más antigua que el Sol. Al menos, parte del agua de tu vaso. Y el Sol tiene unos cuatro mil seiscientos millones de años. ¿Cómo se sabe? Hay agua normal y agua pesada, con un hidrógeno que pesa el doble: el deuterio. En dos mil catorce, un equipo de la Universidad de Michigan hizo una simulación. Recreó el disco de gas y polvo donde nacieron el Sol y los planetas. Y ese disco no podía fabricar tanta agua pesada como tienen hoy los océanos. ¿Entonces de dónde salió? De antes. De la nube helada donde se formó el Sol, donde el frío extremo y los rayos cósmicos sí la fabrican. Según sus cálculos, entre el treinta y el cincuenta por ciento del agua de los océanos viene de ahí. Así que puede que ese trago ya existiera antes que el Sol. ¿Te lo imaginabas?",
+  "version": "v1",
+  "sha256_mp4": "027d664191c774ae918414ccb88bac3210d9f10dface58b9a4120d042e2112c1",
+  "duracion_s": 52.6,
+  "portada": {
+   "texto": "MÁS VIEJA QUE EL SOL",
+   "clave": "SOL",
+   "t": 37.25,
+   "diseno": "arriba",
+   "archivo": "01-portadas/portada.jpg",
+   "motivo": "Sol grande y reconocible sobre la nube helada; texto limpio arriba sin tapar al sujeto; contraste fuerte",
+   "estado": "elegida (agente, 17-12)"
+  }
  },
  "02": {
   "archivo": "02-cuervos-recuerdan-caras_v1.mp4",
-  "estado": "pendiente de voz",
+  "estado": "en revisión",
   "titulo": "Este cuervo RECUERDA tu cara 🐦‍⬛ (y te guarda rencor)",
   "youtube": {
    "titulo": "Este cuervo RECUERDA tu cara 🐦‍⬛ (y te guarda rencor) #Shorts",
-   "descripcion": "En 2006, en Seattle, unos investigadores atraparon cuervos con una máscara de cavernícola. Años después, los cuervos seguían persiguiendo a graznidos a quien la llevara, y hasta cuervos que nunca fueron atrapados aprendieron a hacerlo.\n\n#Shorts #cuervos #animales #ciencia #parecementira #curiosidades #sabiasque",
+   "descripcion": "Nunca enfades a un cuervo 🐦‍⬛\n\n#Shorts #cuervos #animales #ciencia #parecementira #curiosidades #sabiasque",
    "publico": true,
    "para_ninos": false
   },
@@ -67,17 +80,30 @@
    "estructura": "experimento",
    "experimento": "no",
    "alcance": "universal",
-   "tendencia": "no"
+   "tendencia": "no",
+   "portada": "abajo"
   },
-  "locucion": "Este cuervo te recuerda. Y puede guardarte rencor durante años. En dos mil seis, en la Universidad de Washington, en Seattle, el biólogo John Marzluff hizo una prueba. Unos investigadores se pusieron una máscara de cavernícola y atraparon cuervos para ponerles una anilla en la pata. Luego los soltaron sin hacerles daño. ¿Qué pasó? Cada vez que alguien paseaba con esa máscara, los cuervos lo perseguían a graznidos. Con otra máscara, nada. Daba igual quién la llevara o cómo fuera vestido. ¿Y lo más raro? Cuervos que nunca habían sido atrapados, y hasta crías nacidas después, también empezaron a gritarle. Lo aprendieron unos de otros. Casi siete años después seguían haciéndolo, y los que se unían a la bronca eran el doble. Con la máscara del revés, giraban la cabeza para reconocerla. Así que cuidado con los cuervos de tu barrio. ¿Alguna vez te ha seguido uno?"
+  "locucion": "Este cuervo te recuerda. Y puede guardarte rencor durante años. En dos mil seis, en la Universidad de Washington, en Seattle, el biólogo John Marzluff hizo una prueba. Unos investigadores se pusieron una máscara de cavernícola y atraparon cuervos para ponerles una anilla en la pata. Luego los soltaron sin hacerles daño. ¿Qué pasó? Cada vez que alguien paseaba con esa máscara, los cuervos lo perseguían a graznidos. Con otra máscara, nada. Daba igual quién la llevara o cómo fuera vestido. ¿Y lo más raro? Cuervos que nunca habían sido atrapados, y hasta crías nacidas después, también empezaron a gritarle. Lo aprendieron unos de otros. Casi siete años después seguían haciéndolo, y los que se unían a la bronca eran el doble. Con la máscara del revés, giraban la cabeza para reconocerla. Así que cuidado con los cuervos de tu barrio. ¿Alguna vez te ha seguido uno?",
+  "version": "v1",
+  "sha256_mp4": "bec255dcdcd240ed6c8f9e1e96aa57bd3399610b1c7211fac42ed8bbdbe36f13",
+  "duracion_s": 57.7,
+  "portada": {
+   "texto": "ESTE CUERVO TE RECUERDA",
+   "clave": "RECUERDA",
+   "t": 37.25,
+   "diseno": "abajo",
+   "archivo": "02-portadas/portada.jpg",
+   "motivo": "Los cuervos más grandes del vídeo, con el pico abierto; el texto va abajo y no los tapa",
+   "estado": "elegida (agente, 17-12)"
+  }
  },
  "03": {
   "archivo": "03-hormigon-romano-se-cura_v1.mp4",
-  "estado": "pendiente de voz",
+  "estado": "en revisión",
   "titulo": "El hormigón romano se CURA solo 🏛️",
   "youtube": {
    "titulo": "El hormigón romano se CURA solo 🏛️ #Shorts",
-   "descripcion": "El Panteón lleva casi dos mil años en pie. El secreto: piedrecitas de cal viva dentro del hormigón. Cuando sale una grieta, entra el agua, reacciona con la cal y forma un mineral que la tapa. En el laboratorio, las grietas se cerraron en dos semanas.\n\n#Shorts #roma #historia #panteon #ciencia #parecementira #curiosidades #sabiasque",
+   "descripcion": "Roma sabía algo que olvidamos 🏛️\n\n#Shorts #roma #historia #panteon #ciencia #parecementira #curiosidades #sabiasque",
    "publico": true,
    "para_ninos": false
   },
@@ -105,8 +131,21 @@
    "estructura": "misterio por pistas",
    "experimento": "gancho de historia",
    "alcance": "universal",
-   "tendencia": "no"
+   "tendencia": "no",
+   "portada": "centro"
   },
-  "locucion": "Roma escondía un truco. Su hormigón se curaba solo. El Panteón lleva en pie casi dos mil años, con la cúpula de hormigón sin armar más grande del mundo. Y algunos acueductos todavía llevan agua a Roma. ¿Por qué duran tanto? En ese hormigón hay unas piedrecitas blancas, de cal, de unos milímetros. Durante siglos se pensó que eran un fallo: mezcla mal hecha. Pero en dos mil veintitrés, un equipo del Instituto Tecnológico de Massachusetts descubrió que eran a propósito. Los romanos mezclaban cal viva, que se calienta muchísimo al tocar el agua. Esas piedrecitas quedaban dentro como una reserva. ¿Y cuando sale una grieta? Entra el agua, llega a la cal y se forma un mineral que la tapa. Lo probaron: rompieron muestras, hicieron pasar agua y en dos semanas las grietas se habían cerrado. Las que no tenían cal viva, nunca. ¿Construirías tu casa así?"
+  "locucion": "Roma escondía un truco. Su hormigón se curaba solo. El Panteón lleva en pie casi dos mil años, con la cúpula de hormigón sin armar más grande del mundo. Y algunos acueductos todavía llevan agua a Roma. ¿Por qué duran tanto? En ese hormigón hay unas piedrecitas blancas, de cal, de unos milímetros. Durante siglos se pensó que eran un fallo: mezcla mal hecha. Pero en dos mil veintitrés, un equipo del Instituto Tecnológico de Massachusetts descubrió que eran a propósito. Los romanos mezclaban cal viva, que se calienta muchísimo al tocar el agua. Esas piedrecitas quedaban dentro como una reserva. ¿Y cuando sale una grieta? Entra el agua, llega a la cal y se forma un mineral que la tapa. Lo probaron: rompieron muestras, hicieron pasar agua y en dos semanas las grietas se habían cerrado. Las que no tenían cal viva, nunca. ¿Construirías tu casa así?",
+  "version": "v1",
+  "sha256_mp4": "0bc1d51d17531ea4c4bc5ac3d373d37af5ca8a23a5315506216a9dadb2b38035",
+  "duracion_s": 56.3,
+  "portada": {
+   "texto": "¿GRIETAS? SE CIERRAN",
+   "clave": "CIERRAN",
+   "t": 3.25,
+   "diseno": "centro",
+   "archivo": "03-portadas/portada.jpg",
+   "motivo": "La grieta blanca ya cerrada es la imagen del gancho; el texto pregunta y el rótulo verde responde",
+   "estado": "elegida (agente, 17-12)"
+  }
  }
 }

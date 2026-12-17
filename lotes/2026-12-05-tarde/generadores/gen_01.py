@@ -59,7 +59,7 @@ def llenando(d, x=540, y=1150, ancho=640, z=0.5, keys=None, fps=12):
 @v.plano(0, "gancho: un chorro cae y llena un vaso enorme que salpica hacia la cámara")
 def _(d):
     return P(COC, coc(*llenando(d, 540, 1180, 700, keys=arranque(540, 1180, d, "abajo", 260, 30))),
-             cam(1.1, 1.0, (540, 1050)), vineta=0.35, sfx=[(0.0, "agua", -12), (0.3, "burbuja", -20)])
+             cam(1.3, 1.0, (540, 1050)), vineta=0.35, sfx=[(0.0, "agua", -12), (0.3, "burbuja", -20)])
 
 
 @v.plano(5, "es más antigua que el Sol: detrás del vaso sale un Sol enorme")
@@ -266,7 +266,7 @@ def _(d):
 @v.plano(135, "así que puede que ese trago: un chico bebe un vaso de agua en la cocina")
 def _(d):
     return P(COC, coc(PZ("bebe_vaso", 520, SC, 1000, z=0.5, keys=[{"t": 0, "escala": 1.0}, {"t": d, "escala": 1.03}])),
-             cam(1.0, 1.06, (560, 1000)), "corte", hud=[cap(0.3, d - 0.05, "ESE TRAGO", "#141414", "#ffd23fe6", 110, y=600)], sfx=[(0.2, "burbuja", -18), (0.6, "burbuja", -20)])
+             cam(1.0, 1.06, (560, 1000)), "corte", hud=[cap(0.05, d - 0.05, "ESE TRAGO", "#141414", "#ffd23fe6", 110, y=600)], sfx=[(0.2, "burbuja", -18), (0.6, "burbuja", -20)])
 
 
 @v.plano(141, "ya existiera antes que el Sol: el vaso delante y el Sol que nace detrás, después")

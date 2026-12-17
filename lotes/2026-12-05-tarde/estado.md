@@ -2,7 +2,21 @@
 
 _Agente 20:00 (Jorge). Correo de aviso id 1a24b72d3183e151. La tarea de las 20:00 del 05-12 se disparó el 06-12 a las 13:59 (≈18 h tarde); se nombra con la fecha programada, como los lotes 12-01, 12-02 y 12-04. Chat: https://claude.ai/code/session_019BG1dGcjnNYZwTaJfR7WDA_
 
-## Estado: **listo para voz** (arte y generadores hechos; hojas con tiempos provisionales revisadas)
+## Estado: **en revisión** (v1 con voz, 17-12 — Agente 20:00 (Jorge))
+
+Chat de revisión: https://claude.ai/code/session_019BG1dKdainJ9fdjRty6s15 · correo de aviso id 1a2855053a0fc13d. La tarea de las 20:00 del 16-12 se disparó el 17-12 a las 19:28 y, en vez de un lote nuevo, terminó este del banco (Jorge prefirió gastar la voz en el banco y pidió tenerlo para el 18-12).
+
+| # | Archivo (Mac de Jorge) | Duración | SHA-256 | `motor.calidad` | Portada |
+|---|---|---|---|---|---|
+| 01 | `01-agua-mas-vieja-que-el-sol_v1.mp4` | 52,6 s | 027d664191c7… | 84, sin ❌ | «MÁS VIEJA QUE EL SOL» · arriba · 37,25 s |
+| 02 | `02-cuervos-recuerdan-caras_v1.mp4` | 57,7 s | bec255dcdcd2… | 90, sin ❌ | «ESTE CUERVO TE RECUERDA» · abajo · 37,25 s |
+| 03 | `03-hormigon-romano-se-cura_v1.mp4` | 56,3 s | 0bc1d51d1753… | 77, sin ❌ | «¿GRIETAS? SE CIERRAN» · centro · 3,25 s |
+
+Voz: 01 del 17-12 (chat de Jorge), 02 y 03 en este turno por la API desde el Mac (`voz.py --sin-contexto`). ElevenLabs: 29.239 antes → ≈27.500 después. ffprobe: 1080×1920, 30 fps, H.264 yuv420p, AAC 48 kHz estéreo.
+Cambios con la voz real: «ESE TRAGO» (01) entra antes y «DA IGUAL QUIÉN» (02) pasa a «CUALQUIERA» para que se lean; empujón de cámara del plano 0 más fuerte en 01 y 03 (el 03 ya no da ⚠ de primer segundo; el 01 sigue en 3,5).
+⚠ justificados: pocos fondos (la historia pasa en pocos sitios), algunos planos seguidos parecidos y encuadres repetidos (estaban ya en la versión provisional) y el primer segundo del 01. Descripciones de YouTube acortadas a una línea (DECISIONS 17-12). Sin fichas de variables (como en el lote 2026-12-04-tarde).
+
+_Antes:_ listo para voz (arte y generadores hechos; hojas con tiempos provisionales revisadas)
 
 ElevenLabs (API, 06-12 14:00, plan starter): 39.171 de 40.000 usados → **quedan 829 caracteres** (igual que el 05-12); el lote necesita ≈2.500 (01: 784, 02: 868, 03: 853). Sin voz alternativa (AGENTE §4): no se genera nada ni se gasta el resto. Los créditos se renuevan el 15-12 (o antes si Nico/Jorge amplían el plan).
 
@@ -16,7 +30,8 @@ ElevenLabs (API, 06-12 14:00, plan starter): 39.171 de 40.000 usados → **queda
 - [x] Arte: `generadores/ilus_1205t.py` (reutiliza todo lo anterior vía `ilus_1203t.generar` y añade solo las piezas nuevas; estilo del vídeo largo) y `comun_1205t.py` (copia de `comun_1203t` con `SUELO` de los fondos nuevos).
 - [x] `generadores/gen_01..03.py` (método denso) + `NN-guion.txt` (copia exacta de `locuciones/NN.txt`) + `bloques.json` (las 3 locuciones, para `voz.py`).
 - [x] Hojas con tiempos provisionales (2,85 palabras/s) miradas y corregidas: `hojas/NN-hoja-provisional.jpg`. `motor.calidad` sin ❌ (`calidad-NN-provisional.md`).
-- [ ] Voz (créditos: se renuevan el 15-12) → gen con la voz → hoja otra vez → render → `motor.calidad --mp4` → portadas → fichas → chat → correo de revisión.
+- [x] Voz → gen con la voz → hoja → render → `motor.calidad --mp4` → portadas → chat → correo de revisión (17-12). Fichas: sin hacer.
+- [ ] «ok» en el chat → publicar (YouTube API separados 1 h, TikTok navegador).
 - [ ] Datos de Studio (§1.8) y comentarios (§8b): sin hacer en este turno.
 
 ## Avisos de `motor.guion` (justificados)

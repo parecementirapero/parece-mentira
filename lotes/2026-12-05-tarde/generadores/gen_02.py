@@ -155,7 +155,7 @@ def _(d):
 def _(d):
     return P(GRIS, campus(PZ("paseo_cav_1", 230, SG, 620, z=0.5, keys=aparece(0.05, 0.35)), PZ("paseo_cav_3", 540, SG + 8, 640, z=0.51, keys=aparece(0.3, 0.35)),
                           PZ("paseo_cav_4", 850, SG, 620, z=0.5, keys=aparece(0.55, 0.35))),
-             cam(1.0, 1.04, (540, 1150)), "corte", hud=[cap(0.3, d - 0.05, "DA IGUAL QUIÉN", "#141414", "#ffd23fe6", 100, y=600)], sfx=[(0.05, "pop", -18), (0.3, "pop", -18), (0.55, "pop", -18)])
+             cam(1.0, 1.04, (540, 1150)), "corte", hud=[cap(0.05, d - 0.05, "CUALQUIERA", "#141414", "#ffd23fe6", 100, y=600)], sfx=[(0.05, "pop", -18), (0.3, "pop", -18), (0.55, "pop", -18)])
 
 
 @v.plano(78, "o cómo fuera vestido: se marcan las ropas distintas y un cuervo grazna a los tres")
