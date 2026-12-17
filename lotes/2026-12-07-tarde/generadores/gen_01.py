@@ -60,7 +60,7 @@ def _(d):
 def _(d):
     return P(NIEVE, alpes(PZ("everest", 540, SN + 30, 760, z=0.45, pie=10, keys=[{"t": 0, "escala": 1.05}, {"t": d, "escala": 1.0}]),
                           OB("banderin", 575, 760, 110, z=0.5, keys=[{"t": 0, "rot": -4}, {"t": d, "rot": 4}])) + tacha(540, 1050, min(0.35, d * 0.4), 180),
-             cam(1.0, 1.05, (540, 1050)), "corte", hud=[cap(0.1, d - 0.05, "NO GANA", "#ffffff", "#ff3d3de6", 120, y=560)], sfx=[(0.35, "zap", -16)])
+             cam(1.0, 1.05, (540, 1050)), "corte", hud=[cap(0.0, d, "NO GANA", "#ffffff", "#ff3d3de6", 120, y=560)], sfx=[(0.35, "zap", -16)])
 
 
 @v.plano(4, "gana un volcán de Ecuador: el Chimborazo nevado sube en el páramo")
@@ -123,7 +123,7 @@ def _(d):
 
 @v.plano(53, "¿cómo puede ser?: los dos picos se marcan con una interrogación")
 def _(d):
-    p = lado_a_lado(d, [cap(0.1, d - 0.05, "¿CÓMO?", "#ffffff", "#ff3df2e6", 130, y=600)], -1)
+    p = lado_a_lado(d, [cap(0.1, d - 0.05, "¿CÓMO?", "#ffffff", "#ff3df2e6", 130, y=1080)], -1)
     p["els"] += [senala(300, 1380 - 8848 * 0.075, 0.1, d - 0.05, 80, MAG), senala(790, 1380 - 6270 * 0.075, 0.3, d - 0.05, 80, MAG)]
     p["hud"] += [rotulo(0.2, d - 0.05, "8.848 m", tam=54, color="#ffffff", capsula="#141414cc", x=300, y=1380 - 8848 * 0.075 - 110),
                  rotulo(0.4, d - 0.05, "6.270 m", tam=54, color="#ffffff", capsula="#141414cc", x=790, y=1380 - 6270 * 0.075 - 110)]

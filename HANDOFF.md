@@ -4,6 +4,19 @@ Lo más reciente arriba. Cada entrada: fecha, quién, rama, commit, qué se hizo
 
 ---
 
+## 2026-12-17 20:12 — Agente 20:00 (Jorge) — rama `main` — lote 2026-12-17-tarde (banco #7–9) en revisión
+**Hecho**:
+- Reserva (dcafc96). Primer turno con «cada turno pone voz al banco»: sin temas nuevos; banco #7–9 = `2026-12-07-tarde` 01–03.
+- ElevenLabs por la API: 27.945 → voz de los 3 desde el Mac (`voz.py --sin-contexto`, 2.376 caracteres) → ≈25.570.
+- `gen_NN.py` con la voz real, hojas miradas, render, ffprobe y `motor.calidad --mp4` sin ❌ (86, 75, 96). Arreglos: «NO GANA» (01) y «EL SOL SE MUEVE» (02) más largos para leerse; «¿CÓMO?» (01) bajado a y=1080 porque lo tapaba «8.848 m».
+- Portadas elegidas mirando las hojas; `metadatos.json` del 2026-12-07-tarde con portada, versión, SHA, duración y descripciones de YouTube cortas.
+- Vídeos y portadas en el chat https://claude.ai/code/session_019BG1dL4mHc8AnGnbD2SaAu; correo de aviso 1a28563988f64595. `BANCO.md` → «Usados» y `lotes/2026-12-17-tarde/estado.md`.
+
+**Bloqueo**: el Mac de Jorge se desconectó del puente a las ≈20:05, al copiar los MP4: en `Documents/Parece Mentira/lotes/2026-12-07-tarde/` solo están las voces. Antes de publicar hay que copiar MP4, SRT, manifiestos y portadas (están en el chat y en el contenedor de este turno).
+**No hecho**: fichas de variables, datos de Studio (§1.8), comentarios (§8b).
+**Pruebas**: `motor.calidad --mp4` ×3, ffprobe ×3. No se tocó `motor/`.
+**Siguiente paso**: «ok» en el chat (con el Mac encendido) → copiar al Mac → YouTube por API separados 1 h y TikTok por el navegador. Próximo turno: banco #10–12 (`2026-12-08-tarde`).
+
 ## 2026-12-17 19:46 — Jorge (con el agente) — rama `main` — banco con voz + serie del Tío
 **Hecho**: (1) Regla nueva de Jorge: cada turno pone voz a 3 vídeos del banco en vez de crear temas (DECISIONS «Flujo diario», nota en AGENTE §2, sección «Usados» en `BANCO.md`). (2) Serie «La leyenda del Tío» (formato nuevo de 3 partes de ≈2 min, idea de Jorge con referencias de TikTok): guiones de las 3 partes y la parte 1 hecha (voz, arte `ilus_tio.py`, montaje `gen_01.py`, render, calidad 59 sin ❌); en el chat y en el Mac. (3) Cuentas: TikTok vuelve a «Parece Mentira»; identificadores pendientes (ver TASKS).
 **Pendiente**: visto bueno y «ok» de la parte 1; confirmar la excepción a «< 60 s»; el texto de la tarea programada de las 20:00 sigue pidiendo «3 ideas» (el manual ya dice lo nuevo); avisar a Nico de la regla del banco para su turno de las 08:00.

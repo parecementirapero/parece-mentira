@@ -2,7 +2,9 @@
 
 _Agente 20:00 (Jorge). Correo de aviso id 1a256f0e22dafe30. La tarea de las 20:00 del 07-12 se disparó el 08-12 a las 19:32 (≈24 h tarde); se nombra con la fecha programada, como los lotes 12-01, 12-02, 12-04 y 12-05. Chat: https://claude.ai/code/session_019BG1dHZCzUiKU5T2QJQD59_
 
-## Estado: **listo para voz** (arte y generadores hechos; hojas con tiempos provisionales revisadas)
+## Estado: **en revisión** (v1 con voz, 17-12, como lote del turno `2026-12-17-tarde`: ver su `estado.md`)
+
+_Antes:_ **listo para voz** (arte y generadores hechos; hojas con tiempos provisionales revisadas)
 
 ElevenLabs (API, 08-12 19:35, plan starter): 39.171 de 40.000 usados → **quedan 829 caracteres** (igual que el 05 y el 06-12); el lote necesita ≈2.400 (01: 752, 02: 819, 03: 835 caracteres de locución). Sin voz alternativa (AGENTE §4): no se genera nada ni se gasta el resto. Renovación el 15-12.
 

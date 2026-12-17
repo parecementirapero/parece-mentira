@@ -1,11 +1,11 @@
 {
  "01": {
   "archivo": "01-chimborazo-mas-cerca-del-espacio_v1.mp4",
-  "estado": "pendiente de voz",
+  "estado": "en revisión",
   "titulo": "El Everest NO es la cima más cercana al espacio 🏔️🌎",
   "youtube": {
    "titulo": "El Everest NO es la cima más cercana al espacio 🏔️🌎 #Shorts",
-   "descripcion": "El Everest es la montaña más alta sobre el nivel del mar, pero la cumbre más alejada del centro de la Tierra es la del Chimborazo, en Ecuador. La Tierra se ensancha por el ecuador al girar, y eso pone al Chimborazo unos dos kilómetros más lejos del centro que el Everest.\n\n#Shorts #chimborazo #everest #ecuador #tierra #espacio #ciencia #parecementira #curiosidades #sabiasque",
+   "descripcion": "¿Cuál es la cima más cercana al espacio? 🏔️\n\n#Shorts #chimborazo #everest #ecuador #tierra #espacio #ciencia #parecementira #curiosidades #sabiasque",
    "publico": true,
    "para_ninos": false
   },
@@ -33,17 +33,32 @@
    "estructura": "comparación",
    "experimento": "no",
    "alcance": "universal",
-   "tendencia": "no"
+   "tendencia": "no",
+   "portada": "dato"
   },
-  "locucion": "El Everest no gana. Gana un volcán de Ecuador. Su cumbre es la más lejana del centro de la Tierra. El Everest es la montaña más alta sobre el nivel del mar, con ocho mil ochocientos cuarenta y ocho metros. Pero en Ecuador está el Chimborazo, de unos seis mil doscientos setenta metros. ¿Cómo puede ser? Porque la Tierra no es una bola perfecta. Al girar, se ensancha por el ecuador, como una pelota un poco aplastada. Y el Chimborazo está casi encima del ecuador, a solo un grado al sur. El Everest queda mucho más al norte. Por eso la cumbre del Chimborazo está más lejos del centro del planeta: unos dos kilómetros más que la del Everest. Si quieres tocar el punto de la Tierra que más sobresale hacia el espacio, no vayas al Himalaya. Ve a los Andes. ¿Lo sabías?"
+  "locucion": "El Everest no gana. Gana un volcán de Ecuador. Su cumbre es la más lejana del centro de la Tierra. El Everest es la montaña más alta sobre el nivel del mar, con ocho mil ochocientos cuarenta y ocho metros. Pero en Ecuador está el Chimborazo, de unos seis mil doscientos setenta metros. ¿Cómo puede ser? Porque la Tierra no es una bola perfecta. Al girar, se ensancha por el ecuador, como una pelota un poco aplastada. Y el Chimborazo está casi encima del ecuador, a solo un grado al sur. El Everest queda mucho más al norte. Por eso la cumbre del Chimborazo está más lejos del centro del planeta: unos dos kilómetros más que la del Everest. Si quieres tocar el punto de la Tierra que más sobresale hacia el espacio, no vayas al Himalaya. Ve a los Andes. ¿Lo sabías?",
+  "portada": {
+   "texto": "EL EVEREST NO GANA",
+   "clave": "EVEREST",
+   "t": 13.75,
+   "diseno": "dato",
+   "archivo": "01-portadas/portada.jpg",
+   "motivo": "El Chimborazo con la montañera saludando: sujeto grande y reconocible, texto limpio arriba sin tapar nada",
+   "estado": "elegida (agente, 17-12)"
+  },
+  "version": "v1",
+  "sha256_mp4": "38ded7fa99d7c95eb4e7839f5ebb91801d5f0d03c9dc45c07d70ffeca40b8777",
+  "duracion_s": 50.1,
+  "lote_turno": "2026-12-17-tarde",
+  "banco": 7
  },
  "02": {
   "archivo": "02-baile-de-las-abejas_v1.mp4",
-  "estado": "pendiente de voz",
+  "estado": "en revisión",
   "titulo": "Esta abeja está dando DIRECCIONES 🐝🧭",
   "youtube": {
    "titulo": "Esta abeja está dando DIRECCIONES 🐝🧭 #Shorts",
-   "descripcion": "Cuando una abeja encuentra flores, vuelve a la colmena y baila: el ángulo de su carrera respecto a la vertical es el ángulo de las flores respecto al Sol, y el tiempo que se menea dice la distancia (más o menos un segundo por kilómetro). Karl von Frisch lo descifró y ganó el Nobel en 1973.\n\n#Shorts #abejas #animales #naturaleza #ciencia #parecementira #curiosidades #sabiasque",
+   "descripcion": "¿Qué les está diciendo esta abeja? 🐝\n\n#Shorts #abejas #animales #naturaleza #ciencia #parecementira #curiosidades #sabiasque",
    "publico": true,
    "para_ninos": false
   },
@@ -71,17 +86,32 @@
    "estructura": "metáfora visual",
    "experimento": "no",
    "alcance": "universal",
-   "tendencia": "no"
+   "tendencia": "no",
+   "portada": "abajo"
   },
-  "locucion": "Mira bailar esta abeja. No está jugando: está dando una dirección. ¿A quién? A sus compañeras. Cuando una abeja encuentra flores buenas, vuelve a la colmena y baila sobre el panal, que está en vertical. Corre en línea recta meneando el cuerpo, da la vuelta y repite. El ángulo de esa carrera dice hacia dónde ir. Si va recta hacia arriba, las flores están en la dirección del Sol. Si se tuerce setenta y cinco grados a la derecha, están setenta y cinco grados a la derecha del Sol. ¿Y lo lejos que están? Eso va en el tiempo que se menea: más o menos un segundo por cada kilómetro. Como el Sol se mueve, la abeja corrige el ángulo a lo largo del día. Karl von Frisch descifró este baile y ganó el Premio Nobel en mil novecientos setenta y tres. Un mapa entero en unos pasos de baile. ¿Lo sabías?"
+  "locucion": "Mira bailar esta abeja. No está jugando: está dando una dirección. ¿A quién? A sus compañeras. Cuando una abeja encuentra flores buenas, vuelve a la colmena y baila sobre el panal, que está en vertical. Corre en línea recta meneando el cuerpo, da la vuelta y repite. El ángulo de esa carrera dice hacia dónde ir. Si va recta hacia arriba, las flores están en la dirección del Sol. Si se tuerce setenta y cinco grados a la derecha, están setenta y cinco grados a la derecha del Sol. ¿Y lo lejos que están? Eso va en el tiempo que se menea: más o menos un segundo por cada kilómetro. Como el Sol se mueve, la abeja corrige el ángulo a lo largo del día. Karl von Frisch descifró este baile y ganó el Premio Nobel en mil novecientos setenta y tres. Un mapa entero en unos pasos de baile. ¿Lo sabías?",
+  "portada": {
+   "texto": "ESTA ABEJA DA DIRECCIONES",
+   "clave": "DIRECCIONES",
+   "t": 49.25,
+   "diseno": "abajo",
+   "archivo": "02-portadas/portada.jpg",
+   "motivo": "La abeja sobre el mapa con la X: enseña la promesa (dar direcciones) y se distingue de un prado cualquiera",
+   "estado": "elegida (agente, 17-12)"
+  },
+  "version": "v1",
+  "sha256_mp4": "19ebe9d7f90656819d91ac5d3a6e5a182eb971ca548c701efc32769f066ab953",
+  "duracion_s": 51.7,
+  "lote_turno": "2026-12-17-tarde",
+  "banco": 8
  },
  "03": {
   "archivo": "03-despertador-humano_v1.mp4",
-  "estado": "pendiente de voz",
+  "estado": "en revisión",
   "titulo": "Antes del despertador te despertaba UNA PERSONA ⏰🪟",
   "youtube": {
    "titulo": "Antes del despertador te despertaba UNA PERSONA ⏰🪟 #Shorts",
-   "descripcion": "En la Gran Bretaña y la Irlanda de la Revolución Industrial, los despertadores eran caros y poco fiables, así que se pagaba a un despertador humano: iba de madrugada de casa en casa golpeando las ventanas con un palo largo. Mary Smith, en el este de Londres, lo hacía disparando guisantes secos con un tubo.\n\n#Shorts #historia #despertador #revolucionindustrial #londres #parecementira #curiosidades #sabiasque",
+   "descripcion": "¿Quién te despertaba antes del despertador? ⏰\n\n#Shorts #historia #despertador #revolucionindustrial #londres #parecementira #curiosidades #sabiasque",
    "publico": true,
    "para_ninos": false
   },
@@ -113,8 +143,23 @@
    "estructura": "reconstrucción",
    "experimento": "gancho de pregunta",
    "alcance": "universal",
-   "tendencia": "no"
+   "tendencia": "no",
+   "portada": "dato"
   },
-  "locucion": "¿Y antes del despertador? Te despertaba una persona. En Gran Bretaña e Irlanda, con la Revolución Industrial, los obreros tenían que llegar a la fábrica a su hora. Pero los despertadores eran caros y poco fiables. Así que se pagaba a alguien para que te despertara: un despertador humano. ¿Y cómo lo hacía? Iba de casa en casa de madrugada y golpeaba las ventanas con un palo largo, a veces de bambú. Algunos no se iban hasta ver que te habías levantado. Cobraban unos pocos peniques a la semana. ¿La más famosa? Fue Mary Smith, en el este de Londres. Ella no usaba palo: disparaba guisantes secos a las ventanas con un tubo, por seis peniques a la semana. Con los despertadores baratos, el oficio fue desapareciendo, aunque en algunos rincones de Inglaterra duró hasta los años setenta. ¿Tú habrías pagado por esto?"
+  "locucion": "¿Y antes del despertador? Te despertaba una persona. En Gran Bretaña e Irlanda, con la Revolución Industrial, los obreros tenían que llegar a la fábrica a su hora. Pero los despertadores eran caros y poco fiables. Así que se pagaba a alguien para que te despertara: un despertador humano. ¿Y cómo lo hacía? Iba de casa en casa de madrugada y golpeaba las ventanas con un palo largo, a veces de bambú. Algunos no se iban hasta ver que te habías levantado. Cobraban unos pocos peniques a la semana. ¿La más famosa? Fue Mary Smith, en el este de Londres. Ella no usaba palo: disparaba guisantes secos a las ventanas con un tubo, por seis peniques a la semana. Con los despertadores baratos, el oficio fue desapareciendo, aunque en algunos rincones de Inglaterra duró hasta los años setenta. ¿Tú habrías pagado por esto?",
+  "portada": {
+   "texto": "¿Y ANTES DEL DESPERTADOR?",
+   "clave": "DESPERTADOR",
+   "t": 0.75,
+   "diseno": "dato",
+   "archivo": "03-portadas/portada.jpg",
+   "motivo": "El palo golpeando la ventana del fotograma 0: coherente con el primer segundo, pregunta limpia y contraste fuerte",
+   "estado": "elegida (agente, 17-12)"
+  },
+  "version": "v1",
+  "sha256_mp4": "dedf966d8050a7e16fc2e97c8e96827682a27716b5b8818a90b615cdb1ea605e",
+  "duracion_s": 51.5,
+  "lote_turno": "2026-12-17-tarde",
+  "banco": 9
  }
 }

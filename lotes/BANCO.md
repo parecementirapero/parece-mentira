@@ -11,7 +11,8 @@ Cada vídeo tiene: tema verificado con ≥ 2 fuentes, locución (130–145 palab
 ## Usados (con voz)
 Desde el 2026-12-17 cada turno pone voz a los 3 siguientes de la tabla (DECISIONS «Cada turno pone voz al banco»).
 - #1–3 `2026-12-04-tarde` 01–03 → publicados el 17-12 (YouTube 7kNVLpZ50pk, z98ZuTpsULw, dB49ElT6Jew; TikTok).
-- #4 `2026-12-05-tarde` 01 → voz hecha el 17-12 (en el Mac de Jorge); faltan 02 y 03 y el montaje. **Siguientes: #4–6.**
+- #4–6 `2026-12-05-tarde` 01–03 → con voz el 17-12 (tarea de las 20:00 del 16-12), en revisión en https://claude.ai/code/session_019BG1dKdainJ9fdjRty6s15.
+- #7–9 `2026-12-07-tarde` 01–03 → lote del turno **2026-12-17-tarde** (Agente 20:00 (Jorge)), en revisión en https://claude.ai/code/session_019BG1dL4mHc8AnGnbD2SaAu. **Siguientes: #10–12 (`2026-12-08-tarde`).**
 
 ## Cuando haya créditos (por lote)
 1. Desde el Mac: `voz.py --sin-contexto` (del vídeo largo) con `generadores/bloques.json` → `NN-locucion.mp3` + `NN-alineacion.json` (voz `op8soO9fvP07F3mjbJuB`, `eleven_v4`, 0.5/0.75).

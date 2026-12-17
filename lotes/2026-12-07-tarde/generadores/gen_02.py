@@ -233,7 +233,7 @@ def _(d):
         e["keys"] = [{"t": 0, "x": 200, "y": 760}, {"t": d, "x": 880, "y": 620, "ease": "suave"}]
     return P(DIA, prado(*els, flecha([[220, 560], [540, 480], [860, 540]], 0.1, min(1.0, d * 0.7), ORO, 8, disc=[22, 14], z=0.35),
                         PZ("colmena", 540, SP + 200, 360, z=0.5)),
-             cam(1.0, 1.04, (540, 1000)), "corte", hud=[cap(0.1, d - 0.05, "EL SOL SE MUEVE", "#141414", "#ffd23fe6", 100, y=1150)], sfx=[(0.1, "brillo", -18)])
+             cam(1.0, 1.04, (540, 1000)), "corte", hud=[cap(0.0, d, "EL SOL SE MUEVE", "#141414", "#ffd23fe6", 100, y=1150)], sfx=[(0.1, "brillo", -18)])
 
 
 @v.plano(115, "la abeja corrige el ángulo a lo largo del día: la carrera gira despacio de un ángulo a otro")
