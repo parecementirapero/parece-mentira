@@ -75,6 +75,7 @@ Formato: decisión — fecha — quién — motivo. Si una decisión cambia, se 
 - Títulos sin «| elevenlabs.io». — 2026-11-15 — Jorge
 - **Ganchos para España y Latinoamérica** (2026-11-16 — Nico): la voz sigue siendo de España, pero gancho y guion evitan expresiones solo de España y usan referencias que se entiendan en los dos lados. Motivo: el 79 % de las vistas de YouTube con país viene de Latinoamérica (México primero).
 - Guiones de locución con las cifras escritas en letra. ~~Cada dato con fuente citada en la descripción.~~ — 2026-11-14 — Nico
+- **Descripciones cortas, sin explicar el vídeo** (2026-12-17 — Jorge: «a partir de ahora las descripciones de los vídeos sean más cortas, no que expliques el vídeo»): en YouTube, una sola línea corta (el gancho o una pregunta, ≤ 8 palabras, sin contar el dato) + hashtags; en TikTok, título + hashtags (como hasta ahora). Motivo: que el vídeo cuente el dato, no el texto. Créditos de Openverse siguen yendo si los hay.
 - **Sin fuentes en las descripciones** (YouTube, Instagram y TikTok) — 2026-11-16 — Jorge («quita las fuentes siempre») — motivo: en TikTok los enlaces hacían saltar el aviso «Content may be restricted» y alargan el texto. Los datos se siguen contrastando con dos fuentes y las fuentes quedan en `lotes/<lote>/guiones.md` y `metadatos.json` → `fuentes`. Excepción: los créditos obligatorios de imágenes reales de Openverse (AGENTE §5b) sí van en la descripción.
 
 ## Voz
