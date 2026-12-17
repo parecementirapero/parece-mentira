@@ -421,13 +421,13 @@ def _(d):
 @v.plano(285, "la brasa se apagó: los ojos y la brasa se apagan; negro; «continuará»")
 def _(d):
     return P(NEG, negro(OB("ojos_brasa", 540, 1000, 1000, z=0.55, keys=[{"t": 0, "op": 1}, {"t": min(1.2, d * 0.6), "op": 0, "ease": "entrada"}])),
-             cam(1.0, 1.04, (540, 1000)), "corte", hud=[cap(min(1.0, d * 0.5), d, "PARTE 2 →", "#141414", "#ffd23fe6", 110, y=1250)],
+             cam(1.0, 1.04, (540, 1000)), "corte", hud=[cap(0.5, d, "SIGUE EN LA PARTE 2", "#141414", "#ffd23fe6", 90, y=1250)],
              sfx=[(0.1, "fugaz", -16)])
 
 
 golpes(v, n=8, deja=1.0, maximo=0.7)
 partir(v, n=4, largo=2.6)
-v.construir("serie-el-tio-01-no-te-rias", version=1, bucle=0.0, musica={"generar": "misterio", "semilla": 1701, "db": -14},
+v.construir("serie-el-tio-01-no-te-rias", version=2, bucle=0.0, musica={"generar": "misterio", "semilla": 1701, "db": -14},
             claves=["Tío", "leyenda", "Potosí", "Bolivia", "Dios", "barro", "cuernos", "saltones", "coca", "plata", "Mateo", "Aurelio",
                     "reglas", "nunca", "rio", "barro", "santiguó", "polvo", "piedras", "montaña", "encerrado", "luz", "cigarro", "brasa",
                     "rico", "ojos", "cambio", "primero", "Trato", "apagó"],

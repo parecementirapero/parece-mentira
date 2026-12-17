@@ -2,7 +2,7 @@
 
 _Jorge con el agente, chat https://claude.ai/code/session_019BG1dHmTgEzQTPHQr3DMJK_
 
-## Parte 1 «No te rías del Tío» — **en revisión v1** (2026-12-17 19:46)
+## Parte 1 «No te rías del Tío» — **en revisión v2** (v1 → v2: Jorge: «arregla el final que pone parte 2 y como un símbolo de cruz»; la fuente no tiene «→» y salía una caja: ahora «SIGUE EN LA PARTE 2», sin flecha; SHA-256 v2 ade00799273d; calidad 59 sin ❌) — v1 (2026-12-17 19:46)
 - Voz (API, Mac de Jorge): 113,3 s, ≈1.570 caracteres. Arte nuevo en `generadores/ilus_tio.py` (Mateo, don Aurelio, la figura del Tío en tres versiones, ofrendas, pico, rocas, plata y fondos de mina, mina a oscuras y Cerro Rico); montaje `generadores/gen_01.py` (≈55 planos, música «misterio»).
 - `el-tio-parte1_v1.mp4`: 1080×1920, 30 fps, H.264 + AAC 48 kHz, 113,7 s, SHA-256 2b70ea007e32. En el chat y en `Documents/Parece Mentira/lotes/serie-el-tio/` (Mac de Jorge).
 - `motor.calidad`: 59/100, sin ❌. ⚠ de densidad, fondos y encuadres repetidos: el tramo a oscuras (72–112 s) es casi negro a propósito (encerrado, la brasa, los ojos). Arreglado antes de entregar: don Aurelio no salía en el golpe de detalle de 31,9 s; dos rótulos acortados para que se lean.
