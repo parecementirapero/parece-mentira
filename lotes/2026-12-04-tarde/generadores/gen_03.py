@@ -233,7 +233,7 @@ def _(d):
              cam(1.0, 1.06, (CX, 1100), temblor=2), "corte", hud=[cap(0.03, d - 0.03, "¡PILLADO!", "#ffffff", "#ff3d3de6", 120, y=560)], sfx=[(0.2, "golpe", -14)])
 
 
-@v.plano(121, "al intentar venderla en Florencia: el tren llega a la ciudad de tejados rojos")
+@v.plano(122, "al intentar venderla en Florencia: el tren llega a la ciudad de tejados rojos")
 def _(d):
     return P(CALLE, [BG("bg_florencia"), PZ("tren", 540, SF + 120, 520, z=0.55, keys=[{"t": 0, "x": -500}, {"t": d * 0.8, "x": 520, "ease": "salida"}]),
                      brillo(1000, 1250, 90, "#ffffff", 0.4, 0.5)],

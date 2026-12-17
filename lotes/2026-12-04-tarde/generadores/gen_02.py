@@ -301,6 +301,8 @@ def _(d):
 
 
 golpes(v, n=7, deja=1.0, maximo=0.7)
+# Sin golpe dentro de la multiplicación: repetía sus rótulos y les quitaba tiempo de lectura (motor.calidad con la voz real, 17-12)
+v.PLANOS[:] = [pl for pl in v.PLANOS if not pl[1].startswith("micro golpe: medio gramo")]
 v.construir("2026-12-04-tarde-02-nube-cien-elefantes", version=1, bucle=0.35, musica={"generar": "curiosidad", "semilla": 1402, "db": -13},
             claves=["Adivina", "pesa", "nube", "cien", "elefantes", "algodón", "quinientos", "mil", "kilos", "calcula", "kilómetro",
                     "millones", "metros", "cúbicos", "medio", "gramo", "gotitas", "quinientas", "toneladas", "cae", "pequeñas", "caliente",

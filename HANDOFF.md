@@ -4,6 +4,20 @@ Lo más reciente arriba. Cada entrada: fecha, quién, rama, commit, qué se hizo
 
 ---
 
+## 2026-12-17 19:01 — Jorge (con el agente) — rama `main` — lote 2026-12-04-tarde con voz, en revisión
+**Qué pasó**: la tarea de las 20:00 del 14-12 se disparó el 15-12 a las 16:33, miró los créditos (30.829, renovados) y se cortó. El 17-12 Jorge preguntó por los vídeos guardados y pidió «ponerle voz a 3 vídeos y los subimos».
+**Hecho**:
+- Voz de los 3 del lote 2026-12-04-tarde (primeros del banco) por la API desde el Mac; montaje con la voz real, hojas miradas, render, `motor.calidad` sin ❌ (95, 79 y 91), ffprobe correcto, portadas elegidas a mano.
+- Arreglos: `gen_03.py` (plano de Florencia en 122 para que «¡PILLADO!» se lea) y `gen_02.py` (sin el micro golpe dentro de la multiplicación).
+- Vídeos y portadas en el chat https://claude.ai/code/session_019BG1dHmTgEzQTPHQr3DMJK y en `Documents/Parece Mentira/lotes/2026-12-04-tarde/` (Mac de Jorge).
+- Registro: `estado.md`, `metadatos.json` (portada, versión, SHA), `calidad-NN.md`.
+
+**No hecho**: el lote 2026-12-14-tarde (pasa a «Pendiente»), las fichas de variables y el correo de aviso (Jorge estaba en el chat).
+**Pruebas**: `motor.calidad` con MP4 ×3 y ffprobe ×3. No se tocó `motor/`.
+**Siguiente paso**: que Jorge escriba «ok» en https://claude.ai/code/session_019BG1dHmTgEzQTPHQr3DMJK → publicar en YouTube (API, separados 1 h) y TikTok (navegador). Instagram ya no existe.
+
+---
+
 ## 2026-12-13 23:55 — Agente 20:00 (Jorge) — rama `main` — lote 2026-12-13-tarde pendiente de voz
 **Qué pasó**: la tarea de las 20:00 del 13-12 se disparó a las 23:36 (Europe/Madrid).
 **Hecho**:
