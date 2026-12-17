@@ -21,6 +21,7 @@ Regla: si una tarea está en curso por la otra persona, no se toca.
 - [ ] Voz nueva «Narrador PM - Curiosidades v2» con Voice Design (prompt de documental de misterio de Nico; motivo: la v1 suena robótica/plana, nasal y con mal ritmo) — Nico — 2026-11-16 09:58 — falta generarla en ElevenLabs y pasar el voice_id
 
 ## Pendiente
+- [ ] Serie «La leyenda del Tío» (3 partes de ≈1:45): guiones v1 en `lotes/serie-el-tio/guiones.md`, esperando visto bueno de Jorge; confirmar excepción a «< 60 s» de DECISIONS para series — Jorge
 - [ ] Identificadores de las cuentas: YouTube @ladudatonta → **@parecementiramedia** (decidido por Jorge el 17-12; está libre, pero YouTube no deja cambiarlo hasta pasados 7 días del último cambio: reintentar en Studio → Personalización → Identificador) y TikTok @parecementiramedia (volver a @parece.mentira85 a partir del 8-1-2027 si sigue libre) — Jorge
 - [ ] Comentarios fijados del lote 2026-12-04-tarde (YouTube 7kNVLpZ50pk, z98ZuTpsULw, dB49ElT6Jew y TikTok; textos en `metadatos.json` → `comentario`) y comprobar portadas en Studio — Jorge
 - [ ] Lote 2026-12-14-tarde: no se hizo. La tarea se disparó el 15-12 a las 16:33, miró los créditos (30.829) y se cortó; el 17-12 Jorge prefirió gastar la voz en el banco (ver `lotes/BANCO.md`) — Jorge
