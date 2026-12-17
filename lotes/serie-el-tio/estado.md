@@ -1,0 +1,10 @@
+# Serie «La leyenda del Tío» — estado
+
+_Jorge con el agente, chat https://claude.ai/code/session_019BG1dHmTgEzQTPHQr3DMJK_
+
+## Parte 1 «No te rías del Tío» — **en revisión v1** (2026-12-17 19:46)
+- Voz (API, Mac de Jorge): 113,3 s, ≈1.570 caracteres. Arte nuevo en `generadores/ilus_tio.py` (Mateo, don Aurelio, la figura del Tío en tres versiones, ofrendas, pico, rocas, plata y fondos de mina, mina a oscuras y Cerro Rico); montaje `generadores/gen_01.py` (≈55 planos, música «misterio»).
+- `el-tio-parte1_v1.mp4`: 1080×1920, 30 fps, H.264 + AAC 48 kHz, 113,7 s, SHA-256 2b70ea007e32. En el chat y en `Documents/Parece Mentira/lotes/serie-el-tio/` (Mac de Jorge).
+- `motor.calidad`: 59/100, sin ❌. ⚠ de densidad, fondos y encuadres repetidos: el tramo a oscuras (72–112 s) es casi negro a propósito (encerrado, la brasa, los ojos). Arreglado antes de entregar: don Aurelio no salía en el golpe de detalle de 31,9 s; dos rótulos acortados para que se lean.
+- **Pendiente**: visto bueno de Jorge, portada, metadatos (título «La leyenda del Tío (parte 1/3)», descripción corta, comentario «La parte 2 sale mañana 👇») y «ok» para publicar. Excepción a «< 60 s» de DECISIONS sin confirmar.
+- Partes 2 y 3: guiones en `guiones.md`; sin voz.

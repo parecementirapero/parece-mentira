@@ -37,6 +37,8 @@ Cada lote = **3 vídeos** 9:16. Dos lotes al día = 6 vídeos.
 
 ## 2. Ideas (3 temas)
 
+> **Desde el 2026-12-17 (Jorge, DECISIONS «Cada turno pone voz al banco»)**: mientras quede banco, este paso NO se hace. El turno coge los 3 siguientes vídeos sin voz de `lotes/BANCO.md` (lote de origen con guion, metadatos, arte y `gen_NN.py` ya hechos) y sigue su `estado.md` → «Cuando haya voz»: voz (§4) → `gen_NN.py` con la voz → hoja → render → calidad → portadas → entrega (§5–7). Marca cada vídeo como usado en `BANCO.md` y apunta en `lotes/<lote del turno>/estado.md` de qué lote y número sale cada uno. Aplica las descripciones cortas al copiar los metadatos.
+
 **Antes de elegir, lee las estadísticas** (son la base de las decisiones del lote):
 - `estadisticas/datos/aprendizajes.md`: conclusiones y recomendaciones que se recalculan solas cada mañana (también en la web, vista «Conclusiones»). Cada una lleva su fuerza: **firme** (15+ vídeos) se aplica; **tendencia** (5–14) inclina la elección; **pista** (menos de 5) solo sirve para decidir qué probar.
 - Si hace falta más detalle, `estadisticas/datos/data.json` (vistas, % visto, retención a 3 s y curva por vídeo, audiencia, comparación entre redes).

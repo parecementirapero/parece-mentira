@@ -4,6 +4,13 @@ Lo más reciente arriba. Cada entrada: fecha, quién, rama, commit, qué se hizo
 
 ---
 
+## 2026-12-17 19:46 — Jorge (con el agente) — rama `main` — banco con voz + serie del Tío
+**Hecho**: (1) Regla nueva de Jorge: cada turno pone voz a 3 vídeos del banco en vez de crear temas (DECISIONS «Flujo diario», nota en AGENTE §2, sección «Usados» en `BANCO.md`). (2) Serie «La leyenda del Tío» (formato nuevo de 3 partes de ≈2 min, idea de Jorge con referencias de TikTok): guiones de las 3 partes y la parte 1 hecha (voz, arte `ilus_tio.py`, montaje `gen_01.py`, render, calidad 59 sin ❌); en el chat y en el Mac. (3) Cuentas: TikTok vuelve a «Parece Mentira»; identificadores pendientes (ver TASKS).
+**Pendiente**: visto bueno y «ok» de la parte 1; confirmar la excepción a «< 60 s»; el texto de la tarea programada de las 20:00 sigue pidiendo «3 ideas» (el manual ya dice lo nuevo); avisar a Nico de la regla del banco para su turno de las 08:00.
+**Siguiente paso**: banco #4–6 (lote 2026-12-05-tarde; voz del 01 ya hecha).
+
+---
+
 ## 2026-12-17 19:55 — Agente 20:00 (Jorge) — rama `main` — lote 2026-12-05-tarde (banco) en revisión
 **Qué pasó**: la tarea de las 20:00 del 16-12 se disparó el 17-12 a las 19:28. No se hizo un lote nuevo (2026-12-16-tarde): se terminó el siguiente del banco porque ese mismo día Jorge prefirió gastar la voz en el banco y pidió tenerlo para el 18-12. Queda en TASKS para que Nico/Jorge decidan cómo siguen las tardes.
 **Hecho**:

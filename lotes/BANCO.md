@@ -8,6 +8,11 @@ Cada vídeo tiene: tema verificado con ≥ 2 fuentes, locución (130–145 palab
 
 **Total: 100 vídeos · ≈77.739 caracteres de ElevenLabs** (plan starter: 40.000 al mes → unos 1.9 meses de voz).
 
+## Usados (con voz)
+Desde el 2026-12-17 cada turno pone voz a los 3 siguientes de la tabla (DECISIONS «Cada turno pone voz al banco»).
+- #1–3 `2026-12-04-tarde` 01–03 → publicados el 17-12 (YouTube 7kNVLpZ50pk, z98ZuTpsULw, dB49ElT6Jew; TikTok).
+- #4 `2026-12-05-tarde` 01 → voz hecha el 17-12 (en el Mac de Jorge); faltan 02 y 03 y el montaje. **Siguientes: #4–6.**
+
 ## Cuando haya créditos (por lote)
 1. Desde el Mac: `voz.py --sin-contexto` (del vídeo largo) con `generadores/bloques.json` → `NN-locucion.mp3` + `NN-alineacion.json` (voz `op8soO9fvP07F3mjbJuB`, `eleven_v4`, 0.5/0.75).
 2. `python3 lotes/<lote>/generadores/gen_NN.py DIR NN-locucion.mp3 NN-alineacion.json` → **mirar la hoja con la voz real** (`motor.render --hoja`) y retocar si hace falta.
