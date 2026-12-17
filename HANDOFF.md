@@ -4,6 +4,15 @@ Lo más reciente arriba. Cada entrada: fecha, quién, rama, commit, qué se hizo
 
 ---
 
+## 2026-12-17 19:15 — Jorge (con el agente) — rama `main` — lote 2026-12-04-tarde publicado
+**Hecho**: «sí, con una hora de diferencia» de Jorge → YouTube por API (01 público 19:06; 02 y 03 programados 20:06 y 21:06; portadas reenviadas con `--solo-portada`) y TikTok por el navegador integrado (01 publicado, 02 y 03 programados 20:05 y 21:05; texto de `metadatos.json` y portada subida, Jorge elegía los archivos). Nueva regla de Jorge: **descripciones cortas, sin explicar el vídeo** (DECISIONS y AGENTE §3). MP4 copiados a `PARA PUBLICAR/2026-12-04-tarde/`. Etiquetas en `estadisticas/etiquetas.json`.
+**Truco TikTok**: escribir los hashtags de uno en uno y pulsar la sugerencia (o los botones de «History»); si se teclean seguidos, TikTok se come algunos.
+**Lote 2026-12-05-tarde**: voz del 01 generada (≈780 caracteres) y parado a petición de Jorge; faltan 02 y 03.
+**Pendiente**: comentarios fijados; comprobar portadas en Studio; números de TikTok y `ficha publicar`.
+**Siguiente paso**: preparar el 2026-12-05-tarde para el 18-12 si Jorge lo confirma.
+
+---
+
 ## 2026-12-17 19:01 — Jorge (con el agente) — rama `main` — lote 2026-12-04-tarde con voz, en revisión
 **Qué pasó**: la tarea de las 20:00 del 14-12 se disparó el 15-12 a las 16:33, miró los créditos (30.829, renovados) y se cortó. El 17-12 Jorge preguntó por los vídeos guardados y pidió «ponerle voz a 3 vídeos y los subimos».
 **Hecho**:

@@ -2,7 +2,7 @@
 
 _Agente 20:00 (Jorge). Correo de aviso id 1a246eb17a8f8ffd. La tarea de las 20:00 del 04-12 se disparó el 05-12 a las 16:51 (≈21 h tarde); se nombra con la fecha programada, como los lotes 12-01 y 12-02. Chat: 
 
-## Estado: **en revisión v1** (2026-12-17 19:01, Jorge con el agente) — vídeos en el chat https://claude.ai/code/session_019BG1dHmTgEzQTPHQr3DMJK; esperando «ok»
+## Estado: **publicado / programado** (2026-12-17 19:15) — «sí, con una hora de diferencia» de Jorge en https://claude.ai/code/session_019BG1dHmTgEzQTPHQr3DMJK
 
 ElevenLabs (API, 05-12 16:55): 39.171 de 40.000 usados → **quedan 829 caracteres**; el lote necesita ≈2.400 (01: 787, 02: 805, 03: 797). Sin voz alternativa (AGENTE §4): no se genera nada ni se gasta el resto. Los créditos se renuevan el 15-12 (o antes si Nico/Jorge amplían el plan).
 
@@ -85,3 +85,14 @@ ffprobe: 1080×1920, 30 fps, H.264 yuv420p, AAC 48 kHz estéreo en los tres.
 **Portadas** (elegidas a mano: la automática cogía fotogramas con rótulos que no pegan): 01 «Nunca se vieron», los dos dinosaurios en el cine (t=37,75) · 02 «Pesa 100 elefantes», la manada (t=4,25) · 03 «Nadie la miraba», el cuadro (t=1,75). En `metadatos.json` → `portada`.
 
 **Sin hacer**: fichas de variables; correo de aviso (Jorge estaba en el chat revisando).
+
+## Publicación (2026-12-17 19:15, Jorge con el agente)
+Aprobación: Jorge contestó «sí, con una hora de diferencia» a la pregunta de publicar los tres con las descripciones cortas (se tomó como el «ok»; pidió también separar TikTok 1 h, que cambia AGENTE §8.2 solo para este lote).
+| # | YouTube (API) | TikTok (navegador, portada subida) |
+|---|---|---|
+| 01 | https://youtube.com/shorts/7kNVLpZ50pk · público 19:06 | publicado ≈19:10 |
+| 02 | https://youtube.com/shorts/z98ZuTpsULw · programado 20:06 | programado 20:05 |
+| 03 | https://youtube.com/shorts/dB49ElT6Jew · programado 21:06 | programado 21:05 |
+- Portadas de YouTube: puestas al subir y otra vez con `--solo-portada` (las tres «puesta»). Falta mirar en Studio que no salga un fotograma.
+- MP4 copiados a `PARA PUBLICAR/2026-12-04-tarde/` (Mac de Jorge, a petición suya). Ojo: la copia al Mac cambia el SHA-256 (01 b375ee70bc93, 02 e91c783369d1, 03 225adf1b78b2); mismo vídeo (ffprobe 1080×1920, 48,4 s).
+- **Pendiente**: comentarios fijados (YouTube y TikTok; textos en `metadatos.json` → `comentario`), número de TikTok de cada vídeo y `ficha publicar`.

@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-_Última actualización: 2026-12-17 19:01 — Jorge (con el agente) (lote 2026-12-04-tarde en revisión)_
+_Última actualización: 2026-12-17 19:15 — Jorge (con el agente) (lote 2026-12-04-tarde publicado)_
 
 ## Resumen
 Arranque de cero con cuentas compartidas. Nada publicado ahora mismo. Infraestructura casi lista; falta la voz y el montaje automático.
@@ -25,7 +25,7 @@ Arranque de cero con cuentas compartidas. Nada publicado ahora mismo. Infraestru
 | Tarea programada 20:00 (Mac de Jorge) | ✅ creada; primera ejecución 2026-11-15 a las 19:52 |
 
 ## Contenido
-- En revisión: lote **2026-12-04-tarde** v1 (el T. rex más cerca de ti que del estegosaurio, una nube pesa como cien elefantes, el robo de la Gioconda; 48–52 s), primeros vídeos del banco con voz. Vídeos en el chat https://claude.ai/code/session_019BG1dHmTgEzQTPHQr3DMJK y en el Mac de Jorge. ElevenLabs: 30.829 el 15-12, ≈28.400 tras este lote.
+- **Publicado** (17-12, YouTube 19:06/20:06/21:06 y TikTok 19:10/20:05/21:05; «sí» de Jorge): lote **2026-12-04-tarde** v1 (el T. rex más cerca de ti que del estegosaurio, una nube pesa como cien elefantes, el robo de la Gioconda; 48–52 s), primeros vídeos del banco con voz. Vídeos en el chat https://claude.ai/code/session_019BG1dHmTgEzQTPHQr3DMJK y en el Mac de Jorge. ElevenLabs: 30.829 el 15-12, ≈28.400 tras este lote.
 - Pendiente de voz: lote **2026-12-13-tarde** (Encélado escupe agua, la estrella de mar sin cerebro ni sangre, Tunguska sin cráter; experimento: gancho de reto en el 03). Guiones, locuciones y metadatos en `lotes/2026-12-13-tarde/`; sin arte ni render. Se retoma con «sigue» en https://claude.ai/code/session_019BG1dL1KvEdpfqvrCNG53z cuando haya créditos (quedan 829 el 13-12; el lote necesita ≈2.380).
 - Pendiente de voz: lote **2026-12-12-tarde** (llueven diamantes en Urano y Neptuno, la caca cúbica del wombat, el Coliseo inundado; experimento: gancho POV en el 03). Guiones, locuciones y metadatos en `lotes/2026-12-12-tarde/`; sin arte ni render. La tarea de las 20:00 del 12-12 se disparó el 13-12 a las 13:19. Se retoma con «sigue» en https://claude.ai/code/session_019BG1dJpNLHcjjksmALRf5t cuando haya créditos (quedan 829 el 13-12).
 - Pendiente de voz: lote **2026-12-11-tarde** (un agujero negro canta un si bemol, las latas no tenían abrelatas, tu cuerpo brilla; experimento: gancho de pregunta en el 03). Guiones, locuciones y metadatos en `lotes/2026-12-11-tarde/`; sin arte ni render. La tarea de las 20:00 del 11-12 se disparó el 12-12 a las 18:07. Se retoma con «sigue» en https://claude.ai/code/session_019BG1dJ6BGad4v1wEtBB6de cuando haya créditos (quedan 829 el 12-12).
