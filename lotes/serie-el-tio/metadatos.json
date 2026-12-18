@@ -1,0 +1,45 @@
+{
+  "01": {
+    "archivo": "el-tio-parte1_v2.mp4",
+    "version": "v2",
+    "sha256_mp4": "ade00799273d",
+    "titulo": "No te rías del Tío 😈 La leyenda de Potosí (parte 1/3)",
+    "youtube": {
+      "titulo": "No te rías del Tío 😈 La leyenda de Potosí (parte 1/3) #Shorts",
+      "descripcion": "Una leyenda de las minas de Potosí ⛏️\n\n#Shorts #leyendas #potosi #bolivia #misterio #parecementira #historias",
+      "publico": true,
+      "para_ninos": false
+    },
+    "tiktok": {
+      "texto": "No te rías del Tío 😈 La leyenda de Potosí (parte 1/3) #leyendas #potosi #bolivia #misterio #parecementira #historias #fyp"
+    },
+    "comentario": "¿Qué crees que le pedirá el Tío? La parte 2, mañana 👇",
+    "fuentes": [
+      {
+        "titulo": "El Tío — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/El_T%C3%ADo"
+      },
+      {
+        "titulo": "What are Potosí silver mines like — Atlas Obscura",
+        "url": "https://www.atlasobscura.com/articles/what-are-potosi-silver-mines-like"
+      }
+    ],
+    "etiquetas": {
+      "tema": "Misterio",
+      "gancho": "negacion",
+      "estructura": "misterio por pistas",
+      "experimento": "serie de 3 partes de ≈2 min (cuento)",
+      "alcance": "nicho",
+      "tendencia": "no",
+      "serie": "el-tio",
+      "parte": 1
+    },
+    "portada": {
+      "texto": "No te rías del Tío",
+      "clave": "Tío",
+      "diseno": "a mano: la figura grande sobre la mina, texto abajo y «PARTE 1/3»",
+      "motivo": "las automáticas tapaban los ojos o llevaban rótulos del vídeo",
+      "t": 12.25
+    }
+  }
+}
