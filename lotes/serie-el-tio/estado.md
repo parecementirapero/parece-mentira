@@ -8,3 +8,8 @@ _Jorge con el agente, chat https://claude.ai/code/session_019BG1dHmTgEzQTPHQr3DM
 - `motor.calidad`: 59/100, sin ❌. ⚠ de densidad, fondos y encuadres repetidos: el tramo a oscuras (72–112 s) es casi negro a propósito (encerrado, la brasa, los ojos). Arreglado antes de entregar: don Aurelio no salía en el golpe de detalle de 31,9 s; dos rótulos acortados para que se lean.
 - **Pendiente**: visto bueno de Jorge, portada, metadatos (título «La leyenda del Tío (parte 1/3)», descripción corta, comentario «La parte 2 sale mañana 👇») y «ok» para publicar. Excepción a «< 60 s» de DECISIONS sin confirmar.
 - Partes 2 y 3: guiones en `guiones.md`; sin voz.
+
+## Publicación parte 1 (2026-12-18 14:21, «ok» de Jorge)
+- YouTube: https://youtube.com/shorts/qGAHYIr2c2A (público, portada puesta por API; v2).
+- TikTok: subido con texto y portada a mano; a las 14:21 TikTok lo tenía en «Content under review» (solo yo) — se publica solo al pasar la revisión. Comprobar en TikTok Studio.
+- Pendiente: comentario fijado («¿Qué crees que le pedirá el Tío? La parte 2, mañana 👇») en YouTube y TikTok; **parte 2 prometida para mañana**.

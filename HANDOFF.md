@@ -4,6 +4,12 @@ Lo más reciente arriba. Cada entrada: fecha, quién, rama, commit, qué se hizo
 
 ---
 
+## 2026-12-18 14:21 — Jorge (con el agente) — rama `main` — «La leyenda del Tío» parte 1 publicada
+**Hecho**: portada a mano (la automática tapaba la cara), metadatos, «ok» de Jorge; YouTube por API (qGAHYIr2c2A, portada puesta) y TikTok por el navegador (texto y portada; en revisión de TikTok al subir). Excepción de duración para series en DECISIONS.
+**Pendiente**: comprobar que TikTok lo publica; comentarios fijados; **parte 2 mañana**.
+
+---
+
 ## 2026-12-17 20:12 — Agente 20:00 (Jorge) — rama `main` — lote 2026-12-17-tarde (banco #7–9) en revisión
 **Hecho**:
 - Reserva (dcafc96). Primer turno con «cada turno pone voz al banco»: sin temas nuevos; banco #7–9 = `2026-12-07-tarde` 01–03.

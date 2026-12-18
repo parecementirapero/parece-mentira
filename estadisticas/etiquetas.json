@@ -616,5 +616,17 @@
     "tendencia": "no",
     "portada": "arriba",
     "lote": "2026-12-04-tarde"
+  },
+  "qGAHYIr2c2A": {
+    "tema": "Misterio",
+    "gancho": "negacion",
+    "estructura": "misterio por pistas",
+    "experimento": "serie de 3 partes de ≈2 min (cuento)",
+    "alcance": "nicho",
+    "tendencia": "no",
+    "serie": "el-tio",
+    "parte": 1,
+    "portada": "a mano",
+    "lote": "serie-el-tio"
   }
 }
