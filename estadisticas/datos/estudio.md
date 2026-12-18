@@ -1,10 +1,10 @@
-# Estudio de audiencia y rendimiento — 2026-12-17 16:00
+# Estudio de audiencia y rendimiento — 2026-12-18 14:45
 
 Generado por `python3 estadisticas/estudio todo`. Método: `estadisticas/estudio/README.md`. Niveles: **pista** (menos de 5 vídeos por grupo o indistinguible del azar: solo para decidir qué probar), **indicio** (5 o más por grupo, p < 0,10 y mismo sentido en YouTube y TikTok), **regla** (10 o más por grupo, intervalo que no cruza el cero, repetido en dos semanas y p corregido por el número de comparaciones; o un experimento con ficha previa cerrado a favor).
 
 ## 1. Con qué contamos
 
-- Vídeos públicos: **94** · con ficha de variables: **54** (codificadas antes de publicar: 44).
+- Vídeos públicos: **98** · con ficha de variables: **54** (codificadas antes de publicar: 44).
 - Con «se quedaron viendo» leído a edad comparable (24 h o más): **22** (de ellos, ya con la medición de 48 h: 9).
 - Con retención de TikTok Studio a edad comparable: **7**.
 
@@ -99,6 +99,10 @@ Valor a 48 h; si el vídeo aún no llega, la última lectura con 24 h o más (ma
 | vcDxoD3nRkw | — | — | — | — | _5 a las 17 h_ | — |
 | otElbb6-r08 | — | — | — | — | 1.129 (0,80) | — |
 | c1YIeFp76vo | — | — | — | — | 1.579 (1,12) | — |
+| 7kNVLpZ50pk | — | — | — | — | _1.312 a las 20 h_ | _811 a las 20 h_ |
+| z98ZuTpsULw | — | — | — | — | _2.456 a las 19 h_ | _971 a las 19 h_ |
+| dB49ElT6Jew | — | — | — | — | _920 a las 18 h_ | _871 a las 18 h_ |
+| qGAHYIr2c2A | — | — | — | — | _30 a las 0 h_ | _233 a las 0 h_ |
 | 7709510485921582358 | — | — | — | — | — | 272 (0,65) |
 | 7709974444936006934 | — | — | — | — | — | 280 (0,67) |
 | 7710939317861944598 | — | — | — | — | — | 245 (0,59) |
@@ -194,24 +198,24 @@ _Una correlación no dice qué causa qué. Sin experimento, nunca pasa de «indi
 
 ## 5. Quién nos ve (YouTube, canal)
 
-Desde 2026-11-19. Solo usuarios con sesión iniciada; edad y género los estima YouTube.
+Desde 2026-11-20. Solo usuarios con sesión iniciada; edad y género los estima YouTube.
 
 | Edad | % | Mujeres | Hombres |
 |---|---|---|---|
 | 13–17 | 7,1 | 1,7 | 5,4 |
-| 18–24 | 13,3 | 2,9 | 10,4 |
-| 25–34 | 34,0 | 11,0 | 23,0 |
-| 35–44 | 25,1 | 11,4 | 13,7 |
+| 18–24 | 13,1 | 2,8 | 10,3 |
+| 25–34 | 33,8 | 11,0 | 22,8 |
+| 35–44 | 25,1 | 11,3 | 13,8 |
 | 45–54 | 13,4 | 5,4 | 8,0 |
-| 55–64 | 4,1 | 1,5 | 2,6 |
+| 55–64 | 4,2 | 1,5 | 2,7 |
 | 65+ | 3,0 | 1,3 | 1,7 |
 
-- Hombres 64,8 % · mujeres 35,2 %.
-- España 21,4 % · Latinoamérica 76,2 % de las 137.057 vistas con país.
-- Por país (% de vistas · segundos por vista): México 29,8 % · 27,2 s · España 21,4 % · 21,4 s · Argentina 12,4 % · 27,1 s · Colombia 8,9 % · 26,1 s · Perú 8,6 % · 27,6 s · Chile 6,3 % · 27,5 s · Venezuela 4,5 % · 34,9 s · Ecuador 3,2 % · 25,6 s.
+- Hombres 64,7 % · mujeres 35,0 %.
+- España 21,6 % · Latinoamérica 75,9 % de las 133.483 vistas con país.
+- Por país (% de vistas · segundos por vista): México 29,6 % · 27,4 s · España 21,6 % · 21,4 s · Argentina 12,5 % · 27,2 s · Colombia 8,9 % · 26,1 s · Perú 8,4 % · 27,7 s · Chile 6,2 % · 27,5 s · Venezuela 4,6 % · 35,2 s · Ecuador 3,3 % · 25,7 s.
 
 **Público objetivo (propuesta de Claude, sin confirmar por Nico y Jorge)**: edades 18–24, 25–34; países España, México, Argentina, Colombia.
-- Hoy el **47,3 %** de la audiencia está en esas edades y el **72,4 %** de las vistas viene de esos países.
+- Hoy el **46,9 %** de la audiencia está en esas edades y el **72,6 %** de las vistas viene de esos países.
 
 ### Público por tema
 
