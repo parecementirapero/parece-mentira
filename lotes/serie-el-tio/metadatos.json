@@ -85,5 +85,49 @@
       "diseno": "a mano: el Tío a oscuras sobre la calle de noche, texto abajo y «PARTE 2/3»",
       "motivo": "misma línea que la parte 1"
     }
+  },
+  "03": {
+    "archivo": "el-tio-parte3_v1.mp4",
+    "version": "v1",
+    "sha256_mp4": "a4e9f8fb0af7",
+    "titulo": "Fuera de la mina 😈 La leyenda del Tío (parte 3/3, final)",
+    "youtube": {
+      "titulo": "Fuera de la mina 😈 La leyenda del Tío (parte 3/3, final) #Shorts",
+      "descripcion": "El final de la leyenda del Tío ⛏️\n\n#Shorts #leyendas #potosi #bolivia #misterio #parecementira #historias",
+      "publico": true,
+      "para_ninos": false
+    },
+    "tiktok": {
+      "texto": "Fuera de la mina 😈 La leyenda del Tío (parte 3/3, final) #leyendas #potosi #bolivia #misterio #historias #parecementira #fyp"
+    },
+    "comentario": "¿Tú le dejarías una ofrenda? 👇",
+    "fuentes": [
+      {
+        "titulo": "El Tío — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/El_T%C3%ADo"
+      },
+      {
+        "titulo": "What are Potosí silver mines like — Atlas Obscura",
+        "url": "https://www.atlasobscura.com/articles/what-are-potosi-silver-mines-like"
+      }
+    ],
+    "etiquetas": {
+      "tema": "Misterio",
+      "gancho": "historia",
+      "estructura": "misterio por pistas",
+      "experimento": "serie de 3 partes de ≈2 min (cuento)",
+      "alcance": "nicho",
+      "tendencia": "no",
+      "serie": "el-tio",
+      "parte": 3,
+      "relacionado": "SpJwabf9yp4"
+    },
+    "relacionado": "SpJwabf9yp4",
+    "portada": {
+      "texto": "Fuera de la mina",
+      "clave": "mina",
+      "diseno": "a mano: el Tío al sol delante del Cerro Rico, texto abajo y «PARTE 3/3 · FINAL»",
+      "motivo": "misma línea que las partes 1 y 2"
+    }
   }
 }
