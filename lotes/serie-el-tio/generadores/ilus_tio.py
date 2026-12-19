@@ -299,6 +299,113 @@ def bg_cerro(L, sem=401):
     return {"suelo": 1420}
 
 
+ROSA = _pj(nombre="rosa", fem=True, peinado="coleta", pelo="#1a100a", piel=PIEL2, edad=24, iris="#3a2414", labio="#a8524a",
+           top=mat("#b8344a", "#e2607a", "#6a1424"), prenda="chaqueta", pant=mat("#2a3a6a", "#4a5a9a", "#141c36"),
+           bota=mat("#2a1d14"), casco=CASCO_M)
+
+
+def rosa_pie(n, pose=0, ex="sonrisa", casco=False, luz=MINA):
+    z = IP._cuadro(n, 520, 940, luz)
+    u, h, w = 104, 940, 520
+    suelo = h - 25
+    Pv = (w / 2, suelo - pie_suelo(u))
+    sombra_suelo(z, w / 2, suelo - 6, 1.3 * u)
+    br = [[dict(lado="L", a1=-7, a2=-3, mano=dict(t="lado", c=0.45, pal=1)), dict(lado="R", a1=7, a2=3, mano=dict(t="lado", c=0.45, pal=-1))],
+          [dict(lado="L", obj=(Pv[0] + 0.3 * u, Pv[1] - 1.0 * u), flex=-1, ah=80, mano=dict(t="lado", c=0.5, pal=1)),
+           dict(lado="R", obj=(Pv[0] - 0.25 * u, Pv[1] - 1.1 * u), flex=1, ah=-80, mano=dict(t="lado", c=0.5, pal=-1), z=31)]][pose]
+    figura(z, Pv, u, ROSA, "frente", cab=dict(ex=ex, ang=0, casco=casco, frontal="off" if casco else None), brazos=br,
+           piernas=[dict(lado="L", a1=-3, a2=-1, pie=dict(vista="frente")), dict(lado="R", a1=4, a2=1, pie=dict(vista="frente"))])
+    z.guardar()
+    return _a(n)
+
+
+def silueta(src, dst, color="0 0 0"):
+    """La misma pieza, rellena de un color plano (la sombra que se queda atrás)."""
+    t = open(os.path.join(ilus.OUT, src + ".svg")).read()
+    i0 = t.index(">") + 1
+    w, h = [float(x) for x in t.split('viewBox="0 0 ')[1].split('"')[0].split()]
+    r, g, b = color.split()
+    d = (f'<filter id="sil_{dst}" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 {r}  0 0 0 0 {g}  0 0 0 0 {b}  0 0 0 0.92 0"/>'
+         f'<feGaussianBlur stdDeviation="3"/></filter>')
+    cuerpo = f'<g filter="url(#sil_{dst})"><svg x="0" y="0" width="{w:.0f}" height="{h:.0f}" viewBox="0 0 {w:.0f} {h:.0f}">{t[i0:t.rfind("</svg>")]}</svg></g>'
+    ilus.guardar(dst, cuerpo, w, h, d)
+    return _a(dst)
+
+
+def casa_potosi(n="casa_potosi"):
+    """Casa colonial blanca de dos plantas con balcón de madera (la mejor de Potosí)."""
+    w, h = 900, 760
+    d = ilus.lg("cp_m", (0, "#f4ece0"), (1, "#c8bca8")) + ilus.lg("cp_t", (0, "#b8563a"), (1, "#6a2a18")) + ilus.lg("cp_w", (0, "#8a5a30"), (1, "#3a2210"))
+    b = ['<ellipse cx="450" cy="745" rx="430" ry="16" fill="#000" opacity="0.35"/>',
+         '<rect x="60" y="180" width="780" height="560" fill="url(#cp_m)"/>',
+         '<path d="M30 190 L450 40 L870 190 Z" fill="url(#cp_t)"/>',
+         '<rect x="150" y="300" width="600" height="40" fill="url(#cp_w)"/>']
+    for x in (170, 330, 490, 650):
+        b.append(f'<rect x="{x}" y="230" width="80" height="70" fill="#3a2a1e"/><rect x="{x + 6}" y="236" width="68" height="58" fill="#ffd890" opacity="0.8"/>')
+    for k in range(13):
+        b.append(f'<rect x="{160 + k * 46}" y="340" width="10" height="80" fill="#5a3a1e"/>')
+    b.append('<rect x="150" y="415" width="600" height="14" fill="url(#cp_w)"/>')
+    b.append('<path d="M370 740 L370 560 C370 500 530 500 530 560 L530 740 Z" fill="url(#cp_w)"/><circle cx="510" cy="650" r="8" fill="#e8c060"/>')
+    for x in (120, 640):
+        b.append(f'<rect x="{x}" y="520" width="130" height="120" fill="#3a2a1e"/><rect x="{x + 8}" y="528" width="114" height="104" fill="#ffd890" opacity="0.75"/>')
+    ilus.guardar(n, "".join(b), w, h, d)
+    return _a(n)
+
+
+def bg_calle_noche(L, sem=421, abierta=False):
+    """Calle de Potosí de noche: casas de adobe con balcones, farol, cerro al fondo y, en el centro, la puerta de Mateo.
+    Suelo: y = 1420. `abierta`: la puerta abierta, sin nadie, con luz de dentro."""
+    w, h = L.w, L.h
+    r = random.Random(sem)
+    L.add(L.rect(L.lg((0, "#060a1c"), (0.6, "#1a2448"), (1, "#2a3050")), h=1000))
+    for _ in range(60):
+        L.add(f'<circle cx="{r.uniform(0, w):.0f}" cy="{r.uniform(0, 600):.0f}" r="{r.uniform(1, 2.4):.1f}" fill="#ffffff" opacity="{r.uniform(0.3, 0.9):.2f}"/>')
+    L.add(f'<path d="M100 900 L470 380 C510 340 570 340 610 380 L980 900 Z" fill="#1a1020" opacity="0.9"/>')
+    for x0, ww, hh, col in ((-40, 360, 820, "#5a4a5a"), (720, 400, 860, "#4a3e52")):
+        L.add(f'<rect x="{x0}" y="{1420 - hh}" width="{ww}" height="{hh}" fill="{col}"/>')
+        for k in range(3):
+            L.add(f'<rect x="{x0 + 60 + k * 100}" y="{1420 - hh + 120}" width="60" height="90" fill="#ffd890" opacity="{r.choice([0.15, 0.6, 0.8])}"/>')
+        L.add(f'<rect x="{x0 + 30}" y="{1420 - hh + 260}" width="{ww - 60}" height="24" fill="#3a2210"/>')
+    L.add(f'<rect x="300" y="620" width="480" height="800" fill="{L.lg((0, "#8a7a8a"), (1, "#5a4a5a"))}"/>')
+    L.add(f'<path d="M280 630 L540 520 L800 630 Z" fill="#4a1e18"/>')
+    if abierta:
+        L.add('<path d="M440 1420 L440 1080 C440 1010 640 1010 640 1080 L640 1420 Z" fill="#ffcf8a"/>')
+        L.add('<path d="M440 1420 L440 1080 C440 1040 470 1020 470 1020 L470 1420 Z" fill="#3a2210"/>')
+        L.add(L.luz(540, 1300, 260, 200, "#ffcf8a", 0.6))
+    else:
+        L.add(f'<path d="M440 1420 L440 1080 C440 1010 640 1010 640 1080 L640 1420 Z" fill="{L.lg((0, "#7a4a24"), (1, "#3a2210"))}"/>'
+              '<circle cx="610" cy="1250" r="10" fill="#e8c060"/>')
+    L.add('<rect x="380" y="760" width="90" height="110" fill="#ffd890" opacity="0.7"/><rect x="610" y="760" width="90" height="110" fill="#ffd890" opacity="0.25"/>')
+    L.add(f'<rect x="0" y="1420" width="{w}" height="{h - 1420}" fill="{L.lg((0, "#3a3440"), (1, "#141018"))}"/>')
+    for k in range(14):
+        y = 1430 + k * k * 2.6
+        L.add(f'<path d="M0 {y:.0f} L{w} {y:.0f}" stroke="#0a080c" stroke-width="2" opacity="0.5"/>')
+    L.add('<rect x="900" y="980" width="14" height="440" fill="#1a1414"/><path d="M880 960 L934 960 L924 1000 L890 1000 Z" fill="#2a2020"/>')
+    L.add(L.luz(907, 990, 220, 260, "#ffcf8a", 0.55))
+    L.add(L.oscuridad(540, 1100, 900, 1200, color="#03020a", op=0.55, medio=0.3))
+    return {"suelo": 1420}
+
+
+def generar_p2(dirsvg):
+    ilus.OUT = dirsvg
+    rosa_pie("rosa_pie", 0, "sonrisa", luz=dict(luz=(-0.7, -0.7), rim="#ffffff"))
+    rosa_pie("rosa_casco", 1, "sonrisa", casco=True, luz=dict(luz=(-0.5, -0.8), rim="#ffcf8a"))
+    _a(busto("rosa_cara", ROSA, "sonrisa", luz=dict(luz=(-0.7, -0.7), rim="#ffffff")))
+    _a(busto("rosa_casco_cara", ROSA, "sonrisa", casco=True, frontal="off", luz=dict(luz=(-0.5, -0.8), rim="#ffcf8a")))
+    de_pie("mateo_feliz", MATEO, 0, "sonrisa")
+    de_pie("mateo_plata", MATEO, 1, "sonrisa", luz=dict(luz=(-0.7, -0.7), rim="#ffffff"), frontal="off")
+    _a(busto("mateo_serio", MATEO, "pensativo", casco=True, frontal="on", luz=MINA))
+    _a(busto("mateo_susto", MATEO, "sorpresa", casco=False, luz=dict(luz=(-0.4, -0.9), rim="#9fc4ff")))
+    _a(busto("mateo_vela", MATEO, "cansado", casco=False, luz=ABAJO))
+    silueta("mateo_pie", "mateo_sombra")
+    casa_potosi()
+    for i, (k, nombre) in enumerate((({}, "bg_calle_noche"), ({"abierta": True}, "bg_calle_puerta"))):
+        L = IE.Lienzo(nombre, 1080, 1920, 9800 + i * 13)
+        bg_calle_noche(L, **k)
+        L.guardar(dirsvg, nombre)
+    return dirsvg
+
+
 def generar(dirsvg):
     T04.generar(dirsvg)
     ilus.OUT = dirsvg
