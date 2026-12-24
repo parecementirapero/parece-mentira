@@ -1,100 +1,100 @@
 {
- "generado": "2026-12-23T15:45:38+01:00",
+ "generado": "2026-12-24T15:46:26+01:00",
  "ejemplo": false,
  "youtubeExtra": {
-  "desde": "2026-11-25",
+  "desde": "2026-11-26",
   "paises": [
    [
     "MX",
-    28610,
-    13386
+    27864,
+    13029
    ],
    [
     "ES",
-    24734,
-    9074
+    23984,
+    8862
    ],
    [
     "AR",
-    11088,
-    5273
+    10728,
+    5146
    ],
    [
     "PE",
-    8074,
-    3735
+    7885,
+    3664
    ],
    [
     "CO",
-    7966,
-    3751
+    7670,
+    3542
    ],
    [
     "CL",
-    5915,
-    2876
+    5743,
+    2809
    ],
    [
     "VE",
-    3957,
-    2009
+    3778,
+    1921
    ],
    [
     "EC",
-    3060,
-    1290
-   ],
-   [
-    "US",
-    2273,
-    976
+    2936,
+    1249
    ],
    [
     "DO",
-    2270,
-    1215
+    2215,
+    1195
+   ],
+   [
+    "US",
+    2174,
+    944
    ]
   ],
   "dispositivos": [
    [
     "MOBILE",
-    61821
+    59641
    ],
    [
     "TV",
-    40101
+    39093
    ],
    [
     "TABLET",
-    7866
+    7589
    ],
    [
     "DESKTOP",
-    3395
+    3317
    ]
   ],
   "suscritos": [
    [
     "UNSUBSCRIBED",
-    113090,
-    72.74
+    109563,
+    73.12
    ],
    [
     "SUBSCRIBED",
-    227,
-    52.910000000000004
+    207,
+    50.49
    ]
   ],
   "edadGenero": [
    [
     "age13-17",
     "female",
-    1.6
+    1.5
    ],
    [
     "age13-17",
     "male",
-    5.8
+    5.7
    ],
    [
     "age18-24",
@@ -104,7 +104,7 @@
    [
     "age18-24",
     "male",
-    10.9
+    11
    ],
    [
     "age18-24",
@@ -114,12 +114,12 @@
    [
     "age25-34",
     "female",
-    10
+    9.9
    ],
    [
     "age25-34",
     "male",
-    23.9
+    24
    ],
    [
     "age25-34",
@@ -139,12 +139,12 @@
    [
     "age45-54",
     "female",
-    5.1
+    5
    ],
    [
     "age45-54",
     "male",
-    8.3
+    8.4
    ],
    [
     "age55-64",
@@ -170,27 +170,27 @@
   "fuentes": [
    [
     "Feed de Shorts",
-    107734
+    104395
    ],
    [
     "Búsqueda",
-    3841
+    3701
    ],
    [
     "Otras páginas de YouTube",
-    799
+    783
    ],
    [
     "Página del canal",
-    528
+    525
    ],
    [
     "Suscripciones",
-    314
+    268
    ],
    [
     "Directo / otros",
-    37
+    34
    ],
    [
     "Notificaciones",
@@ -220,34 +220,34 @@
   "sistemas": [
    [
     "ANDROID",
-    77848
+    75174
    ],
    [
     "IOS",
-    7504
+    7307
    ],
    [
     "SMART_TV",
-    7331
+    7168
    ],
    [
     "ROKUOS",
-    5334
+    5194
    ],
    [
     "WEBOS",
-    4826
+    4738
    ],
    [
     "WINDOWS",
-    2926
+    2862
    ]
   ]
  },
  "canal": "Parece Mentira",
  "canalTotales": {
   "suscriptores": 180,
-  "vistas": 206515,
+  "vistas": 206523,
   "videos": 73
  },
  "videos": [
@@ -258,7 +258,7 @@
    "fecha": "2026-11-15",
    "hora": "17:38",
    "duracion": 48,
-   "vistas": 13697,
+   "vistas": 13700,
    "likes": 133,
    "comentarios": 0,
    "compartidos": 0,
@@ -824,9 +824,13 @@
     [
      "2026-12-20",
      2
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 910.1,
+   "horasPublicado": 934.1,
    "lote": "prueba-v2-huellas-luna",
    "etiquetas": {
     "tema": "Espacio",
@@ -1510,9 +1514,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 904.0,
+   "horasPublicado": 928.0,
    "lote": "2026-11-15-tarde",
    "etiquetas": {
     "tema": "Histórico",
@@ -2171,9 +2179,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 903.9,
+   "horasPublicado": 928.0,
    "lote": "2026-11-15-tarde",
    "etiquetas": {
     "tema": "Misterio",
@@ -2259,7 +2271,7 @@
    "fecha": "2026-11-16",
    "hora": "20:51",
    "duracion": 55,
-   "vistas": 7073,
+   "vistas": 7074,
    "likes": 69,
    "comentarios": 0,
    "compartidos": 1,
@@ -2820,9 +2832,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 882.9,
+   "horasPublicado": 906.9,
    "lote": "prueba-luna-densa",
    "etiquetas": {
     "tema": "Ciencia",
@@ -3506,9 +3522,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 881.6,
+   "horasPublicado": 905.6,
    "lote": "2026-11-16-tarde",
    "etiquetas": {
     "tema": "Cotidiano",
@@ -4198,9 +4218,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 880.5,
+   "horasPublicado": 904.5,
    "lote": "2026-11-16-tarde",
    "etiquetas": {
     "tema": "Cotidiano",
@@ -4865,9 +4889,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 879.5,
+   "horasPublicado": 903.5,
    "lote": "2026-11-16-tarde",
    "etiquetas": {
     "tema": "Histórico",
@@ -5507,9 +5535,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 870.7,
+   "horasPublicado": 894.7,
    "lote": null,
    "etiquetas": {
     "tema": "Ciencia",
@@ -6164,9 +6196,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 869.7,
+   "horasPublicado": 893.7,
    "lote": null,
    "etiquetas": {
     "tema": "Espacio",
@@ -6825,9 +6861,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 868.7,
+   "horasPublicado": 892.7,
    "lote": null,
    "etiquetas": {
     "tema": "Misterio",
@@ -7493,9 +7533,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 856.8,
+   "horasPublicado": 880.8,
    "lote": "2026-11-17-tarde",
    "etiquetas": {
     "tema": "Ciencia",
@@ -8013,8 +8057,8 @@
     ]
    ],
    "fuentes": {
-    "Feed de Shorts": 96.2,
-    "Búsqueda": 2.2,
+    "Feed de Shorts": 96.1,
+    "Búsqueda": 2.3,
     "Página del canal": 1.2,
     "Hashtags": 0.3,
     "Directo / otros": 0.1
@@ -8151,9 +8195,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     1
     ]
    ],
-   "horasPublicado": 847.0,
+   "horasPublicado": 871.1,
    "lote": "2026-11-18-manana",
    "etiquetas": {
     "tema": "Espacio",
@@ -8371,9 +8419,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 845.9,
+   "horasPublicado": 869.9,
    "lote": "2026-11-18-manana",
    "etiquetas": {
     "tema": "Histórico",
@@ -8945,9 +8997,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 844.9,
+   "horasPublicado": 868.9,
    "lote": "2026-11-18-manana",
    "etiquetas": {
     "tema": "Ciencia",
@@ -9520,9 +9576,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 841.0,
+   "horasPublicado": 865.0,
    "lote": "2026-11-17-tarde",
    "etiquetas": {
     "tema": "Cotidiano",
@@ -10177,9 +10237,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 831.3,
+   "horasPublicado": 855.3,
    "lote": "2026-11-18-tarde",
    "etiquetas": {
     "tema": "Sin etiquetar",
@@ -10814,9 +10878,13 @@
     [
      "2026-12-20",
      1
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 811.4,
+   "horasPublicado": 835.4,
    "lote": "2026-11-19-extra",
    "etiquetas": {
     "tema": "Ciencia",
@@ -11469,9 +11537,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 810.3,
+   "horasPublicado": 834.3,
    "lote": "2026-11-19-extra",
    "etiquetas": {
     "tema": "Histórico",
@@ -12038,9 +12110,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 809.3,
+   "horasPublicado": 833.3,
    "lote": "2026-11-19-extra",
    "etiquetas": {
     "tema": "Histórico",
@@ -12686,9 +12762,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 795.0,
+   "horasPublicado": 819.0,
    "lote": "2026-11-18-tarde",
    "etiquetas": {
     "tema": "Espacio",
@@ -13349,9 +13429,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 793.9,
+   "horasPublicado": 817.9,
    "lote": "2026-11-18-tarde",
    "etiquetas": {
     "tema": "Cotidiano",
@@ -14029,9 +14113,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 771.8,
+   "horasPublicado": 795.8,
    "lote": "2026-11-20-tarde",
    "etiquetas": {
     "tema": "Ciencia",
@@ -14683,9 +14771,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 746.8,
+   "horasPublicado": 770.8,
    "lote": "2026-11-22-manana",
    "etiquetas": {
     "tema": "Histórico",
@@ -15326,9 +15418,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 745.8,
+   "horasPublicado": 769.8,
    "lote": "2026-11-22-manana",
    "etiquetas": {
     "tema": "Espacio",
@@ -15448,7 +15544,7 @@
    "fecha": "2026-11-22",
    "hora": "15:00",
    "duracion": 50,
-   "vistas": 5011,
+   "vistas": 5012,
    "likes": 43,
    "comentarios": 3,
    "compartidos": 0,
@@ -15984,9 +16080,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 744.8,
+   "horasPublicado": 768.8,
    "lote": "2026-11-22-manana",
    "etiquetas": {
     "tema": "Ciencia",
@@ -16645,9 +16745,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 720.8,
+   "horasPublicado": 744.8,
    "lote": "2026-11-22-tarde",
    "etiquetas": {
     "tema": "Ciencia",
@@ -17310,9 +17414,13 @@
     [
      "2026-12-20",
      1
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 719.8,
+   "horasPublicado": 743.8,
    "lote": "2026-11-22-tarde",
    "etiquetas": {
     "tema": "Ciencia",
@@ -17972,9 +18080,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 718.8,
+   "horasPublicado": 742.9,
    "lote": "2026-11-22-tarde",
    "etiquetas": {
     "tema": "Sin etiquetar",
@@ -18614,9 +18726,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 710.4,
+   "horasPublicado": 734.4,
    "lote": "2026-11-23-tarde",
    "etiquetas": {
     "tema": "Ciencia",
@@ -19228,9 +19344,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 701.8,
+   "horasPublicado": 725.8,
    "lote": "2026-11-23-tarde",
    "etiquetas": {
     "tema": "Espacio",
@@ -19850,9 +19970,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 700.3,
+   "horasPublicado": 724.3,
    "lote": null,
    "etiquetas": {
     "tema": "Ciencia"
@@ -20404,9 +20528,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 699.8,
+   "horasPublicado": 723.8,
    "lote": "2026-11-23-tarde",
    "etiquetas": {
     "tema": "Sin etiquetar",
@@ -21043,9 +21171,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 687.5,
+   "horasPublicado": 711.5,
    "lote": "2026-11-24-tarde",
    "etiquetas": {
     "tema": "Cotidiano",
@@ -21675,9 +21807,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 677.8,
+   "horasPublicado": 701.8,
    "lote": "2026-11-24-tarde",
    "etiquetas": {
     "tema": "Espacio",
@@ -22293,9 +22429,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 675.8,
+   "horasPublicado": 699.8,
    "lote": "2026-11-24-tarde",
    "etiquetas": {
     "tema": "Histórico",
@@ -22938,9 +23078,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 652.8,
+   "horasPublicado": 676.8,
    "lote": "2026-11-25-manana",
    "etiquetas": {
     "tema": "Espacio",
@@ -23582,9 +23726,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 651.8,
+   "horasPublicado": 675.8,
    "lote": "2026-11-25-manana",
    "etiquetas": {
     "tema": "Cotidiano",
@@ -23682,13 +23830,13 @@
    "fecha": "2026-11-26",
    "hora": "13:00",
    "duracion": 56,
-   "vistas": 6384,
+   "vistas": 6385,
    "likes": 123,
    "comentarios": 3,
    "compartidos": 4,
    "subs": 1,
-   "vistasEnganchadas": 3365,
-   "minutosVistos": 2807,
+   "vistasEnganchadas": 3366,
+   "minutosVistos": 2808,
    "duracionMedia": 46,
    "pctVisto": 83.9,
    "retencion3s": 127.5,
@@ -23719,7 +23867,7 @@
     ],
     [
      0.07,
-     124.6
+     124.5
     ],
     [
      0.08,
@@ -23835,7 +23983,7 @@
     ],
     [
      0.36,
-     85.1
+     85.2
     ],
     [
      0.37,
@@ -23983,7 +24131,7 @@
     ],
     [
      0.73,
-     76.9
+     77.0
     ],
     [
      0.74,
@@ -24031,7 +24179,7 @@
     ],
     [
      0.85,
-     73.9
+     74.0
     ],
     [
      0.86,
@@ -24075,7 +24223,7 @@
     ],
     [
      0.96,
-     68.0
+     68.1
     ],
     [
      0.97,
@@ -24097,7 +24245,7 @@
    "fuentes": {
     "Feed de Shorts": 96.6,
     "Otras páginas de YouTube": 1.7,
-    "Búsqueda": 1.5,
+    "Búsqueda": 1.6,
     "Página del canal": 0.1,
     "Externo": 0.0,
     "Hashtags": 0.0,
@@ -24204,9 +24352,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     2
     ]
    ],
-   "horasPublicado": 650.8,
+   "horasPublicado": 674.8,
    "lote": "2026-11-25-manana",
    "etiquetas": {
     "tema": "Histórico",
@@ -24853,9 +25005,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 649.9,
+   "horasPublicado": 673.9,
    "lote": "2026-11-25-tarde",
    "etiquetas": {
     "tema": "Cotidiano",
@@ -25451,9 +25607,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 647.8,
+   "horasPublicado": 671.8,
    "lote": "2026-11-25-tarde",
    "etiquetas": {
     "tema": "Histórico",
@@ -25949,7 +26109,7 @@
     ]
    ],
    "fuentes": {
-    "Feed de Shorts": 96.3,
+    "Feed de Shorts": 96.2,
     "Búsqueda": 2.5,
     "Página del canal": 0.6,
     "Suscripciones": 0.3,
@@ -26055,9 +26215,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     1
     ]
    ],
-   "horasPublicado": 645.8,
+   "horasPublicado": 669.8,
    "lote": "2026-11-25-tarde",
    "etiquetas": {
     "tema": "Espacio",
@@ -26671,9 +26835,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 602.9,
+   "horasPublicado": 626.9,
    "lote": "2026-11-28-manana",
    "etiquetas": {
     "tema": "Ciencia",
@@ -27279,9 +27447,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 601.8,
+   "horasPublicado": 625.9,
    "lote": "2026-11-28-manana",
    "etiquetas": {
     "tema": "Histórico",
@@ -27895,9 +28067,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 600.8,
+   "horasPublicado": 624.9,
    "lote": "2026-11-28-manana",
    "etiquetas": {
     "tema": "Ciencia",
@@ -28519,9 +28695,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 551.1,
+   "horasPublicado": 575.1,
    "lote": "2026-11-27-tarde",
    "etiquetas": {
     "tema": "Ciencia",
@@ -29113,9 +29293,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 550.1,
+   "horasPublicado": 574.1,
    "lote": "2026-11-27-tarde",
    "etiquetas": {
     "tema": "Ciencia",
@@ -29721,9 +29905,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 549.1,
+   "horasPublicado": 573.1,
    "lote": "2026-11-27-tarde",
    "etiquetas": {
     "tema": "Cotidiano",
@@ -30343,9 +30531,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 548.6,
+   "horasPublicado": 572.6,
    "lote": null,
    "etiquetas": {
     "tema": "Sin etiquetar"
@@ -30849,9 +31041,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 475.9,
+   "horasPublicado": 499.9,
    "lote": "2026-11-28-tarde",
    "etiquetas": {
     "tema": "Ciencia",
@@ -30960,7 +31156,7 @@
    "comentarios": 0,
    "compartidos": 0,
    "subs": 1,
-   "vistasEnganchadas": 1284,
+   "vistasEnganchadas": 1285,
    "minutosVistos": 923,
    "duracionMedia": 33,
    "pctVisto": 68.5,
@@ -31004,19 +31200,19 @@
     ],
     [
      0.1,
-     109.7
+     109.6
     ],
     [
      0.11,
-     107.6
+     107.5
     ],
     [
      0.12,
-     106.8
+     106.7
     ],
     [
      0.13,
-     104.2
+     104.1
     ],
     [
      0.14,
@@ -31024,31 +31220,31 @@
     ],
     [
      0.15,
-     99.5
+     99.4
     ],
     [
      0.16,
-     98.2
+     98.1
     ],
     [
      0.17,
-     97.0
+     96.9
     ],
     [
      0.18,
-     95.6
+     95.5
     ],
     [
      0.19,
-     95.3
+     95.2
     ],
     [
      0.2,
-     95.0
+     94.9
     ],
     [
      0.21,
-     94.2
+     94.1
     ],
     [
      0.22,
@@ -31060,7 +31256,7 @@
     ],
     [
      0.24,
-     91.7
+     91.6
     ],
     [
      0.25,
@@ -31072,7 +31268,7 @@
     ],
     [
      0.27,
-     87.5
+     87.4
     ],
     [
      0.28,
@@ -31092,15 +31288,15 @@
     ],
     [
      0.32,
-     81.3
+     81.2
     ],
     [
      0.33,
-     80.3
+     80.2
     ],
     [
      0.34,
-     79.7
+     79.6
     ],
     [
      0.35,
@@ -31108,7 +31304,7 @@
     ],
     [
      0.36,
-     77.8
+     77.7
     ],
     [
      0.37,
@@ -31116,11 +31312,11 @@
     ],
     [
      0.38,
-     74.3
+     74.2
     ],
     [
      0.39,
-     72.2
+     72.1
     ],
     [
      0.4,
@@ -31132,11 +31328,11 @@
     ],
     [
      0.42,
-     67.6
+     67.5
     ],
     [
      0.43,
-     67.1
+     67.0
     ],
     [
      0.44,
@@ -31152,7 +31348,7 @@
     ],
     [
      0.47,
-     62.1
+     62.0
     ],
     [
      0.48,
@@ -31172,15 +31368,15 @@
     ],
     [
      0.52,
-     59.7
+     59.6
     ],
     [
      0.53,
-     59.7
+     59.6
     ],
     [
      0.54,
-     59.2
+     59.1
     ],
     [
      0.55,
@@ -31188,11 +31384,11 @@
     ],
     [
      0.56,
-     58.6
+     58.5
     ],
     [
      0.57,
-     58.3
+     58.2
     ],
     [
      0.58,
@@ -31200,7 +31396,7 @@
     ],
     [
      0.59,
-     57.5
+     57.4
     ],
     [
      0.6,
@@ -31208,11 +31404,11 @@
     ],
     [
      0.61,
-     56.7
+     56.6
     ],
     [
      0.62,
-     56.5
+     56.4
     ],
     [
      0.63,
@@ -31220,7 +31416,7 @@
     ],
     [
      0.64,
-     56.4
+     56.3
     ],
     [
      0.65,
@@ -31228,7 +31424,7 @@
     ],
     [
      0.66,
-     55.7
+     55.6
     ],
     [
      0.67,
@@ -31244,7 +31440,7 @@
     ],
     [
      0.7,
-     53.2
+     53.1
     ],
     [
      0.71,
@@ -31272,15 +31468,15 @@
     ],
     [
      0.77,
-     52.0
+     51.9
     ],
     [
      0.78,
-     52.0
+     51.9
     ],
     [
      0.79,
-     51.8
+     51.7
     ],
     [
      0.8,
@@ -31288,11 +31484,11 @@
     ],
     [
      0.81,
-     50.9
+     50.8
     ],
     [
      0.82,
-     50.5
+     50.4
     ],
     [
      0.83,
@@ -31332,7 +31528,7 @@
     ],
     [
      0.92,
-     42.7
+     42.6
     ],
     [
      0.93,
@@ -31348,7 +31544,7 @@
     ],
     [
      0.96,
-     37.5
+     37.4
     ],
     [
      0.97,
@@ -31360,11 +31556,11 @@
     ],
     [
      0.99,
-     22.7
+     22.6
     ],
     [
      1,
-     22.7
+     22.6
     ]
    ],
    "fuentes": {
@@ -31448,9 +31644,13 @@
     [
      "2026-12-20",
      1
+    ],
+    [
+     "2026-12-21",
+     2
     ]
    ],
-   "horasPublicado": 474.8,
+   "horasPublicado": 498.9,
    "lote": "2026-11-28-tarde",
    "etiquetas": {
     "tema": "Espacio",
@@ -32049,9 +32249,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 473.8,
+   "horasPublicado": 497.9,
    "lote": "2026-11-28-tarde",
    "etiquetas": {
     "tema": "Cotidiano",
@@ -32175,15 +32379,15 @@
    "comentarios": 0,
    "compartidos": 1,
    "subs": 5,
-   "vistasEnganchadas": 3007,
-   "minutosVistos": 2612,
+   "vistasEnganchadas": 3008,
+   "minutosVistos": 2613,
    "duracionMedia": 44,
    "pctVisto": 76.2,
    "retencion3s": 113.7,
    "curva": [
     [
      0.01,
-     124.3
+     124.4
     ],
     [
      0.02,
@@ -32207,15 +32411,15 @@
     ],
     [
      0.07,
-     112.7
+     112.6
     ],
     [
      0.08,
-     111.1
+     111.0
     ],
     [
      0.09,
-     106.9
+     106.8
     ],
     [
      0.1,
@@ -32383,7 +32587,7 @@
     ],
     [
      0.51,
-     76.1
+     76.2
     ],
     [
      0.52,
@@ -32419,19 +32623,19 @@
     ],
     [
      0.6,
-     71.0
+     71.1
     ],
     [
      0.61,
-     70.5
+     70.6
     ],
     [
      0.62,
-     70.2
+     70.3
     ],
     [
      0.63,
-     69.8
+     69.9
     ],
     [
      0.64,
@@ -32535,7 +32739,7 @@
     ],
     [
      0.89,
-     59.6
+     59.7
     ],
     [
      0.9,
@@ -32543,7 +32747,7 @@
     ],
     [
      0.91,
-     58.9
+     59.0
     ],
     [
      0.92,
@@ -32563,7 +32767,7 @@
     ],
     [
      0.96,
-     52.5
+     52.6
     ],
     [
      0.97,
@@ -32571,11 +32775,11 @@
     ],
     [
      0.98,
-     43.8
+     43.9
     ],
     [
      0.99,
-     35.7
+     35.8
     ],
     [
      1,
@@ -32655,9 +32859,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     2
     ]
    ],
-   "horasPublicado": 430.9,
+   "horasPublicado": 454.9,
    "lote": "2026-11-29-tarde",
    "etiquetas": {
     "tema": "Histórico",
@@ -33270,9 +33478,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 429.8,
+   "horasPublicado": 453.9,
    "lote": "2026-11-29-tarde",
    "etiquetas": {
     "tema": "Espacio",
@@ -33859,9 +34071,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 428.8,
+   "horasPublicado": 452.9,
    "lote": "2026-11-29-tarde",
    "etiquetas": {
     "tema": "Ciencia",
@@ -34444,9 +34660,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 396.9,
+   "horasPublicado": 420.9,
    "lote": "2026-12-02-tarde",
    "etiquetas": {
     "tema": "Ciencia",
@@ -34545,13 +34765,13 @@
    "fecha": "2026-12-07",
    "hora": "12:00",
    "duracion": 49,
-   "vistas": 30400,
+   "vistas": 30403,
    "likes": 919,
    "comentarios": 13,
    "compartidos": 1,
    "subs": 38,
-   "vistasEnganchadas": 16260,
-   "minutosVistos": 14415,
+   "vistasEnganchadas": 16262,
+   "minutosVistos": 14417,
    "duracionMedia": 43,
    "pctVisto": 88.7,
    "retencion3s": 130.9,
@@ -34590,7 +34810,7 @@
     ],
     [
      0.09,
-     126.9
+     127.0
     ],
     [
      0.1,
@@ -34634,11 +34854,11 @@
     ],
     [
      0.2,
-     106.8
+     106.9
     ],
     [
      0.21,
-     105.8
+     105.9
     ],
     [
      0.22,
@@ -34706,7 +34926,7 @@
     ],
     [
      0.38,
-     88.5
+     88.6
     ],
     [
      0.39,
@@ -34746,7 +34966,7 @@
     ],
     [
      0.48,
-     83.1
+     83.2
     ],
     [
      0.49,
@@ -34878,7 +35098,7 @@
     ],
     [
      0.81,
-     74.1
+     74.2
     ],
     [
      0.82,
@@ -34938,7 +35158,7 @@
     ],
     [
      0.96,
-     67.6
+     67.7
     ],
     [
      0.97,
@@ -35024,9 +35244,13 @@
     [
      "2026-12-20",
      4
+    ],
+    [
+     "2026-12-21",
+     6
     ]
    ],
-   "horasPublicado": 387.8,
+   "horasPublicado": 411.8,
    "lote": "2026-12-02-tarde",
    "etiquetas": {
     "tema": "Espacio",
@@ -35652,9 +35876,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 381.8,
+   "horasPublicado": 405.8,
    "lote": "2026-12-02-tarde",
    "etiquetas": {
     "tema": "Histórico",
@@ -36243,9 +36471,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 356.5,
+   "horasPublicado": 380.6,
    "lote": null,
    "etiquetas": {
     "tema": "Espacio",
@@ -36339,7 +36571,7 @@
    "fecha": "2026-12-08",
    "hora": "20:15",
    "duracion": 49,
-   "vistas": 1314,
+   "vistas": 1315,
    "likes": 16,
    "comentarios": 1,
    "compartidos": 0,
@@ -36809,9 +37041,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 355.5,
+   "horasPublicado": 379.5,
    "lote": null,
    "etiquetas": {
     "tema": "Ciencia",
@@ -37395,9 +37631,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 354.5,
+   "horasPublicado": 378.5,
    "lote": null,
    "etiquetas": {
     "tema": "Histórico",
@@ -37979,9 +38219,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 333.8,
+   "horasPublicado": 357.8,
    "lote": "2026-11-20-manana",
    "etiquetas": {
     "tema": "Ciencia",
@@ -38561,9 +38805,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 332.8,
+   "horasPublicado": 356.8,
    "lote": "2026-11-20-manana",
    "etiquetas": {
     "tema": "Ciencia",
@@ -39122,9 +39370,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 331.8,
+   "horasPublicado": 355.8,
    "lote": "2026-11-20-manana",
    "etiquetas": {
     "tema": "Histórico",
@@ -39680,9 +39932,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 314.9,
+   "horasPublicado": 338.9,
    "lote": "2026-12-01-tarde",
    "etiquetas": {
     "tema": "Espacio",
@@ -40237,9 +40493,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 313.8,
+   "horasPublicado": 337.8,
    "lote": "2026-12-01-tarde",
    "etiquetas": {
     "tema": "Ciencia",
@@ -40810,9 +41070,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 312.8,
+   "horasPublicado": 336.8,
    "lote": "2026-12-01-tarde",
    "etiquetas": {
     "tema": "Sin etiquetar",
@@ -41365,9 +41629,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 286.2,
+   "horasPublicado": 310.2,
    "lote": "2026-11-20-tarde",
    "etiquetas": {
     "tema": "Ciencia",
@@ -41375,7 +41643,7 @@
    },
    "tema": "Ciencia",
    "audiencia": {
-    "hasta": "2026-12-23",
+    "hasta": "2026-12-24",
     "vistas": 996,
     "edadGenero": [
      [
@@ -41928,9 +42196,13 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 285.2,
+   "horasPublicado": 309.2,
    "lote": "2026-11-17-tarde",
    "etiquetas": {
     "tema": "Espacio",
@@ -41938,7 +42210,7 @@
    },
    "tema": "Espacio",
    "audiencia": {
-    "hasta": "2026-12-23",
+    "hasta": "2026-12-24",
     "vistas": 1356,
     "edadGenero": [
      [
@@ -42453,9 +42725,13 @@
     [
      "2026-12-20",
      3
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 140.6,
+   "horasPublicado": 164.7,
    "lote": "2026-12-04-tarde",
    "etiquetas": {
     "tema": "Ciencia",
@@ -42469,7 +42745,7 @@
    },
    "tema": "Ciencia",
    "audiencia": {
-    "hasta": "2026-12-23",
+    "hasta": "2026-12-24",
     "vistas": 1283,
     "edadGenero": [
      [
@@ -42976,14 +43252,18 @@
     ],
     [
      "2026-12-19",
-     32
+     31
     ],
     [
      "2026-12-20",
      6
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 139.7,
+   "horasPublicado": 163.7,
    "lote": "2026-12-04-tarde",
    "etiquetas": {
     "tema": "Ciencia",
@@ -42997,7 +43277,7 @@
    },
    "tema": "Ciencia",
    "audiencia": {
-    "hasta": "2026-12-23",
+    "hasta": "2026-12-24",
     "vistas": 3063,
     "edadGenero": [
      [
@@ -43541,9 +43821,13 @@
     [
      "2026-12-20",
      2
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 138.7,
+   "horasPublicado": 162.7,
    "lote": "2026-12-04-tarde",
    "etiquetas": {
     "tema": "Histórico",
@@ -43557,7 +43841,7 @@
    },
    "tema": "Histórico",
    "audiencia": {
-    "hasta": "2026-12-23",
+    "hasta": "2026-12-24",
     "vistas": 1020,
     "edadGenero": [
      [
@@ -43627,7 +43911,7 @@
    "fecha": "2026-12-18",
    "hora": "14:18",
    "duracion": 114,
-   "vistas": 1242,
+   "vistas": 1243,
    "likes": 21,
    "comentarios": 1,
    "compartidos": 0,
@@ -44058,9 +44342,13 @@
     [
      "2026-12-20",
      9
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ],
-   "horasPublicado": 121.4,
+   "horasPublicado": 145.5,
    "lote": "serie-el-tio",
    "etiquetas": {
     "tema": "Misterio",
@@ -44076,7 +44364,7 @@
    },
    "tema": "Misterio",
    "audiencia": {
-    "hasta": "2026-12-23",
+    "hasta": "2026-12-24",
     "vistas": 983,
     "edadGenero": [
      [
@@ -44161,7 +44449,7 @@
    "fecha": "2026-12-19",
    "hora": "17:54",
    "duracion": 110,
-   "vistas": 1209,
+   "vistas": 1210,
    "likes": 16,
    "comentarios": 0,
    "compartidos": 0,
@@ -44574,8 +44862,8 @@
     ]
    ],
    "fuentes": {
-    "Feed de Shorts": 91.9,
-    "Búsqueda": 3.8,
+    "Feed de Shorts": 91.6,
+    "Búsqueda": 4.1,
     "Página del canal": 3.7,
     "Directo / otros": 0.3,
     "Suscripciones": 0.2,
@@ -44584,14 +44872,18 @@
    "vistasDia": [
     [
      "2026-12-19",
-     1196
+     1195
     ],
     [
      "2026-12-20",
      10
+    ],
+    [
+     "2026-12-21",
+     3
     ]
    ],
-   "horasPublicado": 93.8,
+   "horasPublicado": 117.9,
    "lote": "serie-el-tio",
    "etiquetas": {
     "tema": "Misterio",
@@ -44608,7 +44900,7 @@
    },
    "tema": "Misterio",
    "audiencia": {
-    "hasta": "2026-12-23",
+    "hasta": "2026-12-24",
     "vistas": 1013,
     "edadGenero": [
      [
@@ -45026,7 +45318,7 @@
   },
   {
    "fecha": "2026-12-19",
-   "vistas": 1533,
+   "vistas": 1531,
    "minutos": 655,
    "subs": 2,
    "likes": 17
@@ -45037,13 +45329,20 @@
    "minutos": 11,
    "subs": 0,
    "likes": 1
+  },
+  {
+   "fecha": "2026-12-21",
+   "vistas": 17,
+   "minutos": 5,
+   "subs": 0,
+   "likes": 0
   }
  ],
  "tiktok": {
   "cuenta": "Parece Mentira",
   "totales": {
    "seguidores": 37,
-   "likes": 2748,
+   "likes": 2746,
    "videos": 65
   },
   "videos": [
@@ -45054,7 +45353,7 @@
     "fecha": "2026-11-15",
     "hora": "17:46",
     "duracion": 47,
-    "vistas": 630,
+    "vistas": 635,
     "likes": 20,
     "comentarios": 0,
     "compartidos": 0
@@ -45078,7 +45377,7 @@
     "fecha": "2026-11-16",
     "hora": "22:19",
     "duracion": 54,
-    "vistas": 245,
+    "vistas": 246,
     "likes": 8,
     "comentarios": 0,
     "compartidos": 0
@@ -45090,7 +45389,7 @@
     "fecha": "2026-11-16",
     "hora": "22:18",
     "duracion": 57,
-    "vistas": 299,
+    "vistas": 301,
     "likes": 19,
     "comentarios": 1,
     "compartidos": 4
@@ -45102,7 +45401,7 @@
     "fecha": "2026-11-16",
     "hora": "20:59",
     "duracion": 54,
-    "vistas": 298,
+    "vistas": 299,
     "likes": 10,
     "comentarios": 0,
     "compartidos": 0
@@ -45138,7 +45437,7 @@
     "fecha": "2026-11-17",
     "hora": "11:25",
     "duracion": 58,
-    "vistas": 62,
+    "vistas": 63,
     "likes": 3,
     "comentarios": 1,
     "compartidos": 0
@@ -45174,7 +45473,7 @@
     "fecha": "2026-11-18",
     "hora": "17:21",
     "duracion": 59,
-    "vistas": 231,
+    "vistas": 234,
     "likes": 10,
     "comentarios": 1,
     "compartidos": 0
@@ -45198,7 +45497,7 @@
     "fecha": "2026-11-18",
     "hora": "17:15",
     "duracion": 59,
-    "vistas": 254,
+    "vistas": 256,
     "likes": 8,
     "comentarios": 1,
     "compartidos": 0
@@ -45258,7 +45557,7 @@
     "fecha": "2026-11-19",
     "hora": "20:57",
     "duracion": 58,
-    "vistas": 259,
+    "vistas": 261,
     "likes": 10,
     "comentarios": 0,
     "compartidos": 0
@@ -45270,8 +45569,8 @@
     "fecha": "2026-11-19",
     "hora": "20:54",
     "duracion": 58,
-    "vistas": 283,
-    "likes": 9,
+    "vistas": 284,
+    "likes": 8,
     "comentarios": 0,
     "compartidos": 5
    },
@@ -45318,7 +45617,7 @@
     "fecha": "2026-11-22",
     "hora": "15:00",
     "duracion": 49,
-    "vistas": 4272,
+    "vistas": 4283,
     "likes": 217,
     "comentarios": 15,
     "compartidos": 7
@@ -45342,7 +45641,7 @@
     "fecha": "2026-11-22",
     "hora": "13:00",
     "duracion": 53,
-    "vistas": 1215,
+    "vistas": 1219,
     "likes": 49,
     "comentarios": 3,
     "compartidos": 3
@@ -45354,7 +45653,7 @@
     "fecha": "2026-11-23",
     "hora": "16:55",
     "duracion": 58,
-    "vistas": 4546,
+    "vistas": 4566,
     "likes": 69,
     "comentarios": 35,
     "compartidos": 1
@@ -45378,7 +45677,7 @@
     "fecha": "2026-11-23",
     "hora": "15:25",
     "duracion": 50,
-    "vistas": 1043,
+    "vistas": 1044,
     "likes": 59,
     "comentarios": 0,
     "compartidos": 0
@@ -45474,7 +45773,7 @@
     "fecha": "2026-11-24",
     "hora": "01:26",
     "duracion": 51,
-    "vistas": 245,
+    "vistas": 247,
     "likes": 8,
     "comentarios": 0,
     "compartidos": 0
@@ -45522,7 +45821,7 @@
     "fecha": "2026-11-30",
     "hora": "19:15",
     "duracion": 59,
-    "vistas": 1363,
+    "vistas": 1364,
     "likes": 69,
     "comentarios": 0,
     "compartidos": 3
@@ -45546,8 +45845,8 @@
     "fecha": "2026-11-30",
     "hora": "17:40",
     "duracion": 58,
-    "vistas": 956,
-    "likes": 36,
+    "vistas": 959,
+    "likes": 35,
     "comentarios": 0,
     "compartidos": 0
    },
@@ -45570,7 +45869,7 @@
     "fecha": "2026-12-03",
     "hora": "21:55",
     "duracion": 49,
-    "vistas": 2752,
+    "vistas": 2754,
     "likes": 100,
     "comentarios": 0,
     "compartidos": 19
@@ -45582,7 +45881,7 @@
     "fecha": "2026-12-03",
     "hora": "20:55",
     "duracion": 48,
-    "vistas": 1306,
+    "vistas": 1307,
     "likes": 43,
     "comentarios": 1,
     "compartidos": 1
@@ -45606,7 +45905,7 @@
     "fecha": "2026-12-05",
     "hora": "18:55",
     "duracion": 49,
-    "vistas": 3145,
+    "vistas": 3150,
     "likes": 113,
     "comentarios": 8,
     "compartidos": 2
@@ -45618,7 +45917,7 @@
     "fecha": "2026-12-05",
     "hora": "17:55",
     "duracion": 54,
-    "vistas": 2388,
+    "vistas": 2393,
     "likes": 58,
     "comentarios": 2,
     "compartidos": 4
@@ -45630,7 +45929,7 @@
     "fecha": "2026-12-05",
     "hora": "16:53",
     "duracion": 57,
-    "vistas": 2798,
+    "vistas": 2799,
     "likes": 111,
     "comentarios": 0,
     "compartidos": 3
@@ -45654,7 +45953,7 @@
     "fecha": "2026-12-07",
     "hora": "12:00",
     "duracion": 48,
-    "vistas": 2814,
+    "vistas": 2816,
     "likes": 119,
     "comentarios": 2,
     "compartidos": 5
@@ -45666,7 +45965,7 @@
     "fecha": "2026-12-07",
     "hora": "02:58",
     "duracion": 57,
-    "vistas": 735,
+    "vistas": 736,
     "likes": 14,
     "comentarios": 0,
     "compartidos": 0
@@ -45678,7 +45977,7 @@
     "fecha": "2026-12-08",
     "hora": "21:15",
     "duracion": 54,
-    "vistas": 2063,
+    "vistas": 2066,
     "likes": 80,
     "comentarios": 3,
     "compartidos": 1
@@ -45690,7 +45989,7 @@
     "fecha": "2026-12-08",
     "hora": "20:15",
     "duracion": 48,
-    "vistas": 1750,
+    "vistas": 1751,
     "likes": 88,
     "comentarios": 1,
     "compartidos": 2
@@ -45702,7 +46001,7 @@
     "fecha": "2026-12-08",
     "hora": "19:41",
     "duracion": 47,
-    "vistas": 1647,
+    "vistas": 1648,
     "likes": 64,
     "comentarios": 1,
     "compartidos": 0
@@ -45726,7 +46025,7 @@
     "fecha": "2026-12-09",
     "hora": "19:00",
     "duracion": 56,
-    "vistas": 2252,
+    "vistas": 2254,
     "likes": 74,
     "comentarios": 0,
     "compartidos": 2
@@ -45738,7 +46037,7 @@
     "fecha": "2026-12-09",
     "hora": "17:59",
     "duracion": 57,
-    "vistas": 2278,
+    "vistas": 2279,
     "likes": 71,
     "comentarios": 2,
     "compartidos": 5
@@ -45750,7 +46049,7 @@
     "fecha": "2026-12-10",
     "hora": "15:00",
     "duracion": 51,
-    "vistas": 1791,
+    "vistas": 1802,
     "likes": 49,
     "comentarios": 1,
     "compartidos": 1
@@ -45762,7 +46061,7 @@
     "fecha": "2026-12-10",
     "hora": "14:00",
     "duracion": 54,
-    "vistas": 2292,
+    "vistas": 2294,
     "likes": 67,
     "comentarios": 2,
     "compartidos": 2
@@ -45774,7 +46073,7 @@
     "fecha": "2026-12-10",
     "hora": "12:59",
     "duracion": 49,
-    "vistas": 658,
+    "vistas": 659,
     "likes": 11,
     "comentarios": 0,
     "compartidos": 0
@@ -45822,7 +46121,7 @@
     "fecha": "2026-12-17",
     "hora": "21:05",
     "duracion": 50,
-    "vistas": 932,
+    "vistas": 933,
     "likes": 39,
     "comentarios": 1,
     "compartidos": 1
@@ -45834,7 +46133,7 @@
     "fecha": "2026-12-17",
     "hora": "20:05",
     "duracion": 51,
-    "vistas": 1196,
+    "vistas": 1199,
     "likes": 66,
     "comentarios": 1,
     "compartidos": 0
@@ -45858,7 +46157,7 @@
     "fecha": "2026-12-18",
     "hora": "14:20",
     "duracion": 113,
-    "vistas": 821,
+    "vistas": 825,
     "likes": 24,
     "comentarios": 1,
     "compartidos": 1
@@ -45870,13 +46169,13 @@
     "fecha": "2026-12-19",
     "hora": "17:56",
     "duracion": 109,
-    "vistas": 694,
+    "vistas": 697,
     "likes": 27,
     "comentarios": 0,
     "compartidos": 0
    }
   ],
-  "permisoCaducaDias": 328
+  "permisoCaducaDias": 327
  },
  "instagram": null,
  "contenidos": [
@@ -50610,6 +50909,160 @@
     "7720337044580486422": 828,
     "7720633388624842007": 821,
     "7721060144603286806": 694
+   },
+   "instagram": {}
+  },
+  "2026-12-24": {
+   "seguidores": {
+    "youtube": 180,
+    "tiktok": 37,
+    "instagram": null
+   },
+   "youtube": {
+    "D_2cV1qhmfA": 13700,
+    "bS6AUPYxr7s": 1434,
+    "XGf1wOPygU8": 1292,
+    "jQmhf8o1PfY": 7074,
+    "7PoER_sR6R0": 2291,
+    "cTRgkuY21mw": 1496,
+    "hfRveipHIdk": 1203,
+    "bja3TleMy94": 1588,
+    "aA9ji1Y1EPA": 2306,
+    "0LBq1SkOWz4": 3362,
+    "dOdQj9QyoBI": 1910,
+    "5pSKNws_e-s": 1000,
+    "rEiiPtGXz84": 11,
+    "tp7XFLAIkS0": 26,
+    "dMcGHyKbeaA": 1322,
+    "_9znalXgInI": 1290,
+    "HGERZv5VWiU": 2026,
+    "Ve63IT5wgpY": 27,
+    "QUFe8ovVpJE": 4126,
+    "4b3pQCoYOok": 2946,
+    "ng543OmyPag": 10325,
+    "kHT4ncQZNQ4": 6149,
+    "awYmnuBzhrQ": 2308,
+    "F4_DBK1lB50": 4209,
+    "60lZvOqwFtw": 5012,
+    "MfV8ypLlIU0": 5511,
+    "3NbMXD2ksMI": 2830,
+    "_8lkYb4lUG0": 1765,
+    "NcDWZOO-cEw": 1541,
+    "VIZRXKQ8eHQ": 1162,
+    "cA3b0FdYA8A": 134,
+    "CcqDZeF_IjA": 2152,
+    "pzAwPba_UOc": 1550,
+    "_DU6gOVopOM": 1556,
+    "WpmGRnjy2CE": 1777,
+    "E1QFyVyJ7kU": 7287,
+    "0nGefmtqxcs": 1101,
+    "8ISC2-AoXSM": 6385,
+    "mDzJGj7ZF0k": 1152,
+    "DJWK7PCIAdY": 1011,
+    "HWHIzTy66Jc": 1578,
+    "Twgi7PB591o": 1229,
+    "aSdDivCV7aE": 1797,
+    "Tk51LhcT_UE": 5395,
+    "DLdtzPxbGBY": 1155,
+    "pIY2c8HEgeA": 1202,
+    "FleBcNdPf_I": 1079,
+    "mqmFO_wK7HU": 16,
+    "tjbU6gttFOc": 1147,
+    "bnbY97wZboc": 2335,
+    "Gemu6Fj6Mmg": 1449,
+    "X2KvLcC-CW0": 4945,
+    "9buzGBkAzlA": 2212,
+    "aaFvxziCamc": 1433,
+    "Biqw_-JFlUU": 1134,
+    "GK-7-Y7xv20": 30403,
+    "mw4CbUlYJSU": 5946,
+    "Hg4UnU3XHqw": 1739,
+    "elPWIuYfE4o": 1315,
+    "QSqn7IgnkH4": 1301,
+    "hHQ3QmTn7bQ": 4396,
+    "Y14sj_hIMNg": 1521,
+    "DIqX7Nbbu5A": 1238,
+    "V2DYCwIkUco": 1552,
+    "VtFMNpfwlh4": 1180,
+    "16XQfYKBgEU": 1077,
+    "otElbb6-r08": 1169,
+    "c1YIeFp76vo": 1618,
+    "7kNVLpZ50pk": 1545,
+    "z98ZuTpsULw": 3371,
+    "dB49ElT6Jew": 1253,
+    "qGAHYIr2c2A": 1243,
+    "SpJwabf9yp4": 1210
+   },
+   "tiktok": {
+    "7708440623040269590": 635,
+    "7708882489892179222": 9,
+    "7708882083015413014": 246,
+    "7708881722745703702": 301,
+    "7708861385387543830": 299,
+    "7708537566387113238": 445,
+    "7708537122914979094": 446,
+    "7709084597069401366": 63,
+    "7709084200636255510": 241,
+    "7709083847450807574": 254,
+    "7709547350464662806": 234,
+    "7709546579622923542": 254,
+    "7709545960136920342": 256,
+    "7709510869801209111": 549,
+    "7709510485921582358": 280,
+    "7709510075030736150": 469,
+    "7709974444936006934": 286,
+    "7709974123442670870": 261,
+    "7709973442979974422": 284,
+    "7709660698535529750": 7,
+    "7710220007434898710": 268,
+    "7710219650906213654": 265,
+    "7710939621420535062": 4283,
+    "7710939317861944598": 246,
+    "7710938560630754582": 1219,
+    "7711367394031062294": 4566,
+    "7711366830979419414": 877,
+    "7711366247224462614": 1044,
+    "7711685505779338519": 8,
+    "7711685171556273430": 12,
+    "7711684803371765014": 13,
+    "7711684498743708931": 15,
+    "7711528522870836502": 15,
+    "7711684201434582294": 294,
+    "7711528083202886934": 269,
+    "7711527702997650710": 247,
+    "7712463863001763094": 184,
+    "7712463501876317462": 199,
+    "7712463082236431619": 249,
+    "7714029813891190038": 1364,
+    "7713991873085328662": 787,
+    "7713991308267834646": 959,
+    "7713990622788472086": 879,
+    "7715154719332764950": 2754,
+    "7715153970418699542": 1307,
+    "7715153384927497494": 4796,
+    "7715849919583571222": 3150,
+    "7715849296494546198": 2393,
+    "7715848628996148502": 2799,
+    "7716376417717587222": 2524,
+    "7716376004167486742": 2816,
+    "7716375447474343190": 736,
+    "7717006027303963926": 2066,
+    "7717005613397593347": 1751,
+    "7717005271880437014": 1648,
+    "7717350670717881602": 1874,
+    "7717350393025531138": 2254,
+    "7717349971024006422": 2279,
+    "7717644588252597526": 1802,
+    "7717644305053093142": 2294,
+    "7717643872024661270": 659,
+    "7718058468682468630": 943,
+    "7718058181905108246": 684,
+    "7718057882754845974": 570,
+    "7720338122185149698": 933,
+    "7720337627626474774": 1199,
+    "7720337044580486422": 828,
+    "7720633388624842007": 825,
+    "7721060144603286806": 697
    },
    "instagram": {}
   }
