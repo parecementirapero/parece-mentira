@@ -20,7 +20,8 @@ ElevenLabs (API, 08-12 ≈19:55, plan starter): 39.171 de 40.000 usados → **qu
   03 bloque de bronce verde con hueco, ruedas dentadas (oro grande y pequeña, verde corroída, rayos X), tus manos en POV, caja de zapatos, barca de esponjeros, buzo con escafandra, mapa del sur de Grecia sin rótulos, barco mercante griego, vitrina, 4 fragmentos, bloque en rayos X, mecanismo reconstruido (dibujo propio: caja, dial, agujas del Sol y de la Luna, manivela), dial de los juegos con laurel (sin anillos olímpicos), torre con reloj astronómico; fondos `bg_fondo_mar` y `bg_egeo`.
 - [x] `generadores/comun_1208t.py` (copia de `comun_1203t` + `SUELO` de los fondos nuevos), `NN-guion.txt` (copia exacta de `locuciones/NN.txt`), `bloques.json` (las 3 locuciones, para `voz.py`) y `gen_01..03.py` (método denso: 38 / 37 / 34 planos con golpes y micro planos; fotograma 0 con el objeto grande en acción; rótulos de dato; sonido; música generada a −13 dB).
 - [x] Hojas con tiempos provisionales miradas y corregidas → `hojas/NN-hoja-provisional.jpg`; `motor.calidad` sin ❌ → `calidad-NN-provisional.md`.
-- [ ] Voz → `gen_NN.py` con voz → hoja otra vez → render → `motor.calidad --mp4` → portadas → fichas → chat → correo de revisión (ver «Cuando haya voz»).
+- [x] **Con voz el 26-12 en el lote del turno `2026-12-25-tarde`** (banco #10–12): ver `lotes/2026-12-25-tarde/estado.md`. En revisión.
+- [x] Voz → `gen_NN.py` con voz → hoja otra vez → render → `motor.calidad --mp4` → portadas → fichas → chat → correo de revisión (ver «Cuando haya voz»).
 - [ ] Datos de Studio (§1.8) y comentarios (§8b): sin hacer en este turno.
 
 ## Avisos de `motor.guion` (justificados)

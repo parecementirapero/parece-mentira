@@ -107,7 +107,7 @@ def _(d):
     return P(["#1a2a4a", "#0a0a14"], [BG("bg_amanecer"), PZ("cohete", 540, 1500, 900, z=0.5, keys=[{"t": 0, "y": 1050}, {"t": d, "y": 600, "ease": "entrada"}]),
                                      brillo(540, 1450, 260, "#ffb040", 0.9, 0.45, keys=[{"t": 0, "y": 1500}, {"t": d, "y": 1050, "ease": "entrada"}], pulso=[0.2, 0.15]),
                                      {"tipo": "particulas", "clase": "polvo", "color": "#e8e0d8", "area": [200, 1400, 880, 1700], "n": 40, "tam": [8, 20], "vel": [0, 30], "z": 0.6, "semilla": 7}],
-             cam(1.0, 1.06, (540, 1100), temblor=4), "corte", hud=[cap(0.02, d - 0.02, "SATÉLITE", "#141414", "#ffffffe6", 120, y=600)], sfx=[(0.0, "rumor", -12), (0.1, "whoosh", -16)])
+             cam(1.0, 1.06, (540, 1100), temblor=4), "corte", hud=[cap(0.0, d, "SATÉLITE", "#141414", "#ffffffe6", 120, y=600)], sfx=[(0.0, "rumor", -12), (0.1, "whoosh", -16)])
 
 
 @v.plano(39, "satélite: el satélite gira en órbita sobre la Tierra")

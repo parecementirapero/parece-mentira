@@ -4,6 +4,21 @@ Lo más reciente arriba. Cada entrada: fecha, quién, rama, commit, qué se hizo
 
 ---
 
+## 2026-12-26 01:35 — Agente 20:00 (Jorge) — rama `main` — lote 2026-12-25-tarde (banco #10–12) en revisión
+**Qué pasó**: la tarea de las 20:00 del 25-12 se disparó el 26-12 a la 01:00. Entre el 19-12 y el 25-12 no hay registro de turnos de lote.
+**Hecho**:
+- Reserva (0671757). Banco #10–12 = `2026-12-08-tarde` 01–03 (la Luna encoge, el osito de agua en el espacio, Anticitera).
+- ElevenLabs por la API desde el Mac: 25.779 → voz de los 3 (`voz.py --sin-contexto`, 2.373) → 24.521.
+- `gen_NN.py` con la voz real (arreglo: «SATÉLITE» del 02 dura todo el plano), hojas miradas, render, ffprobe, `motor.calidad --mp4` sin ❌ (81, 83, 91).
+- Portadas a mano (diseño «dato»: las automáticas no enseñaban el tema); `metadatos.json` del 2026-12-08-tarde con portada, versión, SHA, duración, descripciones cortas.
+- Vídeos y portadas en el chat https://claude.ai/code/session_019BG1dFmMgdrLHLWTAsMv4k; MP4, SRT, manifiestos, portadas y calidad en el Mac (`lotes/2026-12-08-tarde/`). Correo de aviso 1a2afba44b7a9f92. `BANCO.md` → «Usados».
+**Ojo SHA**: el envío al chat reempaqueta el MP4; el del Mac (el que se publica) tiene otro SHA con las mismas pistas. `sha256_mp4` = Mac.
+**No hecho**: fichas de variables, datos de Studio (§1.8), comentarios (§8b).
+**Pruebas**: `motor.calidad --mp4` ×3, ffprobe ×3. No se tocó `motor/`.
+**Siguiente paso**: «ok» en el chat → YouTube por API separados 1 h y TikTok por el navegador. Próximo turno: banco #13–15 (`2026-12-09-banco-a`).
+
+---
+
 ## 2026-12-18 14:21 — Jorge (con el agente) — rama `main` — «La leyenda del Tío» parte 1 publicada
 **Hecho**: portada a mano (la automática tapaba la cara), metadatos, «ok» de Jorge; YouTube por API (qGAHYIr2c2A, portada puesta) y TikTok por el navegador (texto y portada; en revisión de TikTok al subir). Excepción de duración para series en DECISIONS.
 **Pendiente**: comprobar que TikTok lo publica; comentarios fijados; **parte 2 mañana**.

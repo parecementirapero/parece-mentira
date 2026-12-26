@@ -1,11 +1,11 @@
 {
  "01": {
   "archivo": "01-la-luna-encoge_v1.mp4",
-  "estado": "pendiente de voz",
+  "estado": "en revisión",
   "titulo": "La Luna está ENCOGIENDO (y tiembla) 🌕📉",
   "youtube": {
    "titulo": "La Luna está ENCOGIENDO (y tiembla) 🌕📉 #Shorts",
-   "descripcion": "La Luna se enfría por dentro y se contrae: su corteza, dura y frágil, se rompe en escalones. La sonda LRO de la NASA ha fotografiado más de 3.500, y en total la Luna se ha estrechado unos 50 metros. Los sismógrafos del Apolo registraron 28 terremotos poco profundos (algunos de magnitud 5), y 8 estaban cerca de esos escalones.\n\n#Shorts #luna #espacio #nasa #apolo #ciencia #parecementira #curiosidades #sabiasque",
+   "descripcion": "¿La Luna se está haciendo pequeña? 🌕\n\n#Shorts #luna #espacio #nasa #apolo #ciencia #parecementira #curiosidades #sabiasque",
    "publico": true,
    "para_ninos": false
   },
@@ -33,17 +33,34 @@
    "estructura": "reconstrucción",
    "experimento": "no",
    "alcance": "universal",
-   "tendencia": "no"
+   "tendencia": "no",
+   "portada": "dato"
   },
-  "locucion": "La Luna está encogiendo. Y al encogerse, tiembla. Por dentro todavía guarda calor, y al enfriarse se contrae. Como una uva que se seca hasta ser una pasa. Pero la superficie de la Luna es dura y frágil: en vez de arrugarse, se rompe. Un trozo de suelo se monta encima del de al lado y deja un escalón. La sonda LRO de la NASA ya ha fotografiado más de tres mil quinientos. Los astronautas del Apolo diecisiete tuvieron que subir uno en zigzag con su vehículo lunar: medía unos ochenta metros. En total, la Luna se ha estrechado unos cincuenta metros. ¿Y sigue pasando? Los sismógrafos del Apolo registraron veintiocho terremotos poco profundos hasta mil novecientos setenta y siete, algunos de magnitud cinco. Y ocho estaban cerca de esos escalones. La Luna sigue encogiendo hoy. ¿Lo sabías?"
+  "locucion": "La Luna está encogiendo. Y al encogerse, tiembla. Por dentro todavía guarda calor, y al enfriarse se contrae. Como una uva que se seca hasta ser una pasa. Pero la superficie de la Luna es dura y frágil: en vez de arrugarse, se rompe. Un trozo de suelo se monta encima del de al lado y deja un escalón. La sonda LRO de la NASA ya ha fotografiado más de tres mil quinientos. Los astronautas del Apolo diecisiete tuvieron que subir uno en zigzag con su vehículo lunar: medía unos ochenta metros. En total, la Luna se ha estrechado unos cincuenta metros. ¿Y sigue pasando? Los sismógrafos del Apolo registraron veintiocho terremotos poco profundos hasta mil novecientos setenta y siete, algunos de magnitud cinco. Y ocho estaban cerca de esos escalones. La Luna sigue encogiendo hoy. ¿Lo sabías?",
+  "portada": {
+   "texto": "LA LUNA SE ENCOGE",
+   "clave": "ENCOGE",
+   "t": 36.75,
+   "diseno": "dato",
+   "archivo": "01-portadas/portada.jpg",
+   "motivo": "La Luna agrietada con la regla se entiende de un vistazo; la 1 (sismógrafo) no enseña la Luna",
+   "estado": "elegida (agente, 26-12)"
+  },
+  "version": "v1",
+  "sha256_mp4": "3d7b861ff78acf47a610ed63a1c2ef6faa9716d23491aa115ec8bb4d19abdc78",
+  "duracion_s": 54.1,
+  "lote_turno": "2026-12-25-tarde",
+  "banco": 10,
+  "sha256_mp4_render": "7b53a4b3f265d58b9afb1ad4589f1d718c56cbfc1c752f2a2bb7f1b63d96f5f1",
+  "nota_sha": "sha256_mp4 = archivo del Mac (lotes/2026-12-08-tarde/); el envío al chat reempaqueta el contenedor: mismas pistas (MD5 de los fotogramas y audio idéntico), distinto SHA"
  },
  "02": {
   "archivo": "02-osito-de-agua-en-el-espacio_v1.mp4",
-  "estado": "pendiente de voz",
+  "estado": "en revisión",
   "titulo": "Este animal sobrevivió al ESPACIO sin traje 🐻💧🚀",
   "youtube": {
    "titulo": "Este animal sobrevivió al ESPACIO sin traje 🐻💧🚀 #Shorts",
-   "descripcion": "Los tardígrados u ositos de agua miden como mucho milímetro y medio. En septiembre de 2007, un equipo de la Universidad de Kristianstad (Suecia) los mandó secos en el satélite FOTON-M3, a unos 270 km de altura, expuestos al vacío y a la radiación. La mayoría sobrevivió, algunos incluso a la luz ultravioleta del Sol sin filtro, y después pusieron huevos que nacieron bien.\n\n#Shorts #tardigrado #ositodeagua #animales #espacio #ciencia #parecementira #curiosidades #sabiasque",
+   "descripcion": "¿Qué animal aguanta el espacio sin traje? 🚀\n\n#Shorts #tardigrado #ositodeagua #animales #espacio #ciencia #parecementira #curiosidades #sabiasque",
    "publico": true,
    "para_ninos": false
   },
@@ -67,17 +84,34 @@
    "estructura": "experimento",
    "experimento": "no",
    "alcance": "universal",
-   "tendencia": "no"
+   "tendencia": "no",
+   "portada": "dato"
   },
-  "locucion": "Sobrevivió al espacio sin traje. Es un osito de agua. Un tardígrado: un animal diminuto de patas regordetas que mide como mucho milímetro y medio. En septiembre de dos mil siete, un equipo de Suecia los mandó en un satélite a unos doscientos setenta kilómetros de altura. Antes los secaron: así se encogen como una bolita y su cuerpo casi se detiene. Arriba, fuera de la nave, quedaron expuestos al vacío y a la radiación del espacio. Sin aire y casi sin protección. ¿Y qué pasó? La mayoría sobrevivió. Unos pocos aguantaron incluso la luz ultravioleta del Sol sin filtro, muchísimo más fuerte que en cualquier playa. Al volver, con agua, revivieron. Y después pusieron huevos que nacieron sin problema. Fueron los primeros animales en aguantar el espacio abierto. Un bichito de milímetro y medio. ¿Lo sabías?"
+  "locucion": "Sobrevivió al espacio sin traje. Es un osito de agua. Un tardígrado: un animal diminuto de patas regordetas que mide como mucho milímetro y medio. En septiembre de dos mil siete, un equipo de Suecia los mandó en un satélite a unos doscientos setenta kilómetros de altura. Antes los secaron: así se encogen como una bolita y su cuerpo casi se detiene. Arriba, fuera de la nave, quedaron expuestos al vacío y a la radiación del espacio. Sin aire y casi sin protección. ¿Y qué pasó? La mayoría sobrevivió. Unos pocos aguantaron incluso la luz ultravioleta del Sol sin filtro, muchísimo más fuerte que en cualquier playa. Al volver, con agua, revivieron. Y después pusieron huevos que nacieron sin problema. Fueron los primeros animales en aguantar el espacio abierto. Un bichito de milímetro y medio. ¿Lo sabías?",
+  "portada": {
+   "texto": "SOBREVIVIÓ AL ESPACIO",
+   "clave": "ESPACIO",
+   "t": 52.25,
+   "diseno": "dato",
+   "archivo": "02-portadas/portada.jpg",
+   "motivo": "El osito entero y limpio sobre la Tierra, sin subtítulos detrás; la 1 (el Sol) no enseña al animal",
+   "estado": "elegida (agente, 26-12)"
+  },
+  "version": "v1",
+  "sha256_mp4": "50a02b708c03cded811c2919b10eeaf65fa2016025151b27b253b8655a4186d7",
+  "duracion_s": 52.8,
+  "lote_turno": "2026-12-25-tarde",
+  "banco": 11,
+  "sha256_mp4_render": "c0939063020244892d3c997dbcf4b13128b12b80dcfc90a7fc33c5a9f9985ab2",
+  "nota_sha": "sha256_mp4 = archivo del Mac (lotes/2026-12-08-tarde/); el envío al chat reempaqueta el contenedor: mismas pistas (MD5 de los fotogramas y audio idéntico), distinto SHA"
  },
  "03": {
   "archivo": "03-mecanismo-de-anticitera_v1.mp4",
-  "estado": "pendiente de voz",
+  "estado": "en revisión",
   "titulo": "Una COMPUTADORA de hace 2.000 años en el fondo del mar ⚙️🌊",
   "youtube": {
    "titulo": "Una COMPUTADORA de hace 2.000 años en el fondo del mar ⚙️🌊 #Shorts",
-   "descripcion": "En 1901, buceadores de esponjas sacaron de un naufragio junto a la isla griega de Anticitera un bulto de bronce del tamaño de una caja de zapatos. Era el mecanismo de Anticitera: decenas de engranajes que, con una manivela, movían el Sol, la Luna y los planetas, avisaban de los eclipses y llevaban el calendario de los Juegos Olímpicos. Algo tan complejo no volvió a verse en Europa hasta los relojes astronómicos del siglo XIV.\n\n#Shorts #anticitera #historia #grecia #arqueologia #misterio #parecementira #curiosidades #sabiasque",
+   "descripcion": "¿Qué sacaron del fondo del mar? ⚙️\n\n#Shorts #anticitera #historia #grecia #arqueologia #misterio #parecementira #curiosidades #sabiasque",
    "publico": true,
    "para_ninos": false
   },
@@ -105,8 +139,25 @@
    "estructura": "misterio por pistas",
    "experimento": "gancho POV",
    "alcance": "universal",
-   "tendencia": "no"
+   "tendencia": "no",
+   "portada": "dato"
   },
-  "locucion": "Pov: sacas esto del mar. Un bulto de bronce verde, del tamaño de una caja de zapatos. Lo encontraron buceadores de esponjas en un naufragio junto a la isla griega de Anticitera, en mil novecientos uno. El barco se hundió hace unos dos mil años. Al año siguiente, en el museo de Atenas, alguien vio asomar ruedas dentadas del tamaño de monedas. ¿Qué era aquello? Hoy quedan ochenta y dos fragmentos, y con rayos X se vio que tenía decenas de engranajes. Girabas una manivela y movía el Sol, la Luna y los planetas. Avisaba de los eclipses y llevaba el calendario de los Juegos Olímpicos. Lo llaman la primera computadora de la historia. Y algo tan complejo no volvió a aparecer en Europa hasta los relojes astronómicos del siglo catorce, más de mil años después. ¿Lo sabías?"
+  "locucion": "Pov: sacas esto del mar. Un bulto de bronce verde, del tamaño de una caja de zapatos. Lo encontraron buceadores de esponjas en un naufragio junto a la isla griega de Anticitera, en mil novecientos uno. El barco se hundió hace unos dos mil años. Al año siguiente, en el museo de Atenas, alguien vio asomar ruedas dentadas del tamaño de monedas. ¿Qué era aquello? Hoy quedan ochenta y dos fragmentos, y con rayos X se vio que tenía decenas de engranajes. Girabas una manivela y movía el Sol, la Luna y los planetas. Avisaba de los eclipses y llevaba el calendario de los Juegos Olímpicos. Lo llaman la primera computadora de la historia. Y algo tan complejo no volvió a aparecer en Europa hasta los relojes astronómicos del siglo catorce, más de mil años después. ¿Lo sabías?",
+  "portada": {
+   "texto": "UNA COMPUTADORA DE 2.000 AÑOS",
+   "clave": "COMPUTADORA",
+   "t": 50.75,
+   "diseno": "dato",
+   "archivo": "03-portadas/portada.jpg",
+   "motivo": "Las manos sacando el bloque con el engranaje (el gancho POV); la 1 (mapa del naufragio) no se entiende",
+   "estado": "elegida (agente, 26-12)"
+  },
+  "version": "v1",
+  "sha256_mp4": "2dd74e5ec03231ad061b5ea6a11117aa5f8ce712f9a2cd210a7b14ad447ed1e8",
+  "duracion_s": 51.3,
+  "lote_turno": "2026-12-25-tarde",
+  "banco": 12,
+  "sha256_mp4_render": "67b6f99ab27b5a01bf7743c70a9b532b5ce7dfd93221bc03b4fd992e7abe1093",
+  "nota_sha": "sha256_mp4 = archivo del Mac (lotes/2026-12-08-tarde/); el envío al chat reempaqueta el contenedor: mismas pistas (MD5 de los fotogramas y audio idéntico), distinto SHA"
  }
 }
