@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26T15:51+01:00",
+ "generado": "2026-12-27T15:24+01:00",
  "muestra": {
   "videos": 99,
   "con_ficha": 54,
@@ -124,22 +124,22 @@
      "valor": 82.2,
      "edad_h": 63.7,
      "provisional": false,
-     "ultima": 92.6,
-     "ultima_edad_h": 981.4
+     "ultima": 92.5,
+     "ultima_edad_h": 1005.8
     },
     "yt_vistas": {
      "valor": 11122,
      "edad_h": 48,
      "provisional": false,
      "ultima": 13704,
-     "ultima_edad_h": 981.4
+     "ultima_edad_h": 1005.8
     },
     "tt_vistas": {
      "valor": 618,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 639,
-     "ultima_edad_h": 981.3
+     "ultima": 641,
+     "ultima_edad_h": 1005.6
     }
    },
    "publicado": "2026-11-15T17:38+01:00"
@@ -228,21 +228,21 @@
      "edad_h": 57.6,
      "provisional": false,
      "ultima": 54.2,
-     "ultima_edad_h": 975.3
+     "ultima_edad_h": 999.6
     },
     "yt_vistas": {
      "valor": 1428,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1434,
-     "ultima_edad_h": 975.3
+     "ultima_edad_h": 999.6
     },
     "tt_vistas": {
      "valor": 426,
      "edad_h": 48,
      "provisional": false,
      "ultima": 447,
-     "ultima_edad_h": 975.1
+     "ultima_edad_h": 999.4
     }
    },
    "publicado": "2026-11-15T23:46+01:00"
@@ -330,21 +330,21 @@
      "edad_h": 57.5,
      "provisional": false,
      "ultima": 61.1,
-     "ultima_edad_h": 975.3
+     "ultima_edad_h": 999.6
     },
     "yt_vistas": {
      "valor": 1220,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1292,
-     "ultima_edad_h": 975.3
+     "ultima_edad_h": 999.6
     },
     "tt_vistas": {
      "valor": 409,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 446,
-     "ultima_edad_h": 975.0
+     "ultima": 447,
+     "ultima_edad_h": 999.4
     }
    },
    "publicado": "2026-11-15T23:49+01:00"
@@ -432,21 +432,21 @@
      "edad_h": 60.6,
      "provisional": false,
      "ultima": 76.8,
-     "ultima_edad_h": 954.2
+     "ultima_edad_h": 978.5
     },
     "yt_vistas": {
      "valor": 6462,
      "edad_h": 48,
      "provisional": false,
      "ultima": 7074,
-     "ultima_edad_h": 954.2
+     "ultima_edad_h": 978.5
     },
     "tt_vistas": {
      "valor": 285,
      "edad_h": 48,
      "provisional": false,
      "ultima": 299,
-     "ultima_edad_h": 954.1
+     "ultima_edad_h": 978.4
     }
    },
    "publicado": "2026-11-16T20:51+01:00"
@@ -534,21 +534,21 @@
      "edad_h": 59.2,
      "provisional": false,
      "ultima": 65.5,
-     "ultima_edad_h": 952.9
+     "ultima_edad_h": 977.2
     },
     "yt_vistas": {
      "valor": 2194,
      "edad_h": 48,
      "provisional": false,
      "ultima": 2291,
-     "ultima_edad_h": 952.9
+     "ultima_edad_h": 977.2
     },
     "tt_vistas": {
      "valor": 275,
      "edad_h": 48,
      "provisional": false,
      "ultima": 302,
-     "ultima_edad_h": 952.8
+     "ultima_edad_h": 977.1
     }
    },
    "publicado": "2026-11-16T22:11+01:00"
@@ -636,21 +636,21 @@
      "edad_h": 58.2,
      "provisional": false,
      "ultima": 59.4,
-     "ultima_edad_h": 951.8
+     "ultima_edad_h": 976.1
     },
     "yt_vistas": {
      "valor": 1405,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1496,
-     "ultima_edad_h": 951.8
+     "ultima_edad_h": 976.1
     },
     "tt_vistas": {
      "valor": 240,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 246,
-     "ultima_edad_h": 952.8
+     "ultima": 248,
+     "ultima_edad_h": 977.1
     }
    },
    "publicado": "2026-11-16T23:15+01:00"
@@ -738,21 +738,21 @@
      "edad_h": 57.2,
      "provisional": false,
      "ultima": 44.0,
-     "ultima_edad_h": 950.8
+     "ultima_edad_h": 975.1
     },
     "yt_vistas": {
      "valor": 1114,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1203,
-     "ultima_edad_h": 950.8
+     "ultima_edad_h": 975.1
     },
     "tt_vistas": {
      "valor": 5,
      "edad_h": 48,
      "provisional": false,
      "ultima": 10,
-     "ultima_edad_h": 952.7
+     "ultima_edad_h": 977.0
     }
    },
    "publicado": "2026-11-17T00:15+01:00"
@@ -844,21 +844,21 @@
      "edad_h": null,
      "provisional": false,
      "ultima": 65.2,
-     "ultima_edad_h": 942.0
+     "ultima_edad_h": 966.3
     },
     "yt_vistas": {
      "valor": 1491,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1588,
-     "ultima_edad_h": 942.0
+     "ultima_edad_h": 966.3
     },
     "tt_vistas": {
      "valor": 242,
      "edad_h": 48,
      "provisional": false,
      "ultima": 254,
-     "ultima_edad_h": 939.7
+     "ultima_edad_h": 964.0
     }
    },
    "publicado": "2026-11-17T09:04+01:00"
@@ -950,21 +950,21 @@
      "edad_h": 71.3,
      "provisional": false,
      "ultima": 70.6,
-     "ultima_edad_h": 941.0
+     "ultima_edad_h": 965.3
     },
     "yt_vistas": {
      "valor": 2295,
      "edad_h": 48,
      "provisional": false,
      "ultima": 2306,
-     "ultima_edad_h": 941.0
+     "ultima_edad_h": 965.3
     },
     "tt_vistas": {
      "valor": 232,
      "edad_h": 48,
      "provisional": false,
      "ultima": 241,
-     "ultima_edad_h": 939.7
+     "ultima_edad_h": 964.0
     }
    },
    "publicado": "2026-11-17T10:05+01:00"
@@ -1056,21 +1056,21 @@
      "edad_h": 70.3,
      "provisional": false,
      "ultima": 62.6,
-     "ultima_edad_h": 940.0
+     "ultima_edad_h": 964.3
     },
     "yt_vistas": {
      "valor": 3224,
      "edad_h": 48,
      "provisional": false,
      "ultima": 3362,
-     "ultima_edad_h": 940.0
+     "ultima_edad_h": 964.3
     },
     "tt_vistas": {
      "valor": 58,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 63,
-     "ultima_edad_h": 939.7
+     "ultima": 65,
+     "ultima_edad_h": 964.0
     }
    },
    "publicado": "2026-11-17T11:05+01:00"
@@ -1260,21 +1260,21 @@
      "edad_h": 58.3,
      "provisional": false,
      "ultima": 50.4,
-     "ultima_edad_h": 928.1
+     "ultima_edad_h": 952.4
     },
     "yt_vistas": {
      "valor": 1813,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1911,
-     "ultima_edad_h": 928.1
+     "ultima_edad_h": 952.4
     },
     "tt_vistas": {
      "valor": 455,
      "edad_h": 48,
      "provisional": false,
      "ultima": 470,
-     "ultima_edad_h": 912.1
+     "ultima_edad_h": 936.5
     }
    },
    "publicado": "2026-11-17T23:00+01:00"
@@ -1363,21 +1363,21 @@
      "edad_h": 48.6,
      "provisional": false,
      "ultima": 61.5,
-     "ultima_edad_h": 918.4
+     "ultima_edad_h": 942.7
     },
     "yt_vistas": {
      "valor": 906,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1000,
-     "ultima_edad_h": 918.4
+     "ultima_edad_h": 942.7
     },
     "tt_vistas": {
      "valor": 247,
      "edad_h": 48,
      "provisional": false,
      "ultima": 256,
-     "ultima_edad_h": 909.8
+     "ultima_edad_h": 934.1
     }
    },
    "publicado": "2026-11-18T08:43+01:00"
@@ -1466,21 +1466,21 @@
      "edad_h": 71.3,
      "provisional": false,
      "ultima": 34.3,
-     "ultima_edad_h": 917.2
+     "ultima_edad_h": 941.6
     },
     "yt_vistas": {
      "valor": 10,
      "edad_h": 48,
      "provisional": false,
      "ultima": 11,
-     "ultima_edad_h": 917.2
+     "ultima_edad_h": 941.6
     },
     "tt_vistas": {
      "valor": 244,
      "edad_h": 48,
      "provisional": false,
      "ultima": 255,
-     "ultima_edad_h": 909.8
+     "ultima_edad_h": 934.1
     }
    },
    "publicado": "2026-11-18T09:50+01:00"
@@ -1569,21 +1569,21 @@
      "edad_h": 70.3,
      "provisional": false,
      "ultima": 62.4,
-     "ultima_edad_h": 916.2
+     "ultima_edad_h": 940.6
     },
     "yt_vistas": {
      "valor": 15,
      "edad_h": 48,
      "provisional": false,
      "ultima": 26,
-     "ultima_edad_h": 916.2
+     "ultima_edad_h": 940.6
     },
     "tt_vistas": {
      "valor": 218,
      "edad_h": 48,
      "provisional": false,
      "ultima": 234,
-     "ultima_edad_h": 909.7
+     "ultima_edad_h": 934.0
     }
    },
    "publicado": "2026-11-18T10:50+01:00"
@@ -1638,21 +1638,21 @@
      "edad_h": 66.4,
      "provisional": false,
      "ultima": 48.4,
-     "ultima_edad_h": 912.3
+     "ultima_edad_h": 936.6
     },
     "yt_vistas": {
      "valor": 1319,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1322,
-     "ultima_edad_h": 912.3
+     "ultima_edad_h": 936.6
     },
     "tt_vistas": {
      "valor": 524,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 549,
-     "ultima_edad_h": 912.1
+     "ultima": 550,
+     "ultima_edad_h": 936.4
     }
    },
    "publicado": "2026-11-18T14:47+01:00"
@@ -1810,21 +1810,21 @@
      "edad_h": 56.7,
      "provisional": false,
      "ultima": 50.4,
-     "ultima_edad_h": 902.6
+     "ultima_edad_h": 927.0
     },
     "yt_vistas": {
      "valor": 1146,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1290,
-     "ultima_edad_h": 902.6
+     "ultima_edad_h": 927.0
     },
     "tt_vistas": {
      "valor": 5,
      "edad_h": 48,
      "provisional": false,
      "ultima": 7,
-     "ultima_edad_h": 902.4
+     "ultima_edad_h": 926.7
     }
    },
    "publicado": "2026-11-19T00:26+01:00"
@@ -1879,21 +1879,21 @@
      "edad_h": 60.8,
      "provisional": false,
      "ultima": 64.5,
-     "ultima_edad_h": 882.7
+     "ultima_edad_h": 907.0
     },
     "yt_vistas": {
      "valor": 1714,
      "edad_h": 48,
      "provisional": false,
      "ultima": 2026,
-     "ultima_edad_h": 882.7
+     "ultima_edad_h": 907.0
     },
     "tt_vistas": {
      "valor": 277,
      "edad_h": 48,
      "provisional": false,
      "ultima": 284,
-     "ultima_edad_h": 882.2
+     "ultima_edad_h": 906.5
     }
    },
    "publicado": "2026-11-19T20:22+01:00"
@@ -1948,21 +1948,21 @@
      "edad_h": 59.8,
      "provisional": false,
      "ultima": 31.7,
-     "ultima_edad_h": 881.7
+     "ultima_edad_h": 906.0
     },
     "yt_vistas": {
      "valor": 24,
      "edad_h": 48,
      "provisional": false,
      "ultima": 27,
-     "ultima_edad_h": 881.7
+     "ultima_edad_h": 906.0
     },
     "tt_vistas": {
      "valor": 251,
      "edad_h": 48,
      "provisional": false,
      "ultima": 261,
-     "ultima_edad_h": 882.1
+     "ultima_edad_h": 906.4
     }
    },
    "publicado": "2026-11-19T21:25+01:00"
@@ -2017,14 +2017,14 @@
      "edad_h": 58.8,
      "provisional": false,
      "ultima": 82.1,
-     "ultima_edad_h": 880.7
+     "ultima_edad_h": 905.0
     },
     "yt_vistas": {
      "valor": 3672,
      "edad_h": 48,
      "provisional": false,
      "ultima": 4126,
-     "ultima_edad_h": 880.7
+     "ultima_edad_h": 905.0
     },
     "tt_vistas": {
      "valor": null,
@@ -2120,21 +2120,21 @@
      "edad_h": 68.8,
      "provisional": false,
      "ultima": 70.9,
-     "ultima_edad_h": 866.3
+     "ultima_edad_h": 890.7
     },
     "yt_vistas": {
      "valor": 2524,
      "edad_h": 48,
      "provisional": false,
      "ultima": 2946,
-     "ultima_edad_h": 866.3
+     "ultima_edad_h": 890.7
     },
     "tt_vistas": {
      "valor": 252,
      "edad_h": 48,
      "provisional": false,
      "ultima": 265,
-     "ultima_edad_h": 866.2
+     "ultima_edad_h": 890.6
     }
    },
    "publicado": "2026-11-20T12:44+01:00"
@@ -2223,21 +2223,21 @@
      "edad_h": 67.7,
      "provisional": false,
      "ultima": 70.3,
-     "ultima_edad_h": 865.2
+     "ultima_edad_h": 889.6
     },
     "yt_vistas": {
      "valor": 10119,
      "edad_h": 48,
      "provisional": false,
      "ultima": 10325,
-     "ultima_edad_h": 865.2
+     "ultima_edad_h": 889.6
     },
     "tt_vistas": {
      "valor": 256,
      "edad_h": 48,
      "provisional": false,
      "ultima": 268,
-     "ultima_edad_h": 866.2
+     "ultima_edad_h": 890.5
     }
    },
    "publicado": "2026-11-20T13:50+01:00"
@@ -2529,14 +2529,14 @@
      "edad_h": 69.5,
      "provisional": false,
      "ultima": 73.0,
-     "ultima_edad_h": 843.1
+     "ultima_edad_h": 867.4
     },
     "yt_vistas": {
      "valor": 5245,
      "edad_h": 48,
      "provisional": false,
      "ultima": 6149,
-     "ultima_edad_h": 843.1
+     "ultima_edad_h": 867.4
     },
     "tt_vistas": {
      "valor": null,
@@ -2631,21 +2631,21 @@
      "edad_h": 68.6,
      "provisional": false,
      "ultima": 57.7,
-     "ultima_edad_h": 818.1
+     "ultima_edad_h": 842.4
     },
     "yt_vistas": {
      "valor": 2217,
      "edad_h": 48,
      "provisional": false,
      "ultima": 2308,
-     "ultima_edad_h": 818.1
+     "ultima_edad_h": 842.4
     },
     "tt_vistas": {
      "valor": 1066,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 1221,
-     "ultima_edad_h": 818.1
+     "ultima": 1222,
+     "ultima_edad_h": 842.4
     }
    },
    "publicado": "2026-11-22T13:00+01:00"
@@ -2733,14 +2733,14 @@
      "edad_h": 67.6,
      "provisional": false,
      "ultima": 73.3,
-     "ultima_edad_h": 817.1
+     "ultima_edad_h": 841.4
     },
     "yt_vistas": {
      "valor": 4024,
      "edad_h": 48,
      "provisional": false,
      "ultima": 4209,
-     "ultima_edad_h": 817.1
+     "ultima_edad_h": 841.4
     },
     "tt_vistas": {
      "valor": null,
@@ -2835,14 +2835,14 @@
      "edad_h": 66.6,
      "provisional": false,
      "ultima": 65.4,
-     "ultima_edad_h": 816.1
+     "ultima_edad_h": 840.4
     },
     "yt_vistas": {
      "valor": 4667,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 5012,
-     "ultima_edad_h": 816.1
+     "ultima": 5013,
+     "ultima_edad_h": 840.4
     },
     "tt_vistas": {
      "valor": null,
@@ -2938,21 +2938,21 @@
      "edad_h": 66.6,
      "provisional": false,
      "ultima": 63.1,
-     "ultima_edad_h": 792.2
+     "ultima_edad_h": 816.5
     },
     "yt_vistas": {
      "valor": 5407,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 5511,
-     "ultima_edad_h": 792.2
+     "ultima": 5514,
+     "ultima_edad_h": 816.5
     },
     "tt_vistas": {
      "valor": 972,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1044,
-     "ultima_edad_h": 791.7
+     "ultima_edad_h": 816.0
     }
    },
    "publicado": "2026-11-23T14:55+01:00"
@@ -3041,21 +3041,21 @@
      "edad_h": 65.6,
      "provisional": false,
      "ultima": 67.4,
-     "ultima_edad_h": 791.2
+     "ultima_edad_h": 815.5
     },
     "yt_vistas": {
      "valor": 2657,
      "edad_h": 48,
      "provisional": false,
      "ultima": 2831,
-     "ultima_edad_h": 791.2
+     "ultima_edad_h": 815.5
     },
     "tt_vistas": {
      "valor": 862,
      "edad_h": 48,
      "provisional": false,
      "ultima": 877,
-     "ultima_edad_h": 791.2
+     "ultima_edad_h": 815.5
     }
    },
    "publicado": "2026-11-23T15:55+01:00"
@@ -3144,21 +3144,21 @@
      "edad_h": 64.6,
      "provisional": false,
      "ultima": 47.7,
-     "ultima_edad_h": 790.2
+     "ultima_edad_h": 814.5
     },
     "yt_vistas": {
      "valor": 1712,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 1765,
-     "ultima_edad_h": 790.2
+     "ultima": 1766,
+     "ultima_edad_h": 814.5
     },
     "tt_vistas": {
      "valor": 968,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 4600,
-     "ultima_edad_h": 790.2
+     "ultima": 4623,
+     "ultima_edad_h": 814.5
     }
    },
    "publicado": "2026-11-23T16:55+01:00"
@@ -3247,21 +3247,21 @@
      "edad_h": 56.2,
      "provisional": false,
      "ultima": 60.3,
-     "ultima_edad_h": 781.7
+     "ultima_edad_h": 806.1
     },
     "yt_vistas": {
      "valor": 1300,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1541,
-     "ultima_edad_h": 781.7
+     "ultima_edad_h": 806.1
     },
     "tt_vistas": {
      "valor": 235,
      "edad_h": 48,
      "provisional": false,
      "ultima": 247,
-     "ultima_edad_h": 781.6
+     "ultima_edad_h": 806.0
     }
    },
    "publicado": "2026-11-24T01:20+01:00"
@@ -3350,14 +3350,14 @@
      "edad_h": 71.5,
      "provisional": false,
      "ultima": 55.1,
-     "ultima_edad_h": 773.1
+     "ultima_edad_h": 797.4
     },
     "yt_vistas": {
      "valor": 1071,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1162,
-     "ultima_edad_h": 773.1
+     "ultima_edad_h": 797.4
     },
     "tt_vistas": {
      "valor": null,
@@ -3418,15 +3418,15 @@
      "valor": 23.4,
      "edad_h": 70.1,
      "provisional": false,
-     "ultima": 23.4,
-     "ultima_edad_h": 771.6
+     "ultima": 24.6,
+     "ultima_edad_h": 796.0
     },
     "yt_vistas": {
      "valor": 109,
      "edad_h": 48,
      "provisional": false,
      "ultima": 137,
-     "ultima_edad_h": 771.6
+     "ultima_edad_h": 796.0
     },
     "tt_vistas": {
      "valor": null,
@@ -3522,21 +3522,21 @@
      "edad_h": 69.5,
      "provisional": false,
      "ultima": 46.7,
-     "ultima_edad_h": 771.1
+     "ultima_edad_h": 795.4
     },
     "yt_vistas": {
      "valor": 1915,
      "edad_h": 48,
      "provisional": false,
      "ultima": 2152,
-     "ultima_edad_h": 771.1
+     "ultima_edad_h": 795.4
     },
     "tt_vistas": {
      "valor": 11,
      "edad_h": 48,
      "provisional": false,
      "ultima": 15,
-     "ultima_edad_h": 771.1
+     "ultima_edad_h": 795.4
     }
    },
    "publicado": "2026-11-24T12:00+01:00"
@@ -3625,14 +3625,14 @@
      "edad_h": 57.3,
      "provisional": false,
      "ultima": 52.0,
-     "ultima_edad_h": 758.8
+     "ultima_edad_h": 783.1
     },
     "yt_vistas": {
      "valor": 1538,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1550,
-     "ultima_edad_h": 758.8
+     "ultima_edad_h": 783.1
     },
     "tt_vistas": {
      "valor": null,
@@ -3728,14 +3728,14 @@
      "edad_h": 71.2,
      "provisional": false,
      "ultima": 69.5,
-     "ultima_edad_h": 749.1
+     "ultima_edad_h": 773.4
     },
     "yt_vistas": {
      "valor": 1414,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1556,
-     "ultima_edad_h": 749.1
+     "ultima_edad_h": 773.4
     },
     "tt_vistas": {
      "valor": null,
@@ -3831,14 +3831,14 @@
      "edad_h": 69.2,
      "provisional": false,
      "ultima": 54.6,
-     "ultima_edad_h": 747.1
+     "ultima_edad_h": 771.4
     },
     "yt_vistas": {
      "valor": 1618,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1777,
-     "ultima_edad_h": 747.1
+     "ultima_edad_h": 771.4
     },
     "tt_vistas": {
      "valor": null,
@@ -3933,14 +3933,14 @@
      "edad_h": 70.3,
      "provisional": false,
      "ultima": 94.3,
-     "ultima_edad_h": 724.1
+     "ultima_edad_h": 748.4
     },
     "yt_vistas": {
      "valor": 5645,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 7288,
-     "ultima_edad_h": 724.1
+     "ultima": 7289,
+     "ultima_edad_h": 748.4
     },
     "tt_vistas": {
      "valor": null,
@@ -4035,14 +4035,14 @@
      "edad_h": 69.3,
      "provisional": false,
      "ultima": 55.1,
-     "ultima_edad_h": 723.1
+     "ultima_edad_h": 747.4
     },
     "yt_vistas": {
      "valor": 1099,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1101,
-     "ultima_edad_h": 723.1
+     "ultima_edad_h": 747.4
     },
     "tt_vistas": {
      "valor": null,
@@ -4137,14 +4137,14 @@
      "edad_h": 68.3,
      "provisional": false,
      "ultima": 83.9,
-     "ultima_edad_h": 722.1
+     "ultima_edad_h": 746.4
     },
     "yt_vistas": {
      "valor": 5105,
      "edad_h": 48,
      "provisional": false,
      "ultima": 6387,
-     "ultima_edad_h": 722.1
+     "ultima_edad_h": 746.4
     },
     "tt_vistas": {
      "valor": null,
@@ -4240,21 +4240,21 @@
      "edad_h": 67.4,
      "provisional": false,
      "ultima": 51.7,
-     "ultima_edad_h": 721.2
+     "ultima_edad_h": 745.5
     },
     "yt_vistas": {
      "valor": 1103,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1152,
-     "ultima_edad_h": 721.2
+     "ultima_edad_h": 745.5
     },
     "tt_vistas": {
      "valor": 239,
      "edad_h": 48,
      "provisional": false,
      "ultima": 249,
-     "ultima_edad_h": 721.2
+     "ultima_edad_h": 745.5
     }
    },
    "publicado": "2026-11-26T13:52+01:00"
@@ -4343,21 +4343,21 @@
      "edad_h": 65.3,
      "provisional": false,
      "ultima": 44.7,
-     "ultima_edad_h": 719.1
+     "ultima_edad_h": 743.4
     },
     "yt_vistas": {
      "valor": 1001,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1011,
-     "ultima_edad_h": 719.1
+     "ultima_edad_h": 743.4
     },
     "tt_vistas": {
      "valor": 195,
      "edad_h": 48,
      "provisional": false,
      "ultima": 199,
-     "ultima_edad_h": 719.1
+     "ultima_edad_h": 743.4
     }
    },
    "publicado": "2026-11-26T16:00+01:00"
@@ -4446,21 +4446,21 @@
      "edad_h": 63.3,
      "provisional": false,
      "ultima": 102.8,
-     "ultima_edad_h": 717.1
+     "ultima_edad_h": 741.4
     },
     "yt_vistas": {
      "valor": 1251,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1578,
-     "ultima_edad_h": 717.1
+     "ultima_edad_h": 741.4
     },
     "tt_vistas": {
      "valor": 180,
      "edad_h": 48,
      "provisional": false,
      "ultima": 184,
-     "ultima_edad_h": 717.1
+     "ultima_edad_h": 741.4
     }
    },
    "publicado": "2026-11-26T18:00+01:00"
@@ -4584,14 +4584,14 @@
      "edad_h": 69.7,
      "provisional": false,
      "ultima": 74.8,
-     "ultima_edad_h": 674.2
+     "ultima_edad_h": 698.5
     },
     "yt_vistas": {
      "valor": 1174,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1232,
-     "ultima_edad_h": 674.2
+     "ultima_edad_h": 698.5
     },
     "tt_vistas": {
      "valor": null,
@@ -4653,14 +4653,14 @@
      "edad_h": 68.7,
      "provisional": false,
      "ultima": 53.9,
-     "ultima_edad_h": 673.2
+     "ultima_edad_h": 697.5
     },
     "yt_vistas": {
      "valor": 1742,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1797,
-     "ultima_edad_h": 673.2
+     "ultima_edad_h": 697.5
     },
     "tt_vistas": {
      "valor": null,
@@ -4722,14 +4722,14 @@
      "edad_h": 67.7,
      "provisional": false,
      "ultima": 75.1,
-     "ultima_edad_h": 672.2
+     "ultima_edad_h": 696.5
     },
     "yt_vistas": {
      "valor": 4898,
      "edad_h": 48,
      "provisional": false,
      "ultima": 5396,
-     "ultima_edad_h": 672.2
+     "ultima_edad_h": 696.5
     },
     "tt_vistas": {
      "valor": null,
@@ -4825,21 +4825,21 @@
      "edad_h": 66.1,
      "provisional": false,
      "ultima": 66.1,
-     "ultima_edad_h": 622.5
+     "ultima_edad_h": 646.8
     },
     "yt_vistas": {
      "valor": 1139,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1156,
-     "ultima_edad_h": 622.5
+     "ultima_edad_h": 646.8
     },
     "tt_vistas": {
      "valor": 854,
      "edad_h": 48,
      "provisional": false,
      "ultima": 880,
-     "ultima_edad_h": 622.4
+     "ultima_edad_h": 646.7
     }
    },
    "publicado": "2026-11-30T16:37+01:00"
@@ -4928,21 +4928,21 @@
      "edad_h": 65.1,
      "provisional": false,
      "ultima": 56.9,
-     "ultima_edad_h": 621.4
+     "ultima_edad_h": 645.7
     },
     "yt_vistas": {
      "valor": 1129,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1202,
-     "ultima_edad_h": 621.4
+     "ultima_edad_h": 645.7
     },
     "tt_vistas": {
      "valor": 739,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 962,
-     "ultima_edad_h": 621.4
+     "ultima": 964,
+     "ultima_edad_h": 645.7
     }
    },
    "publicado": "2026-11-30T17:40+01:00"
@@ -5031,21 +5031,21 @@
      "edad_h": 64.1,
      "provisional": false,
      "ultima": 42.2,
-     "ultima_edad_h": 620.4
+     "ultima_edad_h": 644.7
     },
     "yt_vistas": {
      "valor": 1060,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1079,
-     "ultima_edad_h": 620.4
+     "ultima_edad_h": 644.7
     },
     "tt_vistas": {
      "valor": 762,
      "edad_h": 48,
      "provisional": false,
      "ultima": 787,
-     "ultima_edad_h": 620.4
+     "ultima_edad_h": 644.7
     }
    },
    "publicado": "2026-11-30T18:40+01:00"
@@ -5100,14 +5100,14 @@
      "edad_h": 63.6,
      "provisional": false,
      "ultima": 21.7,
-     "ultima_edad_h": 619.9
+     "ultima_edad_h": 644.3
     },
     "yt_vistas": {
      "valor": 5,
      "edad_h": 48,
      "provisional": false,
      "ultima": 16,
-     "ultima_edad_h": 619.9
+     "ultima_edad_h": 644.3
     },
     "tt_vistas": {
      "valor": null,
@@ -5203,21 +5203,21 @@
      "edad_h": 61.5,
      "provisional": false,
      "ultima": 55.5,
-     "ultima_edad_h": 547.2
+     "ultima_edad_h": 571.6
     },
     "yt_vistas": {
      "valor": 1117,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 1147,
-     "ultima_edad_h": 547.2
+     "ultima": 1153,
+     "ultima_edad_h": 571.6
     },
     "tt_vistas": {
      "valor": 4617,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 4796,
-     "ultima_edad_h": 547.2
+     "ultima": 4798,
+     "ultima_edad_h": 571.5
     }
    },
    "publicado": "2026-12-03T19:50+01:00"
@@ -5306,21 +5306,21 @@
      "edad_h": 60.4,
      "provisional": false,
      "ultima": 68.5,
-     "ultima_edad_h": 546.2
+     "ultima_edad_h": 570.5
     },
     "yt_vistas": {
      "valor": 2062,
      "edad_h": 48,
      "provisional": false,
      "ultima": 2336,
-     "ultima_edad_h": 546.2
+     "ultima_edad_h": 570.5
     },
     "tt_vistas": {
      "valor": 1274,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1307,
-     "ultima_edad_h": 546.2
+     "ultima_edad_h": 570.5
     }
    },
    "publicado": "2026-12-03T20:55+01:00"
@@ -5409,21 +5409,21 @@
      "edad_h": 59.4,
      "provisional": false,
      "ultima": 49.7,
-     "ultima_edad_h": 545.2
+     "ultima_edad_h": 569.5
     },
     "yt_vistas": {
      "valor": 1390,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1449,
-     "ultima_edad_h": 545.2
+     "ultima_edad_h": 569.5
     },
     "tt_vistas": {
      "valor": 2716,
      "edad_h": 48,
      "provisional": false,
      "ultima": 2754,
-     "ultima_edad_h": 545.2
+     "ultima_edad_h": 569.5
     }
    },
    "publicado": "2026-12-03T21:55+01:00"
@@ -5512,21 +5512,21 @@
      "edad_h": 64.7,
      "provisional": false,
      "ultima": 76.2,
-     "ultima_edad_h": 502.3
+     "ultima_edad_h": 526.6
     },
     "yt_vistas": {
      "valor": 4516,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 4946,
-     "ultima_edad_h": 502.3
+     "ultima": 4947,
+     "ultima_edad_h": 526.6
     },
     "tt_vistas": {
      "valor": 2766,
      "edad_h": 48,
      "provisional": false,
      "ultima": 2801,
-     "ultima_edad_h": 502.2
+     "ultima_edad_h": 526.5
     }
    },
    "publicado": "2026-12-05T16:49+01:00"
@@ -5615,21 +5615,21 @@
      "edad_h": 63.6,
      "provisional": false,
      "ultima": 69.3,
-     "ultima_edad_h": 501.2
+     "ultima_edad_h": 525.5
     },
     "yt_vistas": {
      "valor": 2159,
      "edad_h": 48,
      "provisional": false,
      "ultima": 2212,
-     "ultima_edad_h": 501.2
+     "ultima_edad_h": 525.5
     },
     "tt_vistas": {
      "valor": 2279,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 2398,
-     "ultima_edad_h": 501.2
+     "ultima": 2400,
+     "ultima_edad_h": 525.5
     }
    },
    "publicado": "2026-12-05T17:55+01:00"
@@ -5718,21 +5718,21 @@
      "edad_h": 62.6,
      "provisional": false,
      "ultima": 59.5,
-     "ultima_edad_h": 500.2
+     "ultima_edad_h": 524.5
     },
     "yt_vistas": {
      "valor": 1386,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1433,
-     "ultima_edad_h": 500.2
+     "ultima_edad_h": 524.5
     },
     "tt_vistas": {
      "valor": 2917,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 3171,
-     "ultima_edad_h": 500.2
+     "ultima": 3176,
+     "ultima_edad_h": 524.5
     }
    },
    "publicado": "2026-12-05T18:55+01:00"
@@ -5821,21 +5821,21 @@
      "edad_h": 55.2,
      "provisional": false,
      "ultima": 52.8,
-     "ultima_edad_h": 468.2
+     "ultima_edad_h": 492.5
     },
     "yt_vistas": {
      "valor": 1105,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1134,
-     "ultima_edad_h": 468.2
+     "ultima_edad_h": 492.5
     },
     "tt_vistas": {
      "valor": 730,
      "edad_h": 48,
      "provisional": false,
      "ultima": 736,
-     "ultima_edad_h": 468.1
+     "ultima_edad_h": 492.4
     }
    },
    "publicado": "2026-12-07T02:53+01:00"
@@ -5924,21 +5924,21 @@
      "edad_h": 70.2,
      "provisional": false,
      "ultima": 88.6,
-     "ultima_edad_h": 459.1
+     "ultima_edad_h": 483.4
     },
     "yt_vistas": {
      "valor": 25603,
      "edad_h": 48,
      "provisional": false,
      "ultima": 30405,
-     "ultima_edad_h": 459.1
+     "ultima_edad_h": 483.4
     },
     "tt_vistas": {
      "valor": 2758,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 2818,
-     "ultima_edad_h": 459.1
+     "ultima": 2819,
+     "ultima_edad_h": 483.4
     }
    },
    "publicado": "2026-12-07T12:00+01:00"
@@ -6027,21 +6027,21 @@
      "edad_h": 64.2,
      "provisional": false,
      "ultima": 77.3,
-     "ultima_edad_h": 453.1
+     "ultima_edad_h": 477.4
     },
     "yt_vistas": {
      "valor": 5264,
      "edad_h": 48,
      "provisional": false,
      "ultima": 5946,
-     "ultima_edad_h": 453.1
+     "ultima_edad_h": 477.4
     },
     "tt_vistas": {
      "valor": 2480,
      "edad_h": 48,
      "provisional": false,
      "ultima": 2528,
-     "ultima_edad_h": 453.1
+     "ultima_edad_h": 477.4
     }
    },
    "publicado": "2026-12-07T18:00+01:00"
@@ -6130,21 +6130,21 @@
      "edad_h": 62.7,
      "provisional": false,
      "ultima": 59.4,
-     "ultima_edad_h": 427.9
+     "ultima_edad_h": 452.2
     },
     "yt_vistas": {
      "valor": 1579,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1739,
-     "ultima_edad_h": 427.9
+     "ultima_edad_h": 452.2
     },
     "tt_vistas": {
      "valor": 1607,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1649,
-     "ultima_edad_h": 427.4
+     "ultima_edad_h": 451.7
     }
    },
    "publicado": "2026-12-08T19:12+01:00"
@@ -6233,21 +6233,21 @@
      "edad_h": 61.7,
      "provisional": false,
      "ultima": 50.2,
-     "ultima_edad_h": 426.8
+     "ultima_edad_h": 451.1
     },
     "yt_vistas": {
      "valor": 1276,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1315,
-     "ultima_edad_h": 426.8
+     "ultima_edad_h": 451.1
     },
     "tt_vistas": {
      "valor": 1715,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1753,
-     "ultima_edad_h": 426.8
+     "ultima_edad_h": 451.1
     }
    },
    "publicado": "2026-12-08T20:15+01:00"
@@ -6336,21 +6336,21 @@
      "edad_h": 60.7,
      "provisional": false,
      "ultima": 49.5,
-     "ultima_edad_h": 425.8
+     "ultima_edad_h": 450.1
     },
     "yt_vistas": {
      "valor": 1284,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1302,
-     "ultima_edad_h": 425.8
+     "ultima_edad_h": 450.1
     },
     "tt_vistas": {
      "valor": 2032,
      "edad_h": 48,
      "provisional": false,
      "ultima": 2067,
-     "ultima_edad_h": 425.8
+     "ultima_edad_h": 450.1
     }
    },
    "publicado": "2026-12-08T21:15+01:00"
@@ -6405,14 +6405,14 @@
      "edad_h": 63.8,
      "provisional": false,
      "ultima": 64.3,
-     "ultima_edad_h": 405.1
+     "ultima_edad_h": 429.4
     },
     "yt_vistas": {
      "valor": 4131,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 4396,
-     "ultima_edad_h": 405.1
+     "ultima": 4398,
+     "ultima_edad_h": 429.4
     },
     "tt_vistas": {
      "valor": null,
@@ -6474,14 +6474,14 @@
      "edad_h": 62.8,
      "provisional": false,
      "ultima": 47.6,
-     "ultima_edad_h": 404.1
+     "ultima_edad_h": 428.4
     },
     "yt_vistas": {
      "valor": 1414,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1521,
-     "ultima_edad_h": 404.1
+     "ultima_edad_h": 428.4
     },
     "tt_vistas": {
      "valor": null,
@@ -6543,21 +6543,21 @@
      "edad_h": 61.8,
      "provisional": false,
      "ultima": 65.2,
-     "ultima_edad_h": 403.1
+     "ultima_edad_h": 427.4
     },
     "yt_vistas": {
      "valor": 1144,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 1238,
-     "ultima_edad_h": 403.1
+     "ultima": 1240,
+     "ultima_edad_h": 427.4
     },
     "tt_vistas": {
      "valor": 1853,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1874,
-     "ultima_edad_h": 403.1
+     "ultima_edad_h": 427.4
     }
    },
    "publicado": "2026-12-09T20:00+01:00"
@@ -6612,21 +6612,21 @@
      "edad_h": 69.1,
      "provisional": false,
      "ultima": 61.9,
-     "ultima_edad_h": 386.2
+     "ultima_edad_h": 410.5
     },
     "yt_vistas": {
      "valor": 1480,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1552,
-     "ultima_edad_h": 386.2
+     "ultima_edad_h": 410.5
     },
     "tt_vistas": {
      "valor": 645,
      "edad_h": 48,
      "provisional": false,
      "ultima": 662,
-     "ultima_edad_h": 386.1
+     "ultima_edad_h": 410.4
     }
    },
    "publicado": "2026-12-10T12:54+01:00"
@@ -6681,21 +6681,21 @@
      "edad_h": 68.0,
      "provisional": false,
      "ultima": 53.5,
-     "ultima_edad_h": 385.1
+     "ultima_edad_h": 409.4
     },
     "yt_vistas": {
      "valor": 1164,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1180,
-     "ultima_edad_h": 385.1
+     "ultima_edad_h": 409.4
     },
     "tt_vistas": {
      "valor": 2261,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 2296,
-     "ultima_edad_h": 385.1
+     "ultima": 2297,
+     "ultima_edad_h": 409.4
     }
    },
    "publicado": "2026-12-10T14:00+01:00"
@@ -6750,21 +6750,21 @@
      "edad_h": 67.0,
      "provisional": false,
      "ultima": 36.2,
-     "ultima_edad_h": 384.1
+     "ultima_edad_h": 408.4
     },
     "yt_vistas": {
      "valor": 1048,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1077,
-     "ultima_edad_h": 384.1
+     "ultima_edad_h": 408.4
     },
     "tt_vistas": {
      "valor": 1723,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 1807,
-     "ultima_edad_h": 384.1
+     "ultima": 1812,
+     "ultima_edad_h": 408.4
     }
    },
    "publicado": "2026-12-10T15:00+01:00"
@@ -6888,14 +6888,14 @@
      "edad_h": 65.0,
      "provisional": false,
      "ultima": 55.3,
-     "ultima_edad_h": 357.5
+     "ultima_edad_h": 381.8
     },
     "yt_vistas": {
      "valor": 1129,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 1169,
-     "ultima_edad_h": 357.5
+     "ultima": 1171,
+     "ultima_edad_h": 381.8
     },
     "tt_vistas": {
      "valor": null,
@@ -6957,14 +6957,14 @@
      "edad_h": 64.0,
      "provisional": false,
      "ultima": 54.8,
-     "ultima_edad_h": 356.5
+     "ultima_edad_h": 380.8
     },
     "yt_vistas": {
      "valor": 1579,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1618,
-     "ultima_edad_h": 356.5
+     "ultima_edad_h": 380.8
     },
     "tt_vistas": {
      "valor": null,
@@ -7026,21 +7026,21 @@
      "edad_h": 67.1,
      "provisional": false,
      "ultima": 57.4,
-     "ultima_edad_h": 212.0
+     "ultima_edad_h": 236.3
     },
     "yt_vistas": {
      "valor": 1519,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 1545,
-     "ultima_edad_h": 212.0
+     "ultima": 1546,
+     "ultima_edad_h": 236.3
     },
     "tt_vistas": {
      "valor": 823,
      "edad_h": 48,
      "provisional": false,
      "ultima": 830,
-     "ultima_edad_h": 211.9
+     "ultima_edad_h": 236.2
     }
    },
    "publicado": "2026-12-17T19:06+01:00"
@@ -7095,21 +7095,21 @@
      "edad_h": 66.1,
      "provisional": false,
      "ultima": 71.2,
-     "ultima_edad_h": 211.0
+     "ultima_edad_h": 235.3
     },
     "yt_vistas": {
      "valor": 3349,
      "edad_h": 48,
      "provisional": false,
      "ultima": 3371,
-     "ultima_edad_h": 211.0
+     "ultima_edad_h": 235.3
     },
     "tt_vistas": {
      "valor": 1187,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1200,
-     "ultima_edad_h": 211.0
+     "ultima_edad_h": 235.3
     }
    },
    "publicado": "2026-12-17T20:06+01:00"
@@ -7164,21 +7164,21 @@
      "edad_h": 65.1,
      "provisional": false,
      "ultima": 104.6,
-     "ultima_edad_h": 210.0
+     "ultima_edad_h": 234.3
     },
     "yt_vistas": {
      "valor": 1230,
      "edad_h": 48,
      "provisional": false,
      "ultima": 1253,
-     "ultima_edad_h": 210.0
+     "ultima_edad_h": 234.3
     },
     "tt_vistas": {
      "valor": 927,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 934,
-     "ultima_edad_h": 210.0
+     "ultima": 936,
+     "ultima_edad_h": 234.3
     }
    },
    "publicado": "2026-12-17T21:06+01:00"
@@ -7233,21 +7233,21 @@
      "edad_h": null,
      "provisional": false,
      "ultima": 64.5,
-     "ultima_edad_h": 192.8
+     "ultima_edad_h": 217.1
     },
     "yt_vistas": {
      "valor": 1234,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 1248,
-     "ultima_edad_h": 192.8
+     "ultima": 1249,
+     "ultima_edad_h": 217.1
     },
     "tt_vistas": {
      "valor": 784,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 834,
-     "ultima_edad_h": 192.7
+     "ultima": 842,
+     "ultima_edad_h": 217.1
     }
    },
    "publicado": "2026-12-18T14:18+01:00"
@@ -7302,21 +7302,21 @@
      "edad_h": 70.0,
      "provisional": false,
      "ultima": 34.2,
-     "ultima_edad_h": 165.2
+     "ultima_edad_h": 189.5
     },
     "yt_vistas": {
      "valor": 1206,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 1214,
-     "ultima_edad_h": 165.2
+     "ultima": 1215,
+     "ultima_edad_h": 189.5
     },
     "tt_vistas": {
      "valor": 690,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 701,
-     "ultima_edad_h": 165.1
+     "ultima": 704,
+     "ultima_edad_h": 189.5
     }
    },
    "publicado": "2026-12-19T17:54+01:00"
@@ -7381,7 +7381,7 @@
      "edad_h": 48,
      "provisional": false,
      "ultima": 280,
-     "ultima_edad_h": 912.1
+     "ultima_edad_h": 936.4
     }
    }
   },
@@ -7445,7 +7445,7 @@
      "edad_h": 48,
      "provisional": false,
      "ultima": 287,
-     "ultima_edad_h": 882.1
+     "ultima_edad_h": 906.4
     }
    }
   },
@@ -7509,7 +7509,7 @@
      "edad_h": 48,
      "provisional": false,
      "ultima": 246,
-     "ultima_edad_h": 817.1
+     "ultima_edad_h": 841.4
     }
    }
   },
@@ -7572,8 +7572,8 @@
      "valor": 3922,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 4302,
-     "ultima_edad_h": 816.1
+     "ultima": 4314,
+     "ultima_edad_h": 840.4
     }
    }
   },
@@ -7637,7 +7637,7 @@
      "edad_h": 48,
      "provisional": false,
      "ultima": 269,
-     "ultima_edad_h": 773.1
+     "ultima_edad_h": 797.4
     }
    }
   },
@@ -7701,7 +7701,7 @@
      "edad_h": 48,
      "provisional": false,
      "ultima": 294,
-     "ultima_edad_h": 771.5
+     "ultima_edad_h": 795.8
     }
    }
   },
@@ -7765,7 +7765,7 @@
      "edad_h": 48,
      "provisional": false,
      "ultima": 15,
-     "ultima_edad_h": 769.6
+     "ultima_edad_h": 793.9
     }
    }
   },
@@ -7829,7 +7829,7 @@
      "edad_h": 48,
      "provisional": false,
      "ultima": 13,
-     "ultima_edad_h": 767.6
+     "ultima_edad_h": 791.9
     }
    }
   },
@@ -7893,7 +7893,7 @@
      "edad_h": 48,
      "provisional": false,
      "ultima": 12,
-     "ultima_edad_h": 765.6
+     "ultima_edad_h": 789.9
     }
    }
   },
@@ -7957,7 +7957,7 @@
      "edad_h": 48,
      "provisional": false,
      "ultima": 8,
-     "ultima_edad_h": 763.6
+     "ultima_edad_h": 787.9
     }
    }
   },
@@ -8277,7 +8277,7 @@
      "edad_h": 48,
      "provisional": false,
      "ultima": 1368,
-     "ultima_edad_h": 619.8
+     "ultima_edad_h": 644.1
     }
    }
   },
@@ -8341,7 +8341,7 @@
      "edad_h": 48,
      "provisional": false,
      "ultima": 2283,
-     "ultima_edad_h": 405.1
+     "ultima_edad_h": 429.4
     }
    }
   },
@@ -8404,8 +8404,8 @@
      "valor": 2211,
      "edad_h": 48,
      "provisional": false,
-     "ultima": 2255,
-     "ultima_edad_h": 404.1
+     "ultima": 2257,
+     "ultima_edad_h": 428.4
     }
    }
   },
@@ -8469,7 +8469,7 @@
      "edad_h": 48,
      "provisional": false,
      "ultima": 570,
-     "ultima_edad_h": 359.3
+     "ultima_edad_h": 383.6
     }
    }
   },
@@ -8533,7 +8533,7 @@
      "edad_h": 48,
      "provisional": false,
      "ultima": 684,
-     "ultima_edad_h": 358.2
+     "ultima_edad_h": 382.6
     }
    }
   },
@@ -8597,7 +8597,7 @@
      "edad_h": 48,
      "provisional": false,
      "ultima": 944,
-     "ultima_edad_h": 357.2
+     "ultima_edad_h": 381.6
     }
    }
   }
@@ -10781,80 +10781,80 @@
  ],
  "confundidas": [],
  "audiencia": {
-  "desde": "2026-11-28",
+  "desde": "2026-11-29",
   "edad": {
    "age13-17": 7.5,
    "age18-24": 13.5,
    "age25-34": 34.0,
    "age35-44": 24.8,
    "age45-54": 13.6,
-   "age55-64": 4.0,
-   "age65-": 2.8
+   "age55-64": 3.9000000000000004,
+   "age65-": 2.6
   },
   "genero": {
-   "female": 32.3,
-   "male": 67.8,
+   "female": 31.8,
+   "male": 68.0,
    "genderUserSpecified": 0.1
   },
   "paises": {
-   "MX": 29.014303520961633,
-   "ES": 25.610583865035974,
-   "AR": 11.14415826432512,
-   "PE": 8.551259425637735,
-   "CO": 7.9576447938392425,
-   "CL": 6.10275333522566,
-   "VE": 3.967715262436905,
-   "EC": 3.0890175122487014,
-   "DO": 2.3547125103358058,
-   "BO": 2.207851509953227
+   "MX": 28.152285915722107,
+   "ES": 26.227018818807963,
+   "AR": 11.281794023537069,
+   "PE": 8.575573512663375,
+   "CO": 8.008839958783014,
+   "CL": 6.1079776560551,
+   "VE": 3.9888280275503005,
+   "EC": 3.0600900265741093,
+   "DO": 2.382179076956451,
+   "BO": 2.2154129833505074
   },
   "seg_por_vista_pais": {
-   "MX": 27.731178222033176,
-   "ES": 21.861025443330764,
-   "AR": 29.07641196013289,
-   "PE": 27.4671669793621,
-   "CO": 27.822580645161292,
-   "CL": 29.314459049544993,
-   "VE": 25.828926905132192,
-   "EC": 25.769077107471034,
-   "DO": 33.144654088050316,
-   "BO": 24.885410844046955
+   "MX": 27.40801387015989,
+   "ES": 21.92617866004963,
+   "AR": 28.30188679245283,
+   "PE": 27.206324110671936,
+   "CO": 28.115794819705435,
+   "CL": 29.60710321864595,
+   "VE": 25.92114208021754,
+   "EC": 25.547186530793088,
+   "DO": 33.0221969265794,
+   "BO": 24.93268053855569
   },
-  "vistas_con_pais": 81029,
-  "latam": 74.38941613496402,
-  "espana": 25.610583865035974,
+  "vistas_con_pais": 73756,
+  "latam": 73.77298118119204,
+  "espana": 26.227018818807963,
   "suscritos": [
    [
     "UNSUBSCRIBED",
-    93223,
-    72.46
+    84969,
+    72.41
    ],
    [
     "SUBSCRIBED",
-    170,
-    51.82
+    160,
+    53.49
    ]
   ],
   "edad_genero": [
    [
     "age13-17",
     "female",
-    1.6
+    1.5
    ],
    [
     "age13-17",
     "male",
-    5.9
+    6
    ],
    [
     "age18-24",
     "female",
-    2.4
+    2.3
    ],
    [
     "age18-24",
     "male",
-    11.1
+    11.2
    ],
    [
     "age18-24",
@@ -10864,12 +10864,12 @@
    [
     "age25-34",
     "female",
-    9.9
+    9.7
    ],
    [
     "age25-34",
     "male",
-    24
+    24.2
    ],
    [
     "age25-34",
@@ -10904,17 +10904,17 @@
    [
     "age55-64",
     "male",
-    2.8
+    2.7
    ],
    [
     "age65-",
     "female",
-    1.2
+    1.1
    ],
    [
     "age65-",
     "male",
-    1.6
+    1.5
    ]
   ],
   "objetivo": {
@@ -10930,7 +10930,7 @@
     "CO"
    ],
    "dentro_edad": 47.5,
-   "dentro_pais": 73.72669044416197
+   "dentro_pais": 73.66993871685015
   }
  },
  "audiencia_por_tema": {

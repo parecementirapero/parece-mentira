@@ -416,7 +416,7 @@ Curva de TikTok: se va el **37 %** en los 3 primeros segundos; en el segundo 10 
 - Aguanta en 28–31 s (27 → 26 %): «En dos mil once, la NASA bajó una de sus sondas hasta solo veintiún kilómetros de la superficie… y fotografió los senderos que dejaron al caminar.»
 - Aguanta en 37–40 s (18 → 18 %): «Diminutos meteoritos, más finos que un grano de arena, golpean la Luna sin parar y la van limando muy despacio.»
 
-Curva de YouTube: se va el **-29 %** en los 3 primeros segundos; en el segundo 10 queda el 112 %.
+Curva de YouTube: se va el **-29 %** en los 3 primeros segundos; en el segundo 10 queda el 111 %.
 - Escalón en 47–48 s (66 → 30 %): «Tan despacio que esta pisada podría seguir ahí dentro de millones de años.»
 - Escalón en 36–37 s (77 → 74 %): «Se ve el rastro, como una línea oscura sobre el gris.»
 - Escalón en 37–37 s (74 → 72 %): «¿Durarán para siempre?»

@@ -1,4 +1,4 @@
-# Estudio de audiencia y rendimiento — 2026-12-26 15:51
+# Estudio de audiencia y rendimiento — 2026-12-27 15:24
 
 Generado por `python3 estadisticas/estudio todo`. Método: `estadisticas/estudio/README.md`. Niveles: **pista** (menos de 5 vídeos por grupo o indistinguible del azar: solo para decidir qué probar), **indicio** (5 o más por grupo, p < 0,10 y mismo sentido en YouTube y TikTok), **regla** (10 o más por grupo, intervalo que no cruza el cero, repetido en dos semanas y p corregido por el número de comparaciones; o un experimento con ficha previa cerrado a favor).
 
@@ -199,21 +199,21 @@ _Una correlación no dice qué causa qué. Sin experimento, nunca pasa de «indi
 
 ## 5. Quién nos ve (YouTube, canal)
 
-Desde 2026-11-28. Solo usuarios con sesión iniciada; edad y género los estima YouTube.
+Desde 2026-11-29. Solo usuarios con sesión iniciada; edad y género los estima YouTube.
 
 | Edad | % | Mujeres | Hombres |
 |---|---|---|---|
-| 13–17 | 7,5 | 1,6 | 5,9 |
-| 18–24 | 13,5 | 2,4 | 11,1 |
-| 25–34 | 34,0 | 9,9 | 24,0 |
+| 13–17 | 7,5 | 1,5 | 6,0 |
+| 18–24 | 13,5 | 2,3 | 11,2 |
+| 25–34 | 34,0 | 9,7 | 24,2 |
 | 35–44 | 24,8 | 10,9 | 13,9 |
 | 45–54 | 13,6 | 5,1 | 8,5 |
-| 55–64 | 4,0 | 1,2 | 2,8 |
-| 65+ | 2,8 | 1,2 | 1,6 |
+| 55–64 | 3,9 | 1,2 | 2,7 |
+| 65+ | 2,6 | 1,1 | 1,5 |
 
-- Hombres 67,8 % · mujeres 32,3 %.
-- España 25,6 % · Latinoamérica 74,4 % de las 81.029 vistas con país.
-- Por país (% de vistas · segundos por vista): México 29,0 % · 27,7 s · España 25,6 % · 21,9 s · Argentina 11,1 % · 29,1 s · Perú 8,6 % · 27,5 s · Colombia 8,0 % · 27,8 s · Chile 6,1 % · 29,3 s · Venezuela 4,0 % · 25,8 s · Ecuador 3,1 % · 25,8 s.
+- Hombres 68,0 % · mujeres 31,8 %.
+- España 26,2 % · Latinoamérica 73,8 % de las 73.756 vistas con país.
+- Por país (% de vistas · segundos por vista): México 28,2 % · 27,4 s · España 26,2 % · 21,9 s · Argentina 11,3 % · 28,3 s · Perú 8,6 % · 27,2 s · Colombia 8,0 % · 28,1 s · Chile 6,1 % · 29,6 s · Venezuela 4,0 % · 25,9 s · Ecuador 3,1 % · 25,5 s.
 
 **Público objetivo (propuesta de Claude, sin confirmar por Nico y Jorge)**: edades 18–24, 25–34; países España, México, Argentina, Colombia.
 - Hoy el **47,5 %** de la audiencia está en esas edades y el **73,7 %** de las vistas viene de esos países.
