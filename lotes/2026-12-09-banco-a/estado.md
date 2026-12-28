@@ -108,3 +108,6 @@ Con la voz real hay que volver a mirar la hoja y pasar `--mp4` (mide el movimien
    python3 -m motor.portadas --elegir $DIR/0N/portadas N --motivo "…"
    ```
 6. Ficha de variables (AGENTE §6; el 03 con `experimento=` el del gancho de contraste si se abre en `estadisticas/experimentos/`), `estado` → «en revisión» en `metadatos.json` y aquí, MP4 y portadas a la carpeta local del lote y al chat.
+
+## Con voz (2026-12-28, Agente 20:00 (Jorge))
+Banco #13–15 → lote del turno **2026-12-27-tarde** (ver `lotes/2026-12-27-tarde/estado.md`). Estado: **en revisión** en https://claude.ai/code/session_019BG1dH7kZ1LJMRTt4VtvdP. `calidad-0N.md` = versión con voz (87, 79, 66; sin ❌).

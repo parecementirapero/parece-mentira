@@ -4,6 +4,21 @@ Lo más reciente arriba. Cada entrada: fecha, quién, rama, commit, qué se hizo
 
 ---
 
+## 2026-12-28 02:05 — Agente 20:00 (Jorge) — rama `main` — lote 2026-12-27-tarde (banco #13–15) en revisión
+**Qué pasó**: la tarea de las 20:00 del 27-12 se disparó el 28-12 a la 01:43.
+**Hecho**:
+- Reserva (499567d). Banco #13–15 = `2026-12-09-banco-a` 01–03 (la Gran Mancha Roja, el corazón de la ballena azul, la pirámide blanca).
+- ElevenLabs por la API desde el Mac: 24.521 → voz de los 3 (`voz.py --sin-contexto`) → 23.576.
+- `gen_NN.py` con la voz real; arreglos en `gen_03.py` («50 PISOS» dura todo el plano; plano 0 con más empuje). Hojas miradas, render, ffprobe, `motor.calidad --mp4` sin ❌ (87, 79, 66).
+- Portadas: 01 = candidata 4 (dato), 02 = candidata 1, 03 compuesta a mano (fotograma 20,25 s). `metadatos.json` del 2026-12-09-banco-a con portada, versión, SHA (Mac y render), duración, descripciones cortas.
+- Vídeos y portadas en el chat https://claude.ai/code/session_019BG1dH7kZ1LJMRTt4VtvdP; MP4, SRT, manifiestos y portadas en el Mac (`lotes/2026-12-09-banco-a/`). Correo de aviso 1a2ba250da0d30de. `BANCO.md` → «Usados».
+**Truco**: los MP4 de más de 25 MB no pasan a `device_commit_files` por `stagedPath`: primero `SendUserFile` y luego `device_commit_files` con su `fileUuid`.
+**No hecho**: fichas de variables, datos de Studio (§1.8), comentarios (§8b).
+**Pruebas**: `motor.calidad --mp4` ×3, ffprobe ×3. No se tocó `motor/`.
+**Siguiente paso**: «ok» en el chat → YouTube por API separados 1 h y TikTok por el navegador. Próximo turno: banco #16–18 (`2026-12-09-banco-b`).
+
+---
+
 ## 2026-12-26 01:35 — Agente 20:00 (Jorge) — rama `main` — lote 2026-12-25-tarde (banco #10–12) en revisión
 **Qué pasó**: la tarea de las 20:00 del 25-12 se disparó el 26-12 a la 01:00. Entre el 19-12 y el 25-12 no hay registro de turnos de lote.
 **Hecho**:

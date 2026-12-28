@@ -39,9 +39,9 @@ def barrido(x0, x1, y, t0, t1, z=0.5):
 
 @v.plano(0, "gancho: la pirámide blanca y reluciente sube enorme y un reflejo de sol barre su cara")
 def _(d):
-    return P(CIELO, [BG("bg_giza"), pir("piramide_blanca", 540, 900, keys=[{"t": 0, "y": SG - 900 / 2 + 70 / 860 * 900 + 160, "escala": 0.94}, {"t": 0.4, "y": SG - 900 / 2 + 70 / 860 * 900, "escala": 1.0, "ease": "elastico"}, {"t": d, "escala": 1.05}]),
+    return P(CIELO, [BG("bg_giza"), pir("piramide_blanca", 540, 900, keys=[{"t": 0, "y": SG - 900 / 2 + 70 / 860 * 900 + 380, "escala": 0.86, "rot": -5}, {"t": 0.4, "y": SG - 900 / 2 + 70 / 860 * 900, "escala": 1.0, "rot": 0, "ease": "elastico"}, {"t": d, "escala": 1.05}]),
                      barrido(150, 700, 1000, 0.1, max(0.8, d * 0.8))] + destellos([(420, 900), (600, 760), (330, 1120)], 0.3),
-             cam(1.2, 1.0, (540, 1000)), vineta=0.35, sfx=[(0.0, "whoosh", -14), (0.3, "brillo", -14), (0.6, "brillo", -18)])
+             cam(1.4, 1.0, (540, 1000)), vineta=0.35, sfx=[(0.0, "whoosh", -14), (0.3, "brillo", -14), (0.6, "brillo", -18)])
 
 
 @v.plano(2, "y brillaba: de cerca, la cara pulida de la pirámide y brillos que saltan")
@@ -146,7 +146,7 @@ def _(d):
     return P(CIELO, [BG("bg_giza"), pir("piramide_blanca", 400, 900),
                      PZ("edificio", 900, SG, 790, z=0.5, pie=10, keys=[{"t": 0, "ey": 0.05, "y": SG - 790 * 0.05 / 2}, {"t": t, "ey": 1.0, "y": SG - 790 / 2, "ease": "salida"}]),
                      flecha([[60, SG - 770], [1040, SG - 770]], t, t + 0.4, "#ffffffcc", 5, disc=[20, 14], punta=False, z=0.6)],
-             cam(1.0, 1.04, (560, 1050)), "corte", hud=[cap(0.2, d - 0.05, "50 PISOS", "#141414", "#2ff3ffe6", 120, y=560)], sfx=[(0.1, "subida", -18)])
+             cam(1.0, 1.04, (560, 1050)), "corte", hud=[cap(0.1, d, "50 PISOS", "#141414", "#2ff3ffe6", 120, y=560)], sfx=[(0.1, "subida", -18)])
 
 
 @v.plano(67, "con más de dos millones de bloques: los bloques se apilan sin parar y la cifra corre")
