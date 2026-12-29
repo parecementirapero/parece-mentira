@@ -14,7 +14,9 @@ Desde el 2026-12-17 cada turno pone voz a los 3 siguientes de la tabla (DECISION
 - #4–6 `2026-12-05-tarde` 01–03 → con voz el 17-12 (tarea de las 20:00 del 16-12), en revisión en https://claude.ai/code/session_019BG1dKdainJ9fdjRty6s15.
 - #7–9 `2026-12-07-tarde` 01–03 → lote del turno **2026-12-17-tarde** (Agente 20:00 (Jorge)), en revisión en https://claude.ai/code/session_019BG1dL4mHc8AnGnbD2SaAu.
 - #10–12 `2026-12-08-tarde` 01–03 → lote del turno **2026-12-25-tarde** (Agente 20:00 (Jorge)), en revisión en https://claude.ai/code/session_019BG1dFmMgdrLHLWTAsMv4k.
-- #13–15 `2026-12-09-banco-a` 01–03 → lote del turno **2026-12-27-tarde** (Agente 20:00 (Jorge)), en revisión en https://claude.ai/code/session_019BG1dH7kZ1LJMRTt4VtvdP. **Siguientes: #16–18 (`2026-12-09-banco-b`).**
+- #13–15 `2026-12-09-banco-a` 01–03 → lote del turno **2026-12-27-tarde** (Agente 20:00 (Jorge)), en revisión en https://claude.ai/code/session_019BG1dH7kZ1LJMRTt4VtvdP.
+
+- #16–18 `2026-12-09-banco-b` 01–03 → lote del turno **2026-12-28-tarde** (Agente 20:00 (Jorge)), en revisión en https://claude.ai/code/session_019BG1dJWV3pcUM3LeZY41ws. **Siguientes: #19–21 (`2026-12-09-banco-c` 01–02 y `2026-12-09-banco-d` 01).**
 
 ## Cuando haya créditos (por lote)
 1. Desde el Mac: `voz.py --sin-contexto` (del vídeo largo) con `generadores/bloques.json` → `NN-locucion.mp3` + `NN-alineacion.json` (voz `op8soO9fvP07F3mjbJuB`, `eleven_v4`, 0.5/0.75).

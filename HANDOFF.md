@@ -4,6 +4,21 @@ Lo más reciente arriba. Cada entrada: fecha, quién, rama, commit, qué se hizo
 
 ---
 
+## 2026-12-29 02:05 — Agente 20:00 (Jorge) — rama `main` — lote 2026-12-28-tarde (banco #16–18) en revisión
+**Qué pasó**: la tarea de las 20:00 del 28-12 se disparó el 29-12 a la 01:42.
+**Hecho**:
+- Reserva (e878c89). Banco #16–18 = `2026-12-09-banco-b` 01–03 (las piedras que se mueven solas, la naranja verde madura, el Sol adelgaza).
+- ElevenLabs por la API desde el Mac: 23.576 → voz de los 3 (`voz.py --sin-contexto`, 2.361) → ≈21.215.
+- `gen_NN.py` con la voz real (sin cambios), hojas miradas, render, ffprobe, `motor.calidad --mp4` sin ❌ (83, 91, 100).
+- Portadas desde el episodio (sin subtítulos: sin `--mp4`); 01 = la 2, 03 = la 1, 02 compuesta a mano a 1,2 s. `metadatos.json` del 2026-12-09-banco-b con portada, versión, SHA, duración, descripciones cortas.
+- Vídeos y portadas en el chat https://claude.ai/code/session_019BG1dJWV3pcUM3LeZY41ws; MP4, SRT, manifiestos y portadas en el Mac (`lotes/2026-12-09-banco-b/`). Correo de aviso 1a2bf4daf9d8d28e. `BANCO.md` → «Usados».
+**Truco**: `motor.portadas` con `--mp4` saca fotogramas con subtítulos encima; sin `--mp4` los saca del episodio, limpios. El clon `repo/` del Mac está vacío: se usa `voz.py` de la raíz de la carpeta y `bloques.json` copiado al lote.
+**No hecho**: fichas de variables, datos de Studio (§1.8), comentarios (§8b).
+**Pruebas**: `motor.calidad --mp4` ×3, ffprobe ×3. No se tocó `motor/`.
+**Siguiente paso**: «ok» en el chat → YouTube por API separados 1 h y TikTok por el navegador. Próximo turno: banco #19–21 (`2026-12-09-banco-c` 01–02, `2026-12-09-banco-d` 01).
+
+---
+
 ## 2026-12-28 02:05 — Agente 20:00 (Jorge) — rama `main` — lote 2026-12-27-tarde (banco #13–15) en revisión
 **Qué pasó**: la tarea de las 20:00 del 27-12 se disparó el 28-12 a la 01:43.
 **Hecho**:
