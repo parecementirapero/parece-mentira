@@ -1,11 +1,11 @@
 {
  "01": {
   "archivo": "01-hexagono-saturno_v1.mp4",
-  "estado": "pendiente de voz",
+  "estado": "en revisión",
   "titulo": "Saturno tiene un HEXÁGONO (y nadie sabe por qué dura) 🪐⬡",
   "youtube": {
    "titulo": "Saturno tiene un HEXÁGONO (y nadie sabe por qué dura) 🪐⬡ #Shorts",
-   "descripcion": "En el polo norte de Saturno hay un hexágono de nubes y viento: cada lado mide más o menos lo que la Tierra de punta a punta y dentro caben casi cuatro Tierras. Lo descubrieron las sondas Voyager a principios de los ochenta y la sonda Cassini lo encontró igual más de 20 años después. Es una corriente que gira a más de 300 km/h. En Oxford hicieron girar agua en un tanque, con el centro y el borde a distinta velocidad, y apareció un hexágono. Entre 2012 y 2016 pasó de azul a dorado.\n\n#Shorts #saturno #hexagono #espacio #astronomia #ciencia #parecementira #curiosidades #sabiasque",
+   "descripcion": "¿Un planeta con esquinas? 🪐\n\n#Shorts #saturno #hexagono #espacio #astronomia #ciencia #parecementira #curiosidades #sabiasque",
    "publico": true,
    "para_ninos": false
   },
@@ -53,13 +53,26 @@
    "estructura": "experimento",
    "experimento": "no",
    "alcance": "universal",
-   "tendencia": "no"
+   "tendencia": "no",
+   "portada": "dato"
   },
   "locucion": "Saturno tiene un hexágono. Está en su polo norte: seis lados casi rectos, hechos de nubes y viento. Y es enorme. Cada lado mide más o menos lo que la Tierra de punta a punta, y dentro caben casi cuatro Tierras. Lo descubrieron las sondas Voyager a principios de los años ochenta. Más de veinte años después llegó la sonda Cassini, y seguía ahí, igual. ¿Cómo puede el viento hacer esquinas? Es una corriente que da vueltas al polo a más de trescientos kilómetros por hora. En Oxford pusieron agua a girar en un tanque, con el centro a distinta velocidad que el borde. ¿Y qué salió? Un hexágono. Aun así, nadie sabe del todo por qué en Saturno dura tanto. Y además cambia de color: en solo cuatro años pasó de azul a dorado. ¿Te imaginabas un planeta con esquinas?",
   "portada": {
    "texto": "SATURNO TIENE UN HEXÁGONO",
-   "clave": "HEXÁGONO"
-  }
+   "clave": "HEXÁGONO",
+   "t": 6.8,
+   "diseno": "dato",
+   "motivo": "El hexágono grande y nítido llena la miniatura y casa con el texto; en la 1 el hexágono queda pequeño detrás del texto",
+   "archivo": "01-portadas/portada.jpg",
+   "estado": "elegida (agente, 30-12)"
+  },
+  "version": "v1",
+  "sha256_mp4": "6b3eab5ed41a50802d43c5922fcfa9b819464664469d93bf2d320139bfc12fef",
+  "sha256_mp4_render": "39fb3d2a4791cf046cf05e8ffa228a0947612f3f9aeb7c5fefde39bbf9dba8fd",
+  "nota_sha": "sha256_mp4 = archivo del Mac (lotes/2026-12-09-banco-d/); el envío al chat reempaqueta el contenedor: mismas pistas, distinto SHA",
+  "duracion_s": 50.6,
+  "lote_turno": "2026-12-29-tarde",
+  "banco": 21
  },
  "02": {
   "archivo": "02-ajolote_v1.mp4",

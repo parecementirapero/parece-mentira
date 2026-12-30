@@ -4,6 +4,21 @@ Lo más reciente arriba. Cada entrada: fecha, quién, rama, commit, qué se hizo
 
 ---
 
+## 2026-12-30 02:45 — Agente 20:00 (Jorge) — rama `main` — lote 2026-12-29-tarde (banco #19–21) en revisión
+**Qué pasó**: la tarea de las 20:00 del 29-12 se disparó el 30-12 a las 02:15.
+**Hecho**:
+- Reserva (1d5d857). Banco #19–21 = `2026-12-09-banco-c` 01–02 y `2026-12-09-banco-d` 01 (tantas bacterias como células, por qué se duerme el pie, el hexágono de Saturno).
+- ElevenLabs por la API desde el Mac: 21.692 → voz de los 3 (`voz.py --sin-contexto`, 2.287) → 20.777.
+- `gen_NN.py` con la voz real; arreglo en `banco-c/gen_02.py` («¿POR QUÉ?» y «¿HORMIGUEO?» con cápsula: tenían poco contraste). Hojas miradas, render, ffprobe, `motor.calidad --mp4` sin ❌ (96, 91, 96).
+- Portadas mirando la hoja: 01 = la 3 (dato), 02 = la 4 (arriba), 03 = la 2 (dato). `metadatos.json` de banco-c y banco-d con portada, versión, SHA (Mac y render), duración, descripciones cortas.
+- Vídeos y portadas en el chat https://claude.ai/code/session_019BG1dKUr6ykfHq4XMT9H4Y; MP4, SRT, manifiestos y portadas en el Mac (`lotes/2026-12-09-banco-c/` y `banco-d/`). Correo de aviso 1a2c490413802744. `BANCO.md` → «Usados».
+**Ojo**: el vídeo 3/3 del lote es el `01` de `banco-d` (para publicar: `--clave 01` con `banco-d/metadatos.json`).
+**No hecho**: fichas de variables, datos de Studio (§1.8), comentarios (§8b).
+**Pruebas**: `motor.calidad --mp4` ×3, ffprobe ×3. No se tocó `motor/`.
+**Siguiente paso**: «ok» en el chat → YouTube por API separados 1 h y TikTok por el navegador. Próximo turno: banco #22–24 (`2026-12-09-banco-d` 02–03, `2026-12-09-banco-e` 01; comprobar antes el estado de la Voyager 1).
+
+---
+
 ## 2026-12-29 02:05 — Agente 20:00 (Jorge) — rama `main` — lote 2026-12-28-tarde (banco #16–18) en revisión
 **Qué pasó**: la tarea de las 20:00 del 28-12 se disparó el 29-12 a la 01:42.
 **Hecho**:

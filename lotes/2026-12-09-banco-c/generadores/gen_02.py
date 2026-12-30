@@ -147,7 +147,7 @@ def _(d):
 @v.plano(11, "¿por qué?: la cara de la persona, extrañada")
 def _(d):
     return P(SAL, salon(sentado("sentado_molesto", 440, 1300)), cam(1.6, 1.7, en_sentado(440, 1300, (360, 300))), "corte",
-             hud=[amarillo(0.0, d - 0.02, "¿POR QUÉ?", y=1180, color="#c0392b")], sfx=[(0.05, "pop", -18)])
+             hud=[{**amarillo(0.0, d - 0.02, "¿POR QUÉ?", y=1180, color="#ffffff"), "capsula": "#c0392be6"}], sfx=[(0.05, "pop", -18)])
 
 
 @v.plano(13, "por la pierna bajan nervios: la pierna en rayos X y el nervio amarillo que se enciende de arriba abajo")
@@ -252,7 +252,7 @@ def _(d):
     x, alto = 360, 1500
     p = pie(x, alto)
     return P(SAL, salon(*cruza(x, alto, [(0, 0), (d, 0)]), chispas(p[0], p[1], 180, 30, ORO, 5)),
-             cam(1.2, 1.3, (p[0], p[1] - 60)), "corte", hud=[amarillo(0.05, d - 0.05, "¿HORMIGUEO?", y=1180, color="#c0392b")], sfx=[(0.05, "brillo", -18)])
+             cam(1.2, 1.3, (p[0], p[1] - 60)), "corte", hud=[{**amarillo(0.05, d - 0.05, "¿HORMIGUEO?", y=1180, color="#ffffff"), "capsula": "#c0392be6"}], sfx=[(0.05, "brillo", -18)])
 
 
 @v.plano(78, "llega cuando sueltas: la pierna se descruza y la persona apoya los dos pies")

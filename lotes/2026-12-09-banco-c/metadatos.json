@@ -1,16 +1,16 @@
 {
  "01": {
   "archivo": "01-tantas-bacterias-como-celulas_v1.mp4",
-  "estado": "pendiente de voz",
+  "estado": "en revisión",
   "titulo": "Tienes TANTAS bacterias como células 🦠🧬",
   "youtube": {
    "titulo": "Tienes TANTAS bacterias como células 🦠🧬 #Shorts",
-   "descripcion": "Durante décadas se repitió que llevamos diez bacterias por cada célula del cuerpo. Era un error de un cálculo rápido de 1972. En 2016, un equipo del Instituto Weizmann (Israel) volvió a contar: unos 38 millones de millones de bacterias frente a unos 30 millones de millones de células, más o menos una por cada una. Casi todas viven en el colon y juntas pesan unos 200 gramos. Y van tan parejas que, cada vez que vas al baño, la cuenta se puede dar la vuelta.\n\n#Shorts #bacterias #microbiota #cuerpohumano #ciencia #parecementira #curiosidades #sabiasque",
+   "descripcion": "¿Cuántos «inquilinos» llevas dentro? 🦠\n\n#Shorts #bacterias #microbiota #cuerpohumano #ciencia #parecementira #curiosidades #sabiasque",
    "publico": true,
    "para_ninos": false
   },
   "tiktok": {
-   "texto": "Tienes TANTAS bacterias como células 🦠🧬 El «diez a uno» era un error: es más o menos una por cada una. #bacterias #microbiota #cuerpohumano #ciencia #parecementira #curiosidades #sabiasque #fyp"
+   "texto": "Tienes TANTAS bacterias como células 🦠🧬 #bacterias #microbiota #cuerpohumano #ciencia #parecementira #curiosidades #sabiasque #fyp"
   },
   "fuentes": [
    {
@@ -41,26 +41,39 @@
    "estructura": "comparación",
    "experimento": "no",
    "alcance": "universal",
-   "tendencia": "no"
+   "tendencia": "no",
+   "portada": "dato"
   },
   "locucion": "No eres solo tú. Llevas unos treinta y ocho millones de millones de bacterias. Durante décadas se repitió que había diez bacterias por cada célula tuya. Era un error: salía de un cálculo rápido de mil novecientos setenta y dos. En dos mil dieciséis, un equipo del Instituto Weizmann, en Israel, volvió a contar. Tu cuerpo tiene unos treinta millones de millones de células. La mayoría son glóbulos rojos, diminutos, que viajan por la sangre. Y las bacterias son algo más: más o menos una por cada célula tuya. ¿Y dónde están? Casi todas en el colon, la parte final del intestino. Juntas pesan unos doscientos gramos. Y van tan parejas que, cada vez que vas al baño, la cuenta se puede dar la vuelta. Por un rato, ganan tus células. ¿Lo sabías?",
   "portada": {
    "texto": "NO ERES SOLO TÚ",
-   "clave": "SOLO TÚ"
-  }
+   "clave": "SOLO TÚ",
+   "t": 22.8,
+   "diseno": "dato",
+   "motivo": "El cuerpo de cristal con células enseña de qué va (tu cuerpo) y el texto con cápsula se lee en miniatura; en la 1 las bacterias casi no se ven",
+   "archivo": "01-portadas/portada.jpg",
+   "estado": "elegida (agente, 30-12)"
+  },
+  "version": "v1",
+  "sha256_mp4": "39c7c601c6942d6344ef9283036b25efff22547f44671a9e827dc2d25d02d36d",
+  "sha256_mp4_render": "9e5ac558c140e8b0593c1040ed47bf532fee7633c506bbab254b425583f2944c",
+  "nota_sha": "sha256_mp4 = archivo del Mac (lotes/2026-12-09-banco-c/); el envío al chat reempaqueta el contenedor: mismas pistas, distinto SHA",
+  "duracion_s": 49.2,
+  "lote_turno": "2026-12-29-tarde",
+  "banco": 19
  },
  "02": {
   "archivo": "02-por-que-se-duerme-el-pie_v1.mp4",
-  "estado": "pendiente de voz",
+  "estado": "en revisión",
   "titulo": "Por qué se te DUERME el pie 🦶⚡",
   "youtube": {
    "titulo": "Por qué se te DUERME el pie 🦶⚡ #Shorts",
-   "descripcion": "Al cruzar las piernas un buen rato, una aprieta a la otra y aplasta uno de los nervios que bajan al pie, y también los vasos que le llevan sangre. Con poca sangre el nervio falla: los mensajes se cortan y el pie casi no siente. Al soltar, vuelve la sangre y el nervio dispara señales todas a la vez: ese hormigueo se llama parestesia y suele pasarse en unos minutos. Si aparece sin motivo o no se va, consúltalo con un médico.\n\n#Shorts #cuerpohumano #nervios #salud #ciencia #parecementira #curiosidades #sabiasque",
+   "descripcion": "¿Te ha pasado hoy? 🦶\n\n#Shorts #cuerpohumano #nervios #salud #ciencia #parecementira #curiosidades #sabiasque",
    "publico": true,
    "para_ninos": false
   },
   "tiktok": {
-   "texto": "Por qué se te DUERME el pie 🦶⚡ Y qué es ese hormigueo de alfileres. #cuerpohumano #nervios #ciencia #parecementira #curiosidades #sabiasque #fyp"
+   "texto": "Por qué se te DUERME el pie 🦶⚡ #cuerpohumano #nervios #ciencia #parecementira #curiosidades #sabiasque #fyp"
   },
   "fuentes": [
    {
@@ -87,12 +100,25 @@
    "estructura": "experimento",
    "experimento": "gancho de orden",
    "alcance": "universal",
-   "tendencia": "no"
+   "tendencia": "no",
+   "portada": "arriba"
   },
   "locucion": "Cruza las piernas. Quédate así y el pie se te duerme. ¿Por qué? Por la pierna bajan nervios: cables que llevan mensajes entre el pie y el cerebro. Al cruzarlas, una pierna aprieta a la otra y aplasta uno de esos cables. La presión también estrecha los vasos que le llevan sangre al nervio. Con poca sangre, el nervio falla: los mensajes se cortan y el pie casi no siente. Intentas moverlo y apenas responde. ¿Y el hormigueo? Llega cuando sueltas. Vuelve la sangre, el nervio se despierta y dispara señales todas a la vez. Esos pinchazos como de alfileres tienen nombre: parestesia. Suele pasarse sola en unos minutos. Para evitarlo, cambia de postura de vez en cuando y mueve los pies. Y si el hormigueo aparece sin motivo o no se va, consúltalo con un médico. ¿A ti cuánto te dura?",
   "portada": {
    "texto": "POR QUÉ SE DUERME",
-   "clave": "DUERME"
-  }
+   "clave": "DUERME",
+   "t": 12.8,
+   "diseno": "arriba",
+   "motivo": "Las piernas cruzadas con el círculo rojo en la rodilla enseñan la causa de un vistazo; la 1 es una pierna de rayos X que no se reconoce en pequeño",
+   "archivo": "02-portadas/portada.jpg",
+   "estado": "elegida (agente, 30-12)"
+  },
+  "version": "v1",
+  "sha256_mp4": "f12d22bd87e2f4b2711659c01b4ccf38f6650b87f9f157ee6726475e0fe7e087",
+  "sha256_mp4_render": "af47a025fcd39e19f884223744f04749bc97438a65fbfc866029d92821dcd417",
+  "nota_sha": "sha256_mp4 = archivo del Mac (lotes/2026-12-09-banco-c/); el envío al chat reempaqueta el contenedor: mismas pistas, distinto SHA",
+  "duracion_s": 51.5,
+  "lote_turno": "2026-12-29-tarde",
+  "banco": 20
  }
 }
