@@ -1,6 +1,6 @@
 # Lote 2026-12-30-tarde — estado
 
-_Agente 20:00 (Jorge). Chat: https://claude.ai/code/session_019BG1dJLzJzfggbLSFhzLyQ_
+_Agente 20:00 (Jorge). Chat: https://claude.ai/code/session_019BG1dJLzJzfggbLSFhzLyQ · correo de aviso id 1a2cca87d5332c9b_
 
 ## Estado: **pendiente de voz — Mac de Jorge sin conexión**
 
