@@ -4,6 +4,15 @@ Lo más reciente arriba. Cada entrada: fecha, quién, rama, commit, qué se hizo
 
 ---
 
+## 2026-12-31 16:20 — Agente 20:00 (Jorge) — rama `main` — lote 2026-12-30-tarde pendiente de voz (Mac sin conexión)
+**Qué pasó**: la tarea de las 20:00 del 30-12 se disparó el 31-12 a las 15:53. Reserva (35fa748). El Mac respondió al principio (ElevenLabs: 20.777 caracteres) y se cayó del puente a las ≈15:58, al copiar `bloques.json` a la carpeta local; sin conexión a las 16:03, 16:08 y 16:17.
+**Hecho**: comprobado el aviso de la Voyager 1 (volvió a mandar datos de ingeniería hacia el 10-12; el guion del banco-e 01 vale sin cambios). Prueba en la nube de `banco-d/gen_02.py` sin voz: arte y textos OK.
+**No hecho**: voz, montaje, render, calidad, portadas, entrega. No se ha gastado voz ni se ha marcado nada como usado en `BANCO.md`.
+**Pruebas**: ninguna de `motor/` (no se tocó).
+**Siguiente paso**: con el Mac encendido, «sigue» en https://claude.ai/code/session_019BG1dJLzJzfggbLSFhzLyQ → banco #22–24 según `lotes/2026-12-30-tarde/estado.md`.
+
+---
+
 ## 2026-12-30 02:45 — Agente 20:00 (Jorge) — rama `main` — lote 2026-12-29-tarde (banco #19–21) en revisión
 **Qué pasó**: la tarea de las 20:00 del 29-12 se disparó el 30-12 a las 02:15.
 **Hecho**:
