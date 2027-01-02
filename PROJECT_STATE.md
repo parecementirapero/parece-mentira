@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-_Última actualización: 2026-12-31 16:20 — Agente 20:00 (Jorge) (lote 2026-12-30-tarde pendiente de voz: Mac de Jorge sin conexión; banco #22–24 sin tocar)_
+_Última actualización: 2027-01-02 02:45 — Agente 20:00 (Jorge) (lote 2027-01-01-tarde = banco #22–24 en revisión; el 2026-12-30-tarde se cerró sin vídeos)_
 
 ## Resumen
 Arranque de cero con cuentas compartidas. Nada publicado ahora mismo. Infraestructura casi lista; falta la voz y el montaje automático.
@@ -13,7 +13,7 @@ Arranque de cero con cuentas compartidas. Nada publicado ahora mismo. Infraestru
 | GitHub (`parecementirapero/parece-mentira`) | ✅ conectado |
 | YouTube / Instagram / TikTok / ElevenLabs — ordenador de Jorge | ✅ sesión iniciada en el navegador integrado |
 | YouTube / Instagram / TikTok / ElevenLabs — ordenador de Nico | ✅ sesión iniciada en el navegador integrado (2026-11-15) |
-| ElevenLabs | ✅ renovado el 15-12: 30.829 caracteres (20.777 el 31-12 a las 15:55, igual que tras el lote 2026-12-29-tarde; renovación ≈2027-01-15) voz «Archivo Oculto — Narración (clon)» (`op8soO9fvP07F3mjbJuB`, `eleven_v4`, 0.5/0.75), clave API en el Mac de Jorge («Parece Mentira») y en el de Nico («Parece Mentira - Nico»), prueba OK en los dos |
+| ElevenLabs | ✅ renovado el 15-12: 30.829 caracteres (19.828 el 02-01 tras el lote 2027-01-01-tarde; renovación ≈2027-01-15) voz «Archivo Oculto — Narración (clon)» (`op8soO9fvP07F3mjbJuB`, `eleven_v4`, 0.5/0.75), clave API en el Mac de Jorge («Parece Mentira») y en el de Nico («Parece Mentira - Nico»), prueba OK en los dos |
 | Carpeta local de trabajo | ✅ Nico: `/Users/nico/Documents/Parece Mentira` (referencias en `Documents/Codex/Parece Mentira/referencias`) · ✅ Jorge: `/Users/jorgegomez/Documents/Parece Mentira` |
 | Web de estadísticas (`estadisticas/`) — YouTube, TikTok e Instagram | 🟢 YouTube y TikTok conectados: se actualiza solo cada mañana (GitHub Actions) y la página «Parece Mentira · Estadísticas» de Claude se republica a las 9:14. Navegación suave y audiencia de YouTube (edad, países, dispositivos, fuentes) con gráficas. Conclusiones automáticas diarias (`estadisticas/datos/aprendizajes.md`) que el agente de lotes usa para decidir. 🟡 Falta Instagram |
 | Estudio de audiencia y rendimiento (`estadisticas/estudio/`) | 🟢 en marcha desde 2026-11-17: cada mañana, tras las estadísticas, se generan `estadisticas/datos/estudio.md` (qué se sabe y con qué nivel: pista / indicio / regla), `autopsias.md` y `mediciones.json` (24 h, 48 h, 7 d, 28 d); los lunes, informe semanal. 10 vídeos con ficha (todas retrospectivas). 🟡 Hoy solo 3 vídeos tienen lectura con 24 h o más: **nada pasa de «pista»**. 🟡 Audiencia por vídeo y comentarios: código listo, sin probar contra la API real. Pendiente de Nico y Jorge: público objetivo, primer experimento, confirmar la ficha en AGENTE |
@@ -25,6 +25,7 @@ Arranque de cero con cuentas compartidas. Nada publicado ahora mismo. Infraestru
 | Tarea programada 20:00 (Mac de Jorge) | ✅ creada; primera ejecución 2026-11-15 a las 19:52 |
 
 ## Contenido
+- En revisión: lote **2027-01-01-tarde** v1 = banco #22–24 (`2026-12-09-banco-d` 02–03 y `2026-12-09-banco-e` 01: el ajolote que regenera la pata, el manuscrito Voynich, la Voyager 1 a un día luz; 50–57 s; experimento del banco: gancho de negación en el 2/3). Vídeos y portadas en el chat https://claude.ai/code/session_019BG1dFaN8r2W87doH3cSSw; archivos en el Mac (`lotes/2026-12-09-banco-d/` y `banco-e/`). Siguiente del banco: #25–27.
 - En revisión: lote **2026-12-29-tarde** v1 = banco #19–21 (`2026-12-09-banco-c` 01–02 y `2026-12-09-banco-d` 01: tantas bacterias como células, por qué se duerme el pie, el hexágono de Saturno; 49–52 s; experimento del banco: gancho de orden en el 02). Vídeos y portadas en el chat https://claude.ai/code/session_019BG1dKUr6ykfHq4XMT9H4Y y en el Mac de Jorge (`lotes/2026-12-09-banco-c/` y `banco-d/`). Siguiente del banco: #22–24.
 - En revisión: lote **2026-12-28-tarde** v1 = banco #16–18 (`2026-12-09-banco-b` 01–03: las piedras que se mueven solas, la naranja verde madura, el Sol adelgaza; 51–55 s; experimento: gancho de pregunta en el 03). Vídeos y portadas en el chat https://claude.ai/code/session_019BG1dJWV3pcUM3LeZY41ws y en el Mac de Jorge (`lotes/2026-12-09-banco-b/`).
 - En revisión: lote **2026-12-27-tarde** v1 = banco #13–15 (`2026-12-09-banco-a` 01–03: la Gran Mancha Roja encoge, el corazón de la ballena azul late dos veces por minuto, la Gran Pirámide era blanca; 52–54 s; experimento: gancho de contraste en el 03). Vídeos y portadas en el chat https://claude.ai/code/session_019BG1dH7kZ1LJMRTt4VtvdP y en el Mac de Jorge (`lotes/2026-12-09-banco-a/`). Siguiente del banco: #16–18.

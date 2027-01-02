@@ -2,7 +2,9 @@
 
 _Agente 20:00 (Jorge). Chat: https://claude.ai/code/session_019BG1dJLzJzfggbLSFhzLyQ · correo de aviso id 1a2cca87d5332c9b_
 
-## Estado: **pendiente de voz — Mac de Jorge sin conexión**
+## Estado: **cerrado sin vídeos** (02-01-2027: el banco #22–24 sale en el lote 2027-01-01-tarde)
+
+_Antes: pendiente de voz — Mac de Jorge sin conexión_
 
 La tarea de las 20:00 del 30-12 se disparó el 31-12 a las 15:53 (Madrid). Regla del banco (DECISIONS 2026-12-17): sin temas ni guiones nuevos. Toca el **banco #22–24**:
 

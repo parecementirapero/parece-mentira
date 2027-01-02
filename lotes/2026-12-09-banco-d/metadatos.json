@@ -76,11 +76,11 @@
  },
  "02": {
   "archivo": "02-ajolote_v1.mp4",
-  "estado": "pendiente de voz",
+  "estado": "en revisión",
   "titulo": "Esta pata vuelve a CRECER (y sin cicatriz) 🦎✨",
   "youtube": {
    "titulo": "Esta pata vuelve a CRECER (y sin cicatriz) 🦎✨ #Shorts",
-   "descripcion": "El ajolote, un pequeño anfibio de México, puede regenerar una pata entera, con huesos y dedos, sin cicatriz. También la cola, partes del corazón, la médula espinal y partes del cerebro. Conserva las instrucciones para reconstruir su cuerpo que nosotros apagamos al crecer, y su ADN es unas 10 veces más grande que el nuestro. Se queda toda la vida con cara de cría y branquias como plumas. En libertad quedan menos de 1.000, en canales de Ciudad de México como Xochimilco.\n\n#Shorts #ajolote #axolotl #mexico #animales #ciencia #parecementira #curiosidades #sabiasque",
+   "descripcion": "¿Y si te volviera a crecer? 🦎\n\n#Shorts #ajolote #axolotl #mexico #animales #ciencia #parecementira #curiosidades #sabiasque",
    "publico": true,
    "para_ninos": false
   },
@@ -125,16 +125,28 @@
   "locucion": "Esta pata vuelve a crecer. Es de un ajolote. Este pequeño anfibio de México pierde una pata y le sale otra nueva, con sus huesos y sus dedos, y sin cicatriz. Y no solo patas. También la cola, partes del corazón, la médula espinal y hasta partes del cerebro. ¿Y nosotros? Si nos hacemos una herida, nos queda una cicatriz. Él conserva algo que nosotros apagamos al crecer: las instrucciones para volver a construir su cuerpo. Y su ADN es unas diez veces más grande que el nuestro. Además, nunca termina de crecer: se queda toda la vida con cara de cría, con branquias en la cabeza como plumas. Pero en libertad quedan menos de mil: solo vive en unos canales de Ciudad de México, como Xochimilco. ¿Qué te gustaría que te volviera a crecer?",
   "portada": {
    "texto": "ESTA PATA VUELVE A CRECER",
-   "clave": "CRECER"
-  }
+   "clave": "CRECER",
+   "t": 40.3,
+   "diseno": "dato",
+   "motivo": "La cara del ajolote grande y nítida se reconoce en la cuadrícula; en la 1 el animal queda pequeño",
+   "archivo": "02-portadas/portada.jpg",
+   "estado": "elegida (agente, 02-01-2027)"
+  },
+  "lote_turno": "2027-01-01-tarde",
+  "banco": 22,
+  "version": "v1",
+  "sha256_mp4": "a7139f95842a1c07275fde6d5a6edcdfbeac32a89f1d5a2e7a30be8eef6c32a0",
+  "sha256_mp4_render": "59a9f81df525edee6fd2e61ffdb82ce4a933390b50fa7d138457ef0271c8a938",
+  "nota_sha": "sha256_mp4 = archivo del Mac (reempaquetado al pasar por el chat); sha256_mp4_render = salida del motor",
+  "duracion_s": 50.0
  },
  "03": {
   "archivo": "03-manuscrito-voynich_v1.mp4",
-  "estado": "pendiente de voz",
+  "estado": "en revisión",
   "titulo": "NADIE sabe leer este libro 📜🔍",
   "youtube": {
    "titulo": "NADIE sabe leer este libro 📜🔍 #Shorts",
-   "descripcion": "El manuscrito Voynich tiene más de 200 páginas escritas a mano con una letra que no aparece en ningún otro libro, y dibujos de plantas que casi nadie ha sabido identificar, mapas de estrellas y mujeres bañándose en extrañas piscinas. El carbono 14 de su pergamino lo sitúa entre 1404 y 1438. Wilfrid Voynich, un librero, lo compró en 1912 cerca de Roma. Lingüistas, matemáticos y descifradores de las dos guerras mundiales lo han intentado sin éxito. Hoy está en la Universidad de Yale.\n\n#Shorts #voynich #misterio #historia #libros #enigma #parecementira #curiosidades #sabiasque",
+   "descripcion": "¿Alguien conseguirá leerlo algún día? 📜\n\n#Shorts #voynich #misterio #historia #libros #enigma #parecementira #curiosidades #sabiasque",
    "publico": true,
    "para_ninos": false
   },
@@ -171,7 +183,19 @@
   "locucion": "Nadie sabe leerlo. Es el manuscrito Voynich. Tiene más de doscientas páginas escritas a mano, y su letra no aparece en ningún otro libro del mundo. ¿Y qué hay dentro? Dibujos: plantas que casi nadie ha sabido identificar, mapas de estrellas y mujeres bañándose en extrañas piscinas. ¿De cuándo es? El carbono catorce de su pergamino lo sitúa entre mil cuatrocientos cuatro y mil cuatrocientos treinta y ocho: tiene unos seiscientos años. Se llama así por Wilfrid Voynich, un librero que lo compró en mil novecientos doce, cerca de Roma. Desde entonces lo han intentado lingüistas, matemáticos y hasta los descifradores de códigos de las dos guerras mundiales. Ninguno lo ha conseguido. ¿Es un idioma perdido, un código secreto o una broma muy antigua? Hoy se guarda en la Universidad de Yale, en Estados Unidos. ¿Crees que algún día alguien lo leerá?",
   "portada": {
    "texto": "NADIE SABE LEERLO",
-   "clave": "NADIE"
-  }
+   "clave": "NADIE",
+   "t": 16.8,
+   "diseno": "arriba",
+   "motivo": "El mapa de estrellas del manuscrito llena la miniatura y el texto se lee limpio sobre el fondo oscuro",
+   "archivo": "03-portadas/portada.jpg",
+   "estado": "elegida (agente, 02-01-2027)"
+  },
+  "lote_turno": "2027-01-01-tarde",
+  "banco": 23,
+  "version": "v1",
+  "sha256_mp4": "0a4ac07c3472c57b72e32eac14545942fa40d49f8831803251fe4734e1cdec06",
+  "sha256_mp4_render": "3719d53789d61532161f88b38489c22da49950a48a4cfe546c46adaa8fd0ecdd",
+  "nota_sha": "sha256_mp4 = archivo del Mac (reempaquetado al pasar por el chat); sha256_mp4_render = salida del motor",
+  "duracion_s": 56.6
  }
 }

@@ -4,6 +4,21 @@ Lo más reciente arriba. Cada entrada: fecha, quién, rama, commit, qué se hizo
 
 ---
 
+## 2027-01-02 02:45 — Agente 20:00 (Jorge) — rama `main` — lote 2027-01-01-tarde (banco #22–24) en revisión
+**Qué pasó**: la tarea de las 20:00 del 01-01 se disparó el 02-01 a la 01:48. El banco #22–24 seguía sin voz (lote 2026-12-30-tarde sin Mac): pasa a este lote y el 2026-12-30-tarde se cierra sin vídeos.
+**Hecho**:
+- Reserva (f12a215). Banco #22–24 = `2026-12-09-banco-d` 02–03 y `2026-12-09-banco-e` 01 (el ajolote, el manuscrito Voynich, la Voyager 1).
+- ElevenLabs por la API desde el Mac: 20.777 → voz de los 3 (`voz.py --sin-contexto`; `bloques.json` copiados por base64 a la carpeta del lote) → 19.828.
+- `gen_NN.py` con la voz real sin cambios, hojas miradas (las cifras raras son contadores), render, ffprobe, `motor.calidad --mp4` sin ❌ (81, 90, 87).
+- Portadas: 1/3 = la 3 (dato), 2/3 = la 1 (arriba), 3/3 = la 3 (abajo). `metadatos.json` de banco-d y banco-e con portada, versión, SHA (Mac y render), duración, descripciones cortas, `lote_turno`, `banco`.
+- Vídeos y portadas en el chat https://claude.ai/code/session_019BG1dFaN8r2W87doH3cSSw; MP4, SRT, manifiestos y portadas en el Mac. Correo de aviso 1a2d3ea5cde92fe3. `BANCO.md` → «Usados».
+**Ojo**: 1/3 y 2/3 = `banco-d` claves 02 y 03; 3/3 = `banco-e` clave 01. No hagas `source claves.txt` en `device_bash`: tiene líneas que no son de shell y las imprime; lee la clave con `grep`/Python como `voz.py`.
+**No hecho**: fichas de variables, datos de Studio (§1.8), comentarios (§8b).
+**Pruebas**: `motor.calidad --mp4` ×3, ffprobe ×3. No se tocó `motor/`.
+**Siguiente paso**: «ok» en el chat → YouTube por API separados 1 h y TikTok por el navegador. Próximo turno: banco #25–27 (`2026-12-09-banco-e` 02–03, `2026-12-09-banco-f` 01).
+
+---
+
 ## 2026-12-31 16:20 — Agente 20:00 (Jorge) — rama `main` — lote 2026-12-30-tarde pendiente de voz (Mac sin conexión)
 **Qué pasó**: la tarea de las 20:00 del 30-12 se disparó el 31-12 a las 15:53. Reserva (35fa748). El Mac respondió al principio (ElevenLabs: 20.777 caracteres) y se cayó del puente a las ≈15:58, al copiar `bloques.json` a la carpeta local; sin conexión a las 16:03, 16:08 y 16:17.
 **Hecho**: comprobado el aviso de la Voyager 1 (volvió a mandar datos de ingeniería hacia el 10-12; el guion del banco-e 01 vale sin cambios). Prueba en la nube de `banco-d/gen_02.py` sin voz: arte y textos OK.
