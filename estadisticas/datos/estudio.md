@@ -1,4 +1,4 @@
-# Estudio de audiencia y rendimiento — 2027-01-01 17:35
+# Estudio de audiencia y rendimiento — 2027-01-02 15:23
 
 Generado por `python3 estadisticas/estudio todo`. Método: `estadisticas/estudio/README.md`. Niveles: **pista** (menos de 5 vídeos por grupo o indistinguible del azar: solo para decidir qué probar), **indicio** (5 o más por grupo, p < 0,10 y mismo sentido en YouTube y TikTok), **regla** (10 o más por grupo, intervalo que no cruza el cero, repetido en dos semanas y p corregido por el número de comparaciones; o un experimento con ficha previa cerrado a favor).
 
@@ -199,24 +199,24 @@ _Una correlación no dice qué causa qué. Sin experimento, nunca pasa de «indi
 
 ## 5. Quién nos ve (YouTube, canal)
 
-Desde 2026-12-04. Solo usuarios con sesión iniciada; edad y género los estima YouTube.
+Desde 2026-12-05. Solo usuarios con sesión iniciada; edad y género los estima YouTube.
 
 | Edad | % | Mujeres | Hombres |
 |---|---|---|---|
-| 13–17 | 7,5 | 1,5 | 6,0 |
-| 18–24 | 13,7 | 2,3 | 11,4 |
-| 25–34 | 34,0 | 9,6 | 24,3 |
-| 35–44 | 24,8 | 10,9 | 13,9 |
+| 13–17 | 7,6 | 1,5 | 6,1 |
+| 18–24 | 13,7 | 2,2 | 11,5 |
+| 25–34 | 33,9 | 9,5 | 24,3 |
+| 35–44 | 24,6 | 10,8 | 13,8 |
 | 45–54 | 13,7 | 5,2 | 8,5 |
 | 55–64 | 3,7 | 1,2 | 2,5 |
 | 65+ | 2,6 | 1,1 | 1,5 |
 
-- Hombres 68,1 % · mujeres 31,8 %.
-- España 24,0 % · Latinoamérica 76,0 % de las 64.492 vistas con país.
-- Por país (% de vistas · segundos por vista): México 29,0 % · 27,8 s · España 24,0 % · 22,2 s · Argentina 11,7 % · 25,5 s · Perú 9,0 % · 27,6 s · Colombia 8,2 % · 28,4 s · Chile 6,3 % · 29,9 s · Venezuela 4,1 % · 24,1 s · Ecuador 3,2 % · 26,1 s.
+- Hombres 68,2 % · mujeres 31,5 %.
+- España 24,1 % · Latinoamérica 75,9 % de las 63.734 vistas con país.
+- Por país (% de vistas · segundos por vista): México 29,0 % · 27,9 s · España 24,1 % · 22,2 s · Argentina 11,6 % · 25,6 s · Perú 9,0 % · 27,6 s · Colombia 8,1 % · 28,5 s · Chile 6,3 % · 29,9 s · Venezuela 4,1 % · 24,2 s · Ecuador 3,2 % · 25,3 s.
 
 **Público objetivo (propuesta de Claude, sin confirmar por Nico y Jorge)**: edades 18–24, 25–34; países España, México, Argentina, Colombia.
-- Hoy el **47,7 %** de la audiencia está en esas edades y el **72,8 %** de las vistas viene de esos países.
+- Hoy el **47,6 %** de la audiencia está en esas edades y el **72,8 %** de las vistas viene de esos países.
 
 ### Público por tema
 

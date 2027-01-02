@@ -1,4 +1,4 @@
-# Aprendizajes del canal — 2027-01-01 16:43
+# Aprendizajes del canal — 2027-01-02 15:22
 
 Generado solo cada mañana por `estadisticas/analizar.py` a partir de `datos/data.json`. Fuerza: **firme** (15+ vídeos), **tendencia** (5–14), **pista** (menos de 5: solo para decidir qué probar).
 
@@ -16,7 +16,7 @@ Vídeos analizados: 89.
 
 ### YouTube
 
-- **[firme]** El más visto es «Neptuno solo ha cumplido UN año 🪐» con 30.406 vistas, 19,6 veces la mediana del canal (1.550).
+- **[firme]** El más visto es «Neptuno solo ha cumplido UN año 🪐» con 30.408 vistas, 19,6 veces la mediana del canal (1.550).
 - **[firme]** «¿Qué pasaría si te encerraras 500 días en una cueva sin rel…» apenas tiene 137 vistas frente a una mediana de 1.550: YouTube casi no lo ha enseñado. Revisa si se publicó pegado a otro vídeo, si tiene alguna restricción o si el gancho falla.
 - **[firme]** «Tu perro copia tus bostezos 🐶🥱» apenas tiene 28 vistas frente a una mediana de 1.550: YouTube casi no lo ha enseñado. Revisa si se publicó pegado a otro vídeo, si tiene alguna restricción o si el gancho falla.
 - **[firme]** «El dólar no es americano (y su símbolo dice «pesos»)» apenas tiene 27 vistas frente a una mediana de 1.550: YouTube casi no lo ha enseñado. Revisa si se publicó pegado a otro vídeo, si tiene alguna restricción o si el gancho falla.
@@ -25,7 +25,7 @@ Vídeos analizados: 89.
 
 ### TikTok
 
-- **[firme]** El más visto es «Este segundo NO existe ⏰ 23:59:60 Algunos minutos han tenid…» con 4.810 vistas, 7,4 veces la mediana del canal (646).
+- **[firme]** El más visto es «Este segundo NO existe ⏰ 23:59:60 Algunos minutos han tenid…» con 4.814 vistas, 7,5 veces la mediana del canal (646).
 - **[firme]** «Sin sol, tu reloj interno se vuelve loco (parte 2) ⏳ 1962: …» apenas tiene 15 vistas frente a una mediana de 646: TikTok casi no lo ha enseñado. Revisa si se publicó pegado a otro vídeo, si tiene alguna restricción o si el gancho falla.
 - **[firme]** «Di el COLOR, no leas 🎨 (casi nadie lo hace sin fallar) Es e…» apenas tiene 15 vistas frente a una mediana de 646: TikTok casi no lo ha enseñado. Revisa si se publicó pegado a otro vídeo, si tiene alguna restricción o si el gancho falla.
 - **[firme]** «Día 65: dejó de contar los días (parte 3) 🕯️ 60 libros, 1.0…» apenas tiene 13 vistas frente a una mediana de 646: TikTok casi no lo ha enseñado. Revisa si se publicó pegado a otro vídeo, si tiene alguna restricción o si el gancho falla.
@@ -41,7 +41,7 @@ Vídeos analizados: 89.
 - **[tendencia]** % medio visto en YouTube: Espacio 72,9 % (15), Histórico 65,2 % (13), Ciencia 62,0 % (23), Misterio 55,5 % (4), Cotidiano 54,9 % (9), Sin etiquetar 45,2 % (4). Gana «Espacio».
 - **[tendencia]** % que se queda en vez de deslizar en YouTube: Sin etiquetar 71,3 % (2), Espacio 68,7 % (8), Ciencia 67,6 % (9), Cotidiano 63,1 % (7), Misterio 61,6 % (2), Histórico 59,6 % (7). Gana «Sin etiquetar».
 - **[tendencia]** % que sigue a los 3 s en YouTube: Espacio 124,8 % (15), Misterio 119,4 % (4), Histórico 118,5 % (13), Ciencia 116,7 % (23), Cotidiano 112,2 % (9), Sin etiquetar 107,5 % (4). Gana «Espacio».
-- **[tendencia]** Vistas medias en TikTok: Sin etiquetar 3.284 (2), Histórico 1.261 (10), Ciencia 1.200 (17), Espacio 1.045 (10), Cotidiano 738 (7), Misterio 538 (4). Gana «Sin etiquetar».
+- **[tendencia]** Vistas medias en TikTok: Sin etiquetar 3.290 (2), Histórico 1.262 (10), Ciencia 1.201 (17), Espacio 1.045 (10), Cotidiano 739 (7), Misterio 539 (4). Gana «Sin etiquetar».
 
 ### Por tipo de gancho
 
@@ -49,7 +49,7 @@ Vídeos analizados: 89.
 - **[tendencia]** % medio visto en YouTube: pregunta 76,9 % (3), orden + comparación cotidiana (uñas) 76,8 % (1), dato 68,2 % (17), reto 66,2 % (2), negacion 65,5 % (10), paradoja 61,1 % (3), contraste 60,7 % (8), orden 57,1 % (5), historia 41,9 % (2). Gana «pregunta».
 - **[tendencia]** % que se queda en vez de deslizar en YouTube: orden + comparación cotidiana (uñas) 80,3 % (1), dato 68,2 % (14), orden 68,1 % (3), paradoja 65,9 % (1), negacion 65,8 % (3), contraste 59,6 % (6), reto 52,0 % (1), pregunta 47,7 % (1). Gana «orden + comparación cotidiana (uñas)».
 - **[tendencia]** % que sigue a los 3 s en YouTube: pregunta 133,3 % (3), orden + comparación cotidiana (uñas) 129,2 % (1), dato 120,6 % (17), paradoja 119,8 % (3), reto 118,5 % (2), negacion 117,5 % (10), contraste 116,6 % (8), orden 113,3 % (5), historia 110,9 % (2). Gana «pregunta».
-- **[tendencia]** Vistas medias en TikTok: orden 1.939 (3), historia 1.742 (2), negacion 1.401 (11), contraste 869 (7), reto 824 (2), dato 774 (12), paradoja 634 (3), pregunta 582 (3), orden + comparación cotidiana (uñas) 299 (1). Gana «orden».
+- **[tendencia]** Vistas medias en TikTok: orden 1.941 (3), historia 1.744 (2), negacion 1.403 (11), contraste 869 (7), reto 824 (2), dato 774 (12), paradoja 634 (3), pregunta 582 (3), orden + comparación cotidiana (uñas) 299 (1). Gana «orden».
 
 ### Por estructura
 
@@ -57,19 +57,19 @@ Vídeos analizados: 89.
 - **[tendencia]** % medio visto en YouTube: reconstrucción 72,8 % (9), comparación 69,8 % (11), mito y realidad 68,5 % (1), cadena de datos 64,7 % (5), experimento 60,6 % (11), metáfora visual 59,4 % (1), misterio por pistas 57,9 % (13). Gana «reconstrucción».
 - **[tendencia]** % que se queda en vez de deslizar en YouTube: reconstrucción 69,0 % (4), experimento 68,9 % (7), misterio por pistas 64,5 % (7), cadena de datos 64,5 % (5), comparación 63,3 % (6), metáfora visual 47,7 % (1). Gana «reconstrucción».
 - **[tendencia]** % que sigue a los 3 s en YouTube: reconstrucción 123,1 % (9), comparación 122,7 % (11), cadena de datos 121,8 % (5), metáfora visual 120,3 % (1), experimento 116,5 % (11), mito y realidad 115,2 % (1), misterio por pistas 114,4 % (13). Gana «reconstrucción».
-- **[tendencia]** Vistas medias en TikTok: reconstrucción 1.442 (8), mito y realidad 1.311 (1), misterio por pistas 1.166 (11), experimento 1.055 (10), comparación 842 (9), cadena de datos 408 (4), metáfora visual 249 (1). Gana «reconstrucción».
+- **[tendencia]** Vistas medias en TikTok: reconstrucción 1.442 (8), mito y realidad 1.311 (1), misterio por pistas 1.167 (11), experimento 1.056 (10), comparación 842 (9), cadena de datos 408 (4), metáfora visual 249 (1). Gana «reconstrucción».
 
 ### Por turno de publicación
 
 - **[firme]** Vistas medias en 2 días en YouTube: mañana (08:00) 2.801 (16), tarde (20:00) 2.547 (52). Gana «mañana (08:00)».
 - **[firme]** % medio visto en YouTube: mañana (08:00) 66,9 % (16), tarde (20:00) 61,4 % (52). Gana «mañana (08:00)».
-- **[firme]** Vistas medias en TikTok: tarde (20:00) 1.273 (52), mañana (08:00) 498 (10). Gana «tarde (20:00)».
+- **[firme]** Vistas medias en TikTok: tarde (20:00) 1.274 (52), mañana (08:00) 498 (10). Gana «tarde (20:00)».
 
 ### Por duración
 
 - **[tendencia]** Vistas medias en 2 días en YouTube: 40–50 s 6.124 (7), 50–60 s 2.237 (59), más de 60 s 1.219 (2). Gana «40–50 s».
 - **[tendencia]** % medio visto en YouTube: 40–50 s 68,2 % (7), 50–60 s 62,5 % (59), más de 60 s 49,1 % (2). Gana «40–50 s».
-- **[tendencia]** Vistas medias en TikTok: 40–50 s 1.727 (8), 50–60 s 1.087 (51), más de 60 s 644 (3). Gana «40–50 s».
+- **[tendencia]** Vistas medias en TikTok: 40–50 s 1.728 (8), 50–60 s 1.088 (51), más de 60 s 646 (3). Gana «40–50 s».
 
 ### Por voz
 
@@ -81,11 +81,11 @@ Vídeos analizados: 89.
 
 - **[tendencia]** Vistas medias en 2 días en YouTube: centro 5.826 (7), abajo 3.909 (9), arriba 2.107 (19), dato 1.699 (11), a mano 1.219 (2). Gana «centro».
 - **[tendencia]** % medio visto en YouTube: centro 73,2 % (7), abajo 69,6 % (9), arriba 64,5 % (19), dato 56,6 % (11), a mano 49,1 % (2). Gana «centro».
-- **[tendencia]** Vistas medias en TikTok: centro 1.206 (6), arriba 1.164 (18), dato 1.008 (9), abajo 874 (6), a mano 819 (2). Gana «centro».
+- **[tendencia]** Vistas medias en TikTok: centro 1.206 (6), arriba 1.165 (18), dato 1.009 (9), abajo 874 (6), a mano 822 (2). Gana «centro».
 
 ### Primer segundo
 
-- **[firme]** Cuantos más se quedan en vez de deslizar, más enseña YouTube el vídeo: «Esta pisada lleva más de 50 año…» 81,4 % → 13.704 vistas, «La Luna se nos va… y se llevará…» 80,3 % → 7.075 vistas, «Ahora mides menos que esta maña…» 79,7 % → 10.325 vistas, «Los flamencos nacen GRISES 🦩» 78,5 % → 6.149 vistas, «Tu vista tiene un AGUJERO (haz …» 75,8 % → 5.514 vistas, «Tus ojos ven el mundo al revés …» 72,6 % → 5.015 vistas, «El telescopio Hubble nació miop…» 72,3 % → 7.290 vistas, «Di el COLOR, no leas 🎨 (casi na…» 71,7 % → 2.152 vistas, «Este terrón pesa lo mismo que u…» 71,5 % → 2.946 vistas, «Esta huella no es humana: es de…» 71,3 % → 3.362 vistas, «¿Cuántos botes cuentas? Test de…» 71,0 % → 1.766 vistas, «Esta máquina engañó a Napoleón …» 69,7 % → 4.126 vistas, «Los vikingos NO llevaban cuerno…» 67,5 % → 1.777 vistas, «Saturno flotaría en el agua 🪐🛁» 67,4 % → 2.306 vistas, «Este olivo conoció a Roma (y si…» 67,3 % → 6.392 vistas, «Tu gato NO nota el dulce 🐱🍰» 66,8 % → 1.550 vistas, «Este niño cambia el clima (y se…» 65,9 % → 2.026 vistas, «El Sol NO es amarillo ☀️ (es bl…» 65,5 % → 1.163 vistas, «Tu sangre viene de una estrella…» 65,2 % → 4.209 vistas, «El baloncesto empezó con cestas…» 64,9 % → 2.308 vistas, «Por qué se te arrugan los dedos…» 64,9 % → 1.101 vistas, «Este plátano es radiactivo (y t…» 64,8 % → 1.588 vistas, «Hace 1.400 millones de años, un…» 64,3 % → 1.000 vistas, «Se crujió solo una mano durante…» 63,5 % → 2.291 vistas, «En el espacio las lágrimas NO c…» 62,1 % → 1.556 vistas, «Por qué lloras al cortar ceboll…» 60,8 % → 1.322 vistas, «La guerra más corta de la histo…» 60,1 % → 1.434 vistas, «Enamorarte cambia tu cerebro ❤️🧠» 60,0 % → 2.835 vistas, «El dólar no es americano (y su …» 59,1 % → 27 vistas, «Tu teléfono NO ha vibrado 📱👻» 58,6 % → 1.152 vistas, «Un rayo es 5 veces más caliente…» 56,9 % → 1.911 vistas, «Tu perro copia tus bostezos 🐶🥱» 54,6 % → 28 vistas, «No ves tus ojos moverse (pruéba…» 53,5 % → 1.542 vistas, «Medalla olímpica por PINTAR 🥇🎨» 52,8 % → 1.011 vistas, «Los moáis de la Isla de Pascua …» 52,0 % → 1.292 vistas, «Por qué olvidas a qué ibas al e…» 47,7 % → 1.496 vistas, «La Gran Muralla China NO se ve …» 41,7 % → 11 vistas, «Tu móvil tiene un millón de vec…» 35,2 % → 1.203 vistas.
+- **[firme]** Cuantos más se quedan en vez de deslizar, más enseña YouTube el vídeo: «Esta pisada lleva más de 50 año…» 81,4 % → 13.704 vistas, «La Luna se nos va… y se llevará…» 80,3 % → 7.075 vistas, «Ahora mides menos que esta maña…» 79,7 % → 10.325 vistas, «Los flamencos nacen GRISES 🦩» 78,5 % → 6.149 vistas, «Tu vista tiene un AGUJERO (haz …» 75,8 % → 5.514 vistas, «Tus ojos ven el mundo al revés …» 72,6 % → 5.015 vistas, «El telescopio Hubble nació miop…» 72,3 % → 7.290 vistas, «Di el COLOR, no leas 🎨 (casi na…» 71,7 % → 2.152 vistas, «Este terrón pesa lo mismo que u…» 71,5 % → 2.946 vistas, «Esta huella no es humana: es de…» 71,3 % → 3.362 vistas, «¿Cuántos botes cuentas? Test de…» 71,0 % → 1.766 vistas, «Esta máquina engañó a Napoleón …» 69,7 % → 4.126 vistas, «Los vikingos NO llevaban cuerno…» 67,5 % → 1.777 vistas, «Saturno flotaría en el agua 🪐🛁» 67,4 % → 2.306 vistas, «Este olivo conoció a Roma (y si…» 67,3 % → 6.392 vistas, «Tu gato NO nota el dulce 🐱🍰» 66,8 % → 1.550 vistas, «Este niño cambia el clima (y se…» 65,9 % → 2.026 vistas, «El Sol NO es amarillo ☀️ (es bl…» 65,5 % → 1.166 vistas, «Tu sangre viene de una estrella…» 65,2 % → 4.209 vistas, «El baloncesto empezó con cestas…» 64,9 % → 2.308 vistas, «Por qué se te arrugan los dedos…» 64,9 % → 1.101 vistas, «Este plátano es radiactivo (y t…» 64,8 % → 1.588 vistas, «Hace 1.400 millones de años, un…» 64,3 % → 1.000 vistas, «Se crujió solo una mano durante…» 63,5 % → 2.291 vistas, «En el espacio las lágrimas NO c…» 62,1 % → 1.556 vistas, «Por qué lloras al cortar ceboll…» 60,8 % → 1.322 vistas, «La guerra más corta de la histo…» 60,1 % → 1.434 vistas, «Enamorarte cambia tu cerebro ❤️🧠» 60,0 % → 2.837 vistas, «El dólar no es americano (y su …» 59,1 % → 27 vistas, «Tu teléfono NO ha vibrado 📱👻» 58,6 % → 1.152 vistas, «Un rayo es 5 veces más caliente…» 56,9 % → 1.911 vistas, «Tu perro copia tus bostezos 🐶🥱» 54,6 % → 28 vistas, «No ves tus ojos moverse (pruéba…» 53,5 % → 1.542 vistas, «Medalla olímpica por PINTAR 🥇🎨» 52,8 % → 1.011 vistas, «Los moáis de la Isla de Pascua …» 52,0 % → 1.292 vistas, «Por qué olvidas a qué ibas al e…» 47,7 % → 1.496 vistas, «La Gran Muralla China NO se ve …» 41,7 % → 11 vistas, «Tu móvil tiene un millón de vec…» 35,2 % → 1.203 vistas.
 
 ### Gancho
 
@@ -115,4 +115,4 @@ Vídeos analizados: 89.
 
 ### Evolución
 
-- **[tendencia]** Vistas del canal en YouTube: 97 en los últimos 7 días frente a 8.897 la semana anterior (-98,9 %).
+- **[tendencia]** Vistas del canal en YouTube: 93 en los últimos 7 días frente a 8.874 la semana anterior (-99,0 %).
